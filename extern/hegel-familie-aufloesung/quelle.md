@@ -1,18 +1,18 @@
 # Hegel, Rechtsphilosophie §§ 173–181: Erziehung der Kinder, Auflösung der Familie, Übergang in die bürgerliche Gesellschaft. Angaben zu den Quellen
 
-**Anlass:** Seminarvorbereitung zu den §§ 173–181 der *Grundlinien der Philosophie des Rechts* (Schluss des Abschnitts »Die Familie«) mit dem Anfang von § 182, für dasselbe Seminar wie die Papiere zu den [§§ 158–164](../hegel-familie/seminarvorbereitung.md), zu den [§§ 5–7](../hegel-wille-wood/auswertung.md), zur [Vorrede](../hegel-vorrede/auswertung.md) und zum Vertrag (§§ 71–75, `extern/hegel-vertrag/`) · **Ausgewertet am:** 29.11.2026
+**Anlass:** Seminarvorbereitung zu den §§ 173–181 der *Grundlinien der Philosophie des Rechts* (Schluss des Abschnitts »Die Familie«) mit dem Anfang von § 182, für dasselbe Seminar wie die Papiere zu den [§§ 158–164](../hegel-familie/seminarvorbereitung.md), zu den [§§ 5–7](../hegel-wille-wood/auswertung.md), zur [Vorrede](../hegel-vorrede/auswertung.md) und zum Vertrag (§§ 71–75, `extern/hegel-vertrag/`) · **Ausgewertet am:** 29.11.2026, ergänzt am 30.11.2026 (Marx und Engels)
 
 ## Was hier liegt
 
 | Datei | Inhalt |
 |---|---|
 | [text.md](text.md) | Lesefassung der TWA 7, S. 324–340: § 172 mit Anmerkung, Randnotizen und Zusatz, §§ 173–181 mit Anmerkungen, Randnotizen und Zusätzen, § 182 mit Zusatz |
-| [seminarvorbereitung.md](seminarvorbereitung.md) | die Seminarvorbereitung: Gang des Textes, die Paragraphen Schritt für Schritt, Problemfelder, Gegner, Anschluss an die Sitzung zu den §§ 158–164, wahrscheinliche Fragen mit Antworten, Thesen, Querverweise, Bezug zum GSP, Stellen zum Markieren |
+| [seminarvorbereitung.md](seminarvorbereitung.md) | die Seminarvorbereitung: Gang des Textes, die Paragraphen Schritt für Schritt, Problemfelder, Gegner, Anschluss an die Sitzung zu den §§ 158–164, wahrscheinliche Fragen mit Antworten, Thesen, Querverweise, Bezug zum GSP, die Kritik von Marx und Engels, Stellen zum Markieren |
 | [spickzettel.md](spickzettel.md) | einseitige Kurzfassung der Seminarvorbereitung |
 
-Im Projektordner liegen dazu `spickzettel.pdf` und `markierstellen.pdf` (je eine A4-Seite, aus dem Spickzettel und aus Abschnitt 12 der Seminarvorbereitung gesetzt).
+Im Projektordner liegen dazu `spickzettel.pdf` und `markierstellen.pdf` (je eine A4-Seite, aus dem Spickzettel und aus Abschnitt 13 der Seminarvorbereitung gesetzt).
 
-Hegels Text von 1820, die Zusätze von Eduard Gans (1833) und Hegels Randnotizen sind gemeinfrei; deshalb liegt der Hegel-Text selbst hier. Von den Anmerkungen der Herausgeber der Werkausgabe sind nur kurze Nachweise übernommen. Ein Kommentar, ein Sekundärtext oder ein Fragenblatt lag diesmal nicht bei.
+Hegels Text von 1820, die Zusätze von Eduard Gans (1833) und Hegels Randnotizen sind gemeinfrei; deshalb liegt der Hegel-Text selbst hier. Von den Anmerkungen der Herausgeber der Werkausgabe sind nur kurze Nachweise übernommen. Ein Kommentar oder ein Fragenblatt lag nicht bei. Am 30.11.2026 wurden fünf Texte von Marx und Engels nachgereicht; sie sind in Abschnitt 12 der Seminarvorbereitung ausgewertet. Die Texte selbst liegen nicht hier, zitiert wird mit Band und Seite der Marx-Engels-Werke.
 
 ## Welche Fassungen benutzt sind
 
@@ -23,6 +23,17 @@ Hegels Text von 1820, die Zusätze von Eduard Gans (1833) und Hegels Randnotizen
 | Textfassung der Ausgabe Meiner (PhB 638, Hamburg 2013), hochgeladen am 21.10.2026 | Text von 1820 nach GW 14 | Gegenprobe des Haupttexts der §§ 172–182 |
 
 Zitiert wird Hegel nach Paragraph, Textteil und Seite der TWA, etwa »§ 175 Anm., S. 328« oder »Randnotiz zu § 178, S. 331«. Abkürzungen: Anm. = Hegels eigene Anmerkung zum Paragraphen; Randnotiz = Hegels handschriftliche Notiz in seinem Handexemplar; Zusatz = Text von Gans aus Vorlesungsnachschriften.
+
+## Nachgereichte Texte von Marx und Engels (30.11.2026)
+
+| Datei | Inhalt | Rolle |
+|---|---|---|
+| Zeno.org-Fassung von Karl Marx, *Kritik des Hegelschen Staatsrechts (§§ 261–313)*, hochgeladen am 30.11.2026 | Text nach MEW 1 (Berlin 1956), S. 203–333; Seitenwechsel als ‚[206]‘ am Ende der Seite. Die Zeno-Angabe »Entstanden März bis August 1844« passt zu den Pariser Manuskripten; üblich ist Kreuznach 1843 | Abschnitt 12.2–12.4 |
+| Zeno.org-Fassungen von Marx, *Zur Judenfrage* I und II, hochgeladen am 30.11.2026 | MEW 1, S. 347–370 und 371–377 | Teil I: Abschnitt 12.5; Teil II nicht verwendet (12.8) |
+| Zeno.org-Fassung von Marx, *Zur Kritik der Hegelschen Rechtsphilosophie. Einleitung*, hochgeladen am 30.11.2026 | MEW 1, S. 378–391 | Einordnung (12.8) |
+| Zeno.org-Fassung von Friedrich Engels, *Der Ursprung der Familie, des Privateigentums und des Staats*, hochgeladen am 30.11.2026 | Text nach der 4. Auflage, Stuttgart 1892; Seitenzählung S. 27–173, die zu MEW 21 (Berlin 1962) passt; die Fassung nennt den Band nicht | Abschnitt 12.6–12.7 |
+
+Die Zitate aus diesen Texten sind wörtlich gegen die Zeno-Fassungen geprüft; die Seitenzahlen sind aus deren Seitenmarken ermittelt und nicht am Druck nachgesehen. Wo Marx Hegel zitiert, ist der Hegel-Wortlaut zusätzlich an der vollständigen Abschrift der TWA geprüft.
 
 ## Seitenzählung der TWA
 
