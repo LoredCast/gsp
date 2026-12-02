@@ -1,6 +1,6 @@
 # Hegel, Rechtsphilosophie §§ 173–181: Erziehung der Kinder, Auflösung der Familie, Übergang in die bürgerliche Gesellschaft. Angaben zu den Quellen
 
-**Anlass:** Seminarvorbereitung zu den §§ 173–181 der *Grundlinien der Philosophie des Rechts* (Schluss des Abschnitts »Die Familie«) mit dem Anfang von § 182, für dasselbe Seminar wie die Papiere zu den [§§ 158–164](../hegel-familie/seminarvorbereitung.md), zu den [§§ 5–7](../hegel-wille-wood/auswertung.md), zur [Vorrede](../hegel-vorrede/auswertung.md) und zum Vertrag (§§ 71–75, `extern/hegel-vertrag/`) · **Ausgewertet am:** 29.11.2026, ergänzt am 30.11.2026 (Marx und Engels)
+**Anlass:** Seminarvorbereitung zu den §§ 173–181 der *Grundlinien der Philosophie des Rechts* (Schluss des Abschnitts »Die Familie«) mit dem Anfang von § 182, für dasselbe Seminar wie die Papiere zu den [§§ 158–164](../hegel-familie/seminarvorbereitung.md), zu den [§§ 5–7](../hegel-wille-wood/auswertung.md), zur [Vorrede](../hegel-vorrede/auswertung.md) und zum Vertrag (§§ 71–75, `extern/hegel-vertrag/`) · **Ausgewertet am:** 29.11.2026, ergänzt am 30.11.2026 (Marx und Engels) und am 2.12.2026 (Podcast-Skript)
 
 ## Was hier liegt
 
@@ -9,6 +9,7 @@
 | [text.md](text.md) | Lesefassung der TWA 7, S. 324–340: § 172 mit Anmerkung, Randnotizen und Zusatz, §§ 173–181 mit Anmerkungen, Randnotizen und Zusätzen, § 182 mit Zusatz |
 | [seminarvorbereitung.md](seminarvorbereitung.md) | die Seminarvorbereitung: Gang des Textes, die Paragraphen Schritt für Schritt, Problemfelder, Gegner, Anschluss an die Sitzung zu den §§ 158–164, wahrscheinliche Fragen mit Antworten, Thesen, Querverweise, Bezug zum GSP, die Kritik von Marx und Engels, Stellen zum Markieren |
 | [spickzettel.md](spickzettel.md) | einseitige Kurzfassung der Seminarvorbereitung |
+| [podcast-skript.md](podcast-skript.md) | Skript für einen Vorbereitungs-Podcast (etwa 30 Minuten, zwei Stimmen) zu den Schwerpunkten der Sitzung: § 173 mit Zusatz, § 177, § 181 mit Anmerkung und Zusatz |
 
 Im Projektordner liegen dazu `spickzettel.pdf` und `markierstellen.pdf` (je eine A4-Seite, aus dem Spickzettel und aus Abschnitt 13 der Seminarvorbereitung gesetzt).
 
