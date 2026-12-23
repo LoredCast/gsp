@@ -41,6 +41,6 @@ Einseitige Kurzfassung der [Seminarvorbereitung](auswertung.md) für Sitzung 3. 
 
 Wille (§ 5) → Sittengesetz (§ 135) → formelles Gewissen (§§ 137–140). Jedes Mal löst die reine Reflexion den Inhalt auf und nimmt dann einen beliebigen auf. Die praktische Gestalt ist jedes Mal der Fanatismus: der Terror (§ 5 Anm.), Sand (Wood S. 180).
 
-**GSP (11).** Der GSP nennt die Frage nach Willensfreiheit oder Determination eine Abstraktion (GS 4-21). Der freie Wille ist für ihn praktisches Selbstbewusstsein, das aus Bedürfnissen Interessen macht und sich Zwecke setzt (GS 4-12). Er kritisiert, wo das Muster des § 7 zur moralischen Zustimmung zu Verhältnissen wird, die der Einzelne nicht gesetzt hat.
+**GSP (11).** Der GSP nennt die Frage nach Willensfreiheit oder Determination eine Abstraktion (Heft 4-21). Der freie Wille ist für ihn praktisches Selbstbewusstsein, das aus Bedürfnissen Interessen macht und sich Zwecke setzt (Heft 4-12). Er kritisiert, wo das Muster des § 7 zur moralischen Zustimmung zu Verhältnissen wird, die der Einzelne nicht gesetzt hat.
 
 **Streitfragen (10).** Hat Hegel ein Kriterium für »substantiellen« Inhalt, oder ist es die bestehende Sittlichkeit? Trifft der Leerheitseinwand Kants Formel der Menschheit? Ist Hegels Fichte fair?

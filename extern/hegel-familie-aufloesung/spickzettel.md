@@ -56,7 +56,7 @@ Einseitige Kurzfassung der [Seminarvorbereitung](seminarvorbereitung.md). Zahlen
 ## Fürs Gespräch (10, 11.7): zum sicheren Pensum
 
 - **§§ 173, 177: Ist die Familie nur Durchgang?** Ihr Gelingen ist ihre Auflösung (These 1), und schon § 173 zeigt sie als bloße Gattung. Hat sie einen eigenen Bestand?
-- **§ 174: Behandelt jedes Strafrecht, das bessern will, den Täter wie ein Kind?** Strafe »subjektiver, moralischer Natur« gegen § 99 (These 2); dazu GS 3-98 zum Jugendstrafrecht.
+- **§ 174: Behandelt jedes Strafrecht, das bessern will, den Täter wie ein Kind?** Strafe »subjektiver, moralischer Natur« gegen § 99 (These 2); dazu Heft 3-98 zum Jugendstrafrecht.
 - **§§ 177, 181: Wer tritt als Person in die bürgerliche Gesellschaft?** »die Söhne als Häupter und die Töchter als Frauen«: Ist die Geschlechterlehre ablösbar (These 8)?
 - **§ 181 Zusatz: Wie notwendig ist der Irrtum?** Die Allgemeinheit, »welche eigentlich die letzte Macht über mich behält«: Versöhnung oder Herrschaft (4.18, 11.6)?
 

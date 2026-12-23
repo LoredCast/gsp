@@ -44,7 +44,7 @@ Einseitige Kurzfassung der [Seminarvorbereitung](seminarvorbereitung.md). Zahlen
 
 ## GSP (11)
 
-- **Willensverhältnis:** Hegel, Marx (MEW 23, 99), GSP: „Das gegensätzliche Willensverhältnis konkurrierender Bürger wird vom Staat als Rechtsgeschäft kodifiziert“ (GS 4-15). Neu sind ‚gegensätzlich‘ und ‚vom Staat‘.
-- **Anerkennung:** bei Hegel vorausgesetzt, beim GSP erzwungen: „Die Privatpersonen müssen sich als Eigentümer anerkennen“ (GS 1-97). Hegel räumt es in § 330 Zusatz ein.
-- **Staat:** beide gegen die Vertragstheorie; Hegel aus Vernunft, der GSP aus Gewalt: das Volk als „Produkt und Basis von Herrschaft“ (GS 1-06).
-- **Ehe:** Das heutige Recht folgt Kants Form, „wechselseitige Benutzung potentiell gegensätzlicher Willen“ (GS 3-11); die Partner wollen Hegels sittliches Verhältnis (GS 4-19).
+- **Willensverhältnis:** Hegel, Marx (MEW 23, 99), GSP: „Das gegensätzliche Willensverhältnis konkurrierender Bürger wird vom Staat als Rechtsgeschäft kodifiziert“ (Heft 4-15). Neu sind ‚gegensätzlich‘ und ‚vom Staat‘.
+- **Anerkennung:** bei Hegel vorausgesetzt, beim GSP erzwungen: „Die Privatpersonen müssen sich als Eigentümer anerkennen“ (Heft 1-97). Hegel räumt es in § 330 Zusatz ein.
+- **Staat:** beide gegen die Vertragstheorie; Hegel aus Vernunft, der GSP aus Gewalt: das Volk als „Produkt und Basis von Herrschaft“ (Heft 1-06).
+- **Ehe:** Das heutige Recht folgt Kants Form, „wechselseitige Benutzung potentiell gegensätzlicher Willen“ (Heft 3-11); die Partner wollen Hegels sittliches Verhältnis (Heft 4-19).

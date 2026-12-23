@@ -281,7 +281,7 @@ Damit ist das Rätsel von § 72 gelöst: Ich bleibe Eigentümer des Werts, währ
 
 **Die Unterscheidung.** Gemeinsam ist ein Wille, den mehrere teilen, weil jeder ihn will. Allgemein ist ein Wille, der gilt, weil er vernünftig ist, ob die Einzelnen ihn teilen oder nicht. Der Vertragswille ist gemeinsam (§ 75 β), der Wille des Staates soll allgemein sein.
 
-**Rousseau.** Hegel nimmt eine Unterscheidung aus dem *Contrat social* auf und wendet sie gegen Rousseau. Rousseau unterscheidet die *volonté de tous*, die Summe der Privatwillen, von der *volonté générale*, die nur auf das gemeinsame Interesse geht (CS II, 3). Hegel lobt Rousseau dafür, »den Willen als Prinzip des Staats aufgestellt zu haben« (§ 258 Anm., S. 400). Aber Rousseau habe den allgemeinen Willen »nur als das Gemeinschaftliche« gefasst, »das aus diesem einzelnen Willen als bewußtem hervorgehe«, und so werde »die Vereinigung der Einzelnen im Staat zu einem Vertrag, der somit ihre Willkür, Meinung und beliebige, ausdrückliche Einwilligung zur Grundlage hat« (ebd.). Die Folge, so Hegel weiter, sei die Französische Revolution: der Versuch, eine Verfassung »ganz von vorne und vom Gedanken anzufangen«, der in den Terror umschlug.
+**Rousseau.** Hegel nimmt eine Unterscheidung aus dem *Contrat social* auf und wendet sie gegen Rousseau. Rousseau unterscheidet die *volonté de tous*, die Summe der Privatwillen, von der *volonté générale*, die nur auf das gemeinsame Interesse geht (CS II, 3). Hegel lobt Rousseau dafür, »den Willen als Prinzip des Staats aufgestellt zu haben« (§ 258 Anm., S. 400). Aber Rousseau habe den allgemeinen Willen »nur als das Gemeinschaftliche« gefasst, »das aus diesem einzelnen Willen als bewußtem hervorgehe«, und so werde »die Vereinigung der Einzelnen im Staat zu einem Vertrag, der somit ihre Willkür, Meinung und beliebige, ausdrückliche Einwilligung zur Grundlage hat« (ebenda). Die Folge, so Hegel weiter, sei die Französische Revolution: der Versuch, eine Verfassung »ganz von vorne und vom Gedanken anzufangen«, der in den Terror umschlug.
 
 **Fairness gegenüber Rousseau.** Rousseau unterscheidet ausdrücklich zwischen der Summe der Einzelwillen und dem allgemeinen Willen, und er sagt, dass man zur Freiheit gezwungen werden kann (CS I, 7). Hegels Vorwurf trifft also nicht die Unterscheidung, sondern die Begründung: Bei Rousseau bekommt der allgemeine Wille seine Autorität aus dem ursprünglichen Akt der Zustimmung aller. Hegel will, dass er sie aus seiner Vernünftigkeit hat.
 
@@ -455,7 +455,7 @@ Ein Fragenblatt lag nicht vor. Die folgenden Fragen sind die, die zu diesen Seit
 | Ehe | § 75 Anm.; Zusatz zu § 75 | § 40 Anm. (S. 99); Randn. zu § 80 (S. 169); §§ 161–163 (S. 309–313); §§ 166, 171–172 | | Kant, MdS RL §§ 24–27; Pateman | 6 |
 | Staat kein Vertrag | § 75 Anm., Randn., Zusatz | § 100 Anm.; § 258 Anm.; § 281 Anm.; § 294 Anm. | | Hobbes, Locke, Rousseau, Kant, Fichte, Hume, Haller, Rawls | 7 |
 | Feudalismus, Privatrecht im Staat | § 75 Anm.; Randn. zu § 75 Anm. | § 258 Anm. (Haller); § 277 (Ämter nicht Privateigentum); § 278 Anm. | | Haller | 4.10, 4.11 |
-| Völkerrecht | | § 330 Zusatz (S. 498); §§ 333–334 | | GS 3-96 (Abschnitt 11) | 7.3 |
+| Völkerrecht | | § 330 Zusatz (S. 498); §§ 333–334 | | Heft 3-96 (Abschnitt 11) | 7.3 |
 
 ## 10. Thesen und Streitfragen für die Sitzung
 
@@ -473,13 +473,13 @@ Ein Fragenblatt lag nicht vor. Die folgenden Fragen sind die, die zu diesen Seit
 Die ausführliche Prüfung steht in der [Auswertung](auswertung.md). Das Wichtigste für die Sitzung:
 
 - **Dasselbe Wort.** Der GSP nennt den Vertrag wie Hegel und Marx ein Willensverhältnis: „Das gegensätzliche Willensverhältnis konkurrierender Bürger wird vom Staat als Rechtsgeschäft kodifiziert, in dem gleiche und freie Rechtspersonen einvernehmlich den Tausch von Leistung und Gegenleistung kontrahieren.“
-  „Stichwort: Gerechtigkeit“, GS 4-15, `sources/6-…:91650`
+  [*Stichwort: Gerechtigkeit*](https://de.gegenstandpunkt.com/artikel/stichwort-gerechtigkeit), Heft 4-15
   Der Unterschied steckt in ‚gegensätzlich‘ und ‚vom Staat‘. Für Hegel ist der Vertrag die Einheit zweier Willen, deren Gegensatz nur formell ist (Willkür, § 75); für den GSP kodifiziert er einen materiellen Gegensatz, und die Form kommt vom Staat.
 - **Anerkennung.** Wo Hegel sagt, die Anerkennung sei »vorausgesetzt«, sagt der GSP, wer sie erzwingt: Die Justiz setzt das Vertragsprinzip durch, und „Die Privatpersonen müssen sich als Eigentümer anerkennen“.
-  „Aktuelle Fälle von Recht und Politik in Deutschland“, GS 1-97, `sources/6-…:77390`
-- **Vertragstheorie des Staates.** Beide lehnen sie ab. Hegels Satz, man sei Bürger »nach der Naturseite hin« und der Staat gebe die »Erlaubnis«, beschreibt dasselbe wie der GSP, für den das Volk „Produkt und Basis von Herrschaft“ ist (GS 1-06, Zwischenüberschrift). Hegel nennt das Vernunft, der GSP Gewalt.
-- **Ehe.** Der GSP kennt Kants Ehelehre und meint, das heutige Recht rehabilitiere sie, weil es das Liebesleben als „Interaktion und wechselseitige Benutzung potentiell gegensätzlicher Willen“ fasst (GS 3-11, `sources/15-…:11969`). Hegels »rechtlich sittliche Liebe« findet sich beim GSP als Anspruch der Partner wieder, den er als Quelle von Enttäuschung und Gewalt erklärt (GS 4-19).
-- **Völkerrecht.** GS 3-96 zitiert § 330 Zusatz zustimmend und zieht daraus den Schluss, den Hegel im Vertragsabschnitt nicht zieht: Bürger finden ihre Verträge „nach Form und Inhalt fix und fertig kodifiziert vor“, weil eine Gewalt über ihnen steht.
+  [*Aktuelle Fälle von Recht und Politik in Deutschland*](https://de.gegenstandpunkt.com/artikel/recht-politik-deutschland), Heft 1-97
+- **Vertragstheorie des Staates.** Beide lehnen sie ab. Hegels Satz, man sei Bürger »nach der Naturseite hin« und der Staat gebe die »Erlaubnis«, beschreibt dasselbe wie der GSP, für den das Volk „Produkt und Basis von Herrschaft“ ist (Heft 1-06, Zwischenüberschrift). Hegel nennt das Vernunft, der GSP Gewalt.
+- **Ehe.** Der GSP kennt Kants Ehelehre und meint, das heutige Recht rehabilitiere sie, weil es das Liebesleben als „Interaktion und wechselseitige Benutzung potentiell gegensätzlicher Willen“ fasst ([*Chronik: Wettermoderator Kachelmann und IWF-Direktor Strauss-Kahn …*](https://de.gegenstandpunkt.com/artikel/prominente-maenner-ficken-namenlose-frauen-ist-rechtslage), Heft 3-11). Hegels »rechtlich sittliche Liebe« findet sich beim GSP als Anspruch der Partner wieder, den er als Quelle von Enttäuschung und Gewalt erklärt (Heft 4-19).
+- **Völkerrecht.** Heft 3-96 zitiert § 330 Zusatz zustimmend und zieht daraus den Schluss, den Hegel im Vertragsabschnitt nicht zieht: Bürger finden ihre Verträge „nach Form und Inhalt fix und fertig kodifiziert vor“, weil eine Gewalt über ihnen steht.
 
 ## 12. Stellen zum Markieren in der Suhrkamp-Ausgabe
 
