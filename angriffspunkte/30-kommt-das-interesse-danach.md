@@ -42,7 +42,7 @@ Der Punkt ist verwandt mit [*Ist es ein Widerspruch, dass eine Störung ihre Gr�
 
 ## Was seit November 2026 dazugekommen ist
 
-Die Artikelsammlung *Heidegger als Leitphilosoph der AfD* (17. Dezember 2026) zeigt an dem Landtagsabgeordneten Hans-Thomas Tillschneider, dass die beschworene nationale Identität keinen anderen Inhalt hat als die Unterordnung unter die Nation. Das beschreibt eher eine Voraussetzung als ein Urteil. Dazu passt der Satz aus dem Artikel über die Linkspartei (Heft 3-26), für die Heimat spreche nichts, „als dass man in sie eingehaust und ihre Härten schon gewohnt ist“.
+Die Artikelsammlung *Heidegger als Leitphilosoph der AfD* (17. Dezember 2026) zeigt an Hans-Thomas Tillschneider, dem Vizepräsidenten des Landtags von Sachsen-Anhalt, dass die beschworene nationale Identität keinen bestimmten Inhalt hat. Sie sei »keine Qualität, sondern eine Tat: nichts als die Identifikation mit der politischen Macht, der man gehorcht«. Das spricht eher für den GegenStandpunkt, weil eine Tat einen Willen voraussetzt. Es lässt aber offen, woher der Wille kommt. Dazu passt der Satz aus dem Artikel über die Linkspartei (Heft 3-26), für die Heimat spreche nichts, „als dass man in sie eingehaust und ihre Härten schon gewohnt ist“.
 
 ## Was man nicht behaupten sollte
 

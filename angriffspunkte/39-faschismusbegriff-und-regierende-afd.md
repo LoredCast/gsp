@@ -15,6 +15,8 @@ Der GegenStandpunkt erklärt den Faschismus als eine Korrektur der Demokratie: K
 - Solche Forderungen kommen nicht von außen. Der Standpunkt sei den Demokraten „in der Tendenz“ geläufig, weil auch gewählte Regierungen rechtliche Schranken als Behinderung wahrnehmen. (ebenda)
 - Zur AfD: Sie lehne den Kurs ab, der Deutschland groß gemacht hat, die Einbindung in EU, NATO und UNO. „Der entscheidende Prüfstein der Unvereinbarkeit ist ihre Ablehnung des deutschen Engagements im Ukraine-Krieg“.
   [*Deutschland im Widerstreit zweier Fassungen von nationalem Notstand*](https://de.gegenstandpunkt.com/artikel/zwei-fassungen-nationalem-notstand), Heft 1-26
+- Zum Unterschied zwischen AfD und Regierung: Die AfD kenne »zweierlei Sorten Deutsche«, echte und solche, die nur den Pass haben, und wolle Eingebürgerte wieder entfernen. Das verstoße gegen die Verfassung. Was der Innenminister gegen Migranten tut, geschehe »in Umsetzung der Verfassung«.
+  [*Die Rettung der deutschen Volksseele*](https://de.gegenstandpunkt.com/artikel/rettung-deutschen-volksseele), Heft 3-25
 - In der Innenpolitik gebe die Kanzlerpartei der AfD recht: „es ist ja ihr eigenes Programm, an dem sie gemessen und blamiert wird“. (ebenda)
 
 ## Was dagegen spricht
@@ -35,7 +37,7 @@ Dieses Argument ist stark, weil es erklärt, was an dem Streit wirklich strittig
 
 - Nach einem halben Jahr nachsehen, was aus den Vorhaben der neuen Regierung geworden ist: Ausstieg aus dem Rundfunkstaatsvertrag, Koordinierungsstelle für „Remigration“, Arbeitspflicht für Asylbewerber, neue Lehrpläne. Ein Ausstieg aus dem Rundfunk und neue Lehrpläne sind auch in einer Demokratie möglich. Aufschlussreich ist, wie die Regierung mit Gerichten umgeht, die sie bremsen.
 - Den Artikel *Der Faschismus und seine demokratische Bewältigung* (Heft 1-20) lesen, sobald er im Volltext vorliegt.
-- Das Diskussionsprotokoll vom 18. Mai 2026 über AfD und Brandmauer am Wortlaut prüfen. Nach der Wiedergabe, die hier vorliegt, ordnet es die AfD nicht als faschistisch ein.
+- Das Diskussionsprotokoll vom 18. Mai 2026 über AfD und Brandmauer am Wortlaut prüfen; es steht nicht mehr auf der Seite des Verlags. Nach der Wiedergabe, die hier vorliegt, ordnet es die AfD nicht als faschistisch ein.
 
 ## Woher der Punkt stammt
 

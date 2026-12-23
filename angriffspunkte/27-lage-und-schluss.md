@@ -40,7 +40,7 @@ Der Punkt bestreitet nicht, dass die Lage den Schluss nicht erzwingt. Das zeigen
 
 ## Was seit November 2026 dazugekommen ist
 
-Der Artikel zu den Landtagswahlen in Heft 4-26 hätte die Gelegenheit gehabt, das zu beantworten. Er erklärt den Erfolg der AfD aber nur damit, dass sie ihren Willen zur Macht vorführt. Das erklärt die Verteilung nicht, weil alle Wähler dieselbe Vorführung sehen.
+Der Artikel zu den Landtagswahlen in Heft 4-26 nennt die Parolen der AfD, hält aber für die »Hauptsache«, dass sie ihren Willen zur Macht überzeugend vorführt. Das erklärt die Verteilung nicht, weil alle Wähler dieselbe Vorführung sehen. Näher kommt der Artikel über die Linkspartei in Heft 3-26. AfD-Wähler seien „sehr anspruchsvolle und beleidigte Untertanen, die sich alles gefallen lassen und mitmachen und daraus das Recht ableiten“, dass sich der Staat um sie als Deutsche kümmert ([*Die Linke nach dem Potsdamer Parteitag*](https://de.gegenstandpunkt.com/artikel/linke-potsdamer-parteitag)). Daraus lässt sich eine Antwort bilden: Wer mehr aushält, hat nach dieser Rechnung mehr zu fordern. Dann wäre die Lage nicht die Ursache des Schlusses, aber der Stoff, aus dem sich der Anspruch bemisst. Der GegenStandpunkt zieht diese Folgerung nicht selbst. Der Einwand wird dadurch enger, aber nicht erledigt.
 
 ## Was man nicht behaupten sollte
 

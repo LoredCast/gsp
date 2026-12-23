@@ -41,7 +41,7 @@ Die Verallgemeinerung folgt beim GSP nicht aus einzelnen Pleiten, sondern aus zw
 
 ## Was seit November 2026 dazugekommen ist
 
-Die Münchner Diskussion über Grundeigentum in China (16. und 30. November 2026) stützt den Einwand an zwei Stellen. Nach dem Protokoll sind Produktion und Überproduktion »gar nicht auseinanderzuhalten«. Dann gibt es auch kein Kennzeichen, an dem man eine Krise kommen sieht. Und ausgelöst hat die Krise dort die Regierung, als sie 2021 die Kredite begrenzte. Der Zeitpunkt hing also an einer politischen Entscheidung.
+Die Münchner Diskussion über Grundeigentum in China (16. und 30. November 2026) grenzt den Einwand ein. Ausgelöst hat die Krise dort die Regierung, als sie 2021 die Kredite begrenzte. Daraus könnte man schließen, Krisen hingen an politischen Entscheidungen. Das Protokoll weist das zurück: Es handle sich um die »Verlaufsform der Krise«, die nicht »mit dem Begriff der Krise als einer Notwendigkeit kapitalistischen Wirtschaftens zu verwechseln« sei. Darin hat es recht, weil die Regierung erst eingriff, als schon mehr gebaut und beliehen war, als sich verkaufen ließ. Offen bleibt, was der Einwand im Kern fragt: warum Krisen regelmäßig kommen und woran man es vorher erkennt. Produktion und Überproduktion nennt das Protokoll »gar nicht auseinanderzuhalten«, und der Staat greife ein, wenn er »an irgendeinem Punkt die Gefahr« sehe. Ein Kennzeichen ist das nicht.
 
 ## Was noch zu prüfen ist
 

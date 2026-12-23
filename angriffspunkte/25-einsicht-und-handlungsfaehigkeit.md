@@ -57,8 +57,8 @@ Dieser Punkt verallgemeinert die Frage nach den Mitteln aus [*Wann ist die Frage
 
 Zwei neue Texte zeigen dieselbe Lücke.
 
-- **Schülerprotest in Frankreich (Heft 4-26):** Hunderttausende hatten sich schon zusammengetan, aus einem Grund, den der GegenStandpunkt für falsch hält. Der Artikel erklärt den falschen Grund und endet mit Spott über den linken Kandidaten. Wie aus diesem Protest einer mit richtigem Grund werden könnte, fragt er nicht.
-- **Protokoll über die Linkspartei (5. Oktober 2026):** Die Mieterhilfe der Partei sei, gemessen an den Gründen der Wohnungsnot, »ein Witz«. Was Leute stattdessen organisieren sollen, die das einsehen, steht nicht dort.
+- **Schülerprotest in Frankreich (Heft 4-26):** Hunderttausende hatten sich schon zusammengetan, und mit Parolen gegen die »Selektion« hatten sie den Zweck der Schule im Blick. Der Artikel erkennt das an und zeigt, wie Regierung und Parteien diese Kritik umdeuten. Was die Schüler tun könnten, wenn sie keinem davon folgen, fragt er nicht. Er endet mit Spott über den linken Kandidaten.
+- **Protokoll über die Linkspartei (5. Oktober 2026):** Die Mieterberatung der Partei sei, gemessen an den Gründen der Notlagen, »ein Witz«. Das richtet sich gegen eine Partei, die damit um Stimmen wirbt. Was Leute stattdessen organisieren sollen, die das einsehen, steht nicht dort.
 
 Dass zwei Texte etwas auslassen, beweist noch keinen Fehler. Es zeigt aber, dass die Lücke nicht an einem einzelnen alten Artikel hängt.
 
