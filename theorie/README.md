@@ -1,73 +1,50 @@
-# Theorieschrift
+# Die Theorie des GegenStandpunkt
 
-Vier Dokumente, die aufeinander aufbauen. Wer neu einsteigt, liest von oben nach unten; wer einen Satz prüfen will, von unten nach oben.
+Vier Dokumente beschreiben dieselbe Theorie auf verschiedene Weise. Jedes ist für sich lesbar. Wer neu einsteigt, liest die Gesamtdarstellung.
 
-| Datei | Was sie ist | Wofür man sie nimmt |
+| Dokument | Was darin steht | Wann man es braucht |
 |---|---|---|
-| [GSP-Gesamtdarstellung.md](GSP-Gesamtdarstellung.md) | ‚Theorie, Einwände, fester Kern‘: Fließtext in sechs Teilen | zum Lesen; der Einstieg in Theorie, Einwände und Rangfolge der Schwachstellen |
-| [GSP-Kern.md](GSP-Kern.md) | ‚Der feste Kern‘: die Aussagen, gegen die nach allen Prüfungen kein offener Einwand übrig ist, mit Fundstelle, Prüfvermerk und Reichweite; dazu die gescheiterten Einwände und was nicht im Kern steht | um zu sehen, was hält und wie weit es reicht |
-| [GSP-Ableitung.md](GSP-Ableitung.md) | ‚Die Theorie des GegenStandpunkt als Ableitung‘: die Argumente als Voraussetzungen, Schritte und Schlüsse in eigenen Sätzen | um einen Schluss Schritt für Schritt zu prüfen |
-| [GSP-Theorie.md](GSP-Theorie.md) | ‚Die Theorie des GegenStandpunkt in Zitaten‘: die Belegsammlung, in derselben Kapitelordnung wie die Ableitung | um den Wortlaut zu finden |
+| [Gesamtdarstellung](GSP-Gesamtdarstellung.md) | die Theorie im Zusammenhang, was von ihr hält, alle Einwände mit Urteil und Begründung, der Vergleich mit anderen Theorien | zum Lesen von vorn bis hinten |
+| [Der feste Kern](GSP-Kern.md) | die Aussagen, gegen die kein Einwand übrig ist, mit Quellen, gescheiterten Einwänden und Reichweite; am Ende, was nicht dazugehört | um zu sehen, was hält und warum |
+| [Ableitung](GSP-Ableitung.md), achtzehn Kapitel in [ableitung/](ableitung/) | die Argumente Schritt für Schritt: Frage, Voraussetzungen, Schritte, Ergebnis | um einen einzelnen Schluss zu prüfen |
+| [Zitatsammlung](GSP-Theorie.md), achtzehn Kapitel in [zitate/](zitate/) | der Wortlaut des GegenStandpunkt, nach denselben Kapiteln geordnet | um eine Stelle im Original zu finden |
 
-Regel für alle vier: Jeder Satz der Gesamtdarstellung über den GSP muss sich im Kern oder in der Ableitung wiederfinden, und jeder Satz dort in der Zitatsammlung oder in `sources/`. Wer einen Satz für unbelegt hält, prüft zuerst die Stelle, die Kern und Ableitung für ihn angeben ([Bestandskritik](pruefungen/2026-11-10-bestandskritik.md), Abschnitt 3).
+Alle vier haben den Stand vom 23. Dezember 2026. Was neu dazugekommen ist, steht in der [Auswertung von Heft 4-26 und der Weltlage](../neue-texte/2026-12-23-heft-4-26-und-weltlage.md). Die Einwände sind einzeln unter [Angriffspunkte](../angriffspunkte/README.md) ausgeführt, die Vergleiche mit fremden Texten unter [Extern](../extern/README.md).
 
-## Die Gesamtdarstellung
+## Wie die Dokumente zu lesen sind
 
-[GSP-Gesamtdarstellung.md](GSP-Gesamtdarstellung.md), Stand 10. November 2026.
+- **Titel statt Nummern.** Verweise nennen den Titel des Abschnitts oder Artikels und führen direkt dorthin.
+- **Heft 3-17** ist das dritte Heft des Jahres 2017. Der Titel davor führt zum Artikel auf der Seite des Verlags.
+- **„…“** ist ein Zitat, das am Volltext geprüft ist. **»…«** ist ein Zitat aus einem fremden Text oder aus einem neuen Onlinetext, dessen Wortlaut hier nicht nachgeprüft werden konnte. **‚…‘** ist ein Titel oder eine eigene Formulierung.
+- **Eigene Schlüsse** sind in der Ableitung als solche bezeichnet. Alles andere gibt wieder, was der GegenStandpunkt sagt.
 
-- Teil I stellt die Theorie dar, Teil II sagt, was jeder Prüfung standgehalten hat, Teil III führt die Einwände mit Befund und Gewicht, Teil IV nennt die Lücken und Verschiebungen im GSP selbst, Teil V vergleicht mit anderen Theorien, Teil VI zieht Bilanz und gibt die Rangfolge.
-- Sie stützt sich auf Kern, Ableitung, die [Angriffspunkte](../angriffspunkte/README.md) und die 24 [Auswertungen externer Texte](../extern/README.md).
-- Zitate in „…“ sind wörtlich und mit `node scripts/check-quotes.mjs theorie/GSP-Gesamtdarstellung.md` geprüft.
+Eine Regel gilt für alle: Was die Gesamtdarstellung über den GegenStandpunkt sagt, muss sich im Kern oder in der Ableitung wiederfinden, und was dort steht, in der Zitatsammlung oder in den [Volltexten](../sources/).
 
-## Der Kern
+Zitate lassen sich so prüfen:
 
-[GSP-Kern.md](GSP-Kern.md), Stand 10. November 2026. Die Kernaussagen sind seit der Schwachstellenprüfung vom 13.10.2026 unverändert. Neu sind Reichweitenhinweise zu 1.1, 1.2, 7.5, 8.1, 8.11, 10.5 und 16.2: Sie sagen, wofür eine Aussage gilt und wofür nicht, und nennen die Gegenstelle im GSP.
+```sh
+node scripts/check-quotes.mjs theorie/*.md theorie/ableitung/*.md theorie/zitate/*.md
+```
 
-## Die Zitatsammlung
+## Was noch fehlt
 
-[GSP-Theorie.md](GSP-Theorie.md): ‚Die Theorie des GegenStandpunkt in Zitaten. Eine Rekonstruktion aus Zeitschriftenartikeln, nach Themen geordnet.‘ Dritte, überarbeitete Fassung, Stand 12. Oktober 2026, mit den Korrekturen aus Astras Prüfung.
+- **Die Bücher des Verlags** liegen nicht vor. Deshalb sind Psychologie, die Lage der Frau und die Kritik einzelner Wissenschaften dünn belegt.
+- **Einige neue Artikel** sind online noch gesperrt, darunter der über die Dollarschulden aus Heft 4-26 und der Hauptartikel zum Iran-Krieg aus Heft 2-26.
+- **Mögliche weitere Themen** stehen in den [Forschungsfeldern](../angriffspunkte/forschungsfelder.md).
 
-- 18 Kapitel, von der Methode über Wert, Kapital, Kredit, Lohn, Krise, Staat, Sozialstaat, Demokratie, Nation und Imperialismus bis zu Moral, Öffentlichkeit, Umwelt und Linke.
-- Jedes Argument steht zuerst als Prosa und ist dann mit wörtlichen Zitaten belegt: 1508 Zitate aus 408 Texten, jeweils mit Titel, Heft, Jahr, Gattung und Abschnitt.
-- Alle Zitate sind maschinell gegen die Primärtexte in [../sources/](../sources/) geprüft. Das belegt die Wörtlichkeit, nicht den Sinn im Zusammenhang. Nachprüfen lässt sich das mit `node scripts/check-quotes.mjs theorie/GSP-Theorie.md`: Alle Zitattexte werden gefunden. Artikeltitel in Belegposition, die in den Sammlungen anders gesetzt sind, zählt das Skript seit dem 10.11.2026 getrennt und meldet sie nicht mehr als fehlend.
-- Die verbindende Prosa ist Rekonstruktion, kein Zitat. Der GSP würde schon die Form einer Zitatsammlung ablehnen; das Vorwort sagt das selbst.
+## Frühere Prüfungen
 
-## Die Ableitung
+Der Ordner [pruefungen/](pruefungen/) enthält die Berichte vom Oktober und November 2026. Sie sind unverändert geblieben, weil sie festhalten, was damals geprüft wurde. Sie benutzen noch die alten Nummern und Abkürzungen. Ihre Ergebnisse sind in die vier Dokumente eingearbeitet; zum Verständnis braucht man sie nicht.
 
-[GSP-Ableitung.md](GSP-Ableitung.md) schreibt die Argumente als ausdrückliche Ableitungen aus: Frage, Voraussetzungen (V), Schritte mit Stellenangabe, Ergebnis (Also), Abgrenzung.
-
-- 18 Kapitel in der Ordnung der Zitatsammlung, 141 Abschnitte. Für die Grundbegriffe ist der Gang zusätzlich in den systematischen Texten nachvollzogen (GS 2-10 „Der Wert“, die Serie „Die Konkurrenz der Kapitalisten“, GS 3-25 Nachtrag, GS 4-97 „Der Staatshaushalt“).
-- Keine wörtlichen Zitate. Überbrückungen, die nicht ausdrücklich im GSP stehen, sind mit (R) markiert; Grenzen und Einwände mit ⚑.
-- Anhang A ordnet die Kapitel nach ihrer sachlichen Begründung, Anhang B sammelt die offenen Stellen, Anhang C löst die Kurztitel in Datei und Zeile unter [../sources/](../sources/) auf.
-- Anhang B ist mit den [Angriffspunkten](../angriffspunkte/README.md) und den [Forschungsfeldern](../angriffspunkte/forschungsfelder.md) abgeglichen; welcher offene Punkt wo weiterbearbeitet wird, steht in den Forschungsfeldern.
-
-## Prüfungen und Korrekturen
-
-| Datei | Inhalt | Ergebnis |
+| Bericht | Worum es ging | Was daraus wurde |
 |---|---|---|
-| [pruefungen/2026-10-11-review-manuel.md](pruefungen/2026-10-11-review-manuel.md) | Review der ersten Fassung: Form (Zitatcollage statt Ableitung), Zeitschichten, Lücken, defekte Quellenangaben | eingearbeitet in die zweite Fassung |
-| [pruefungen/2026-10-11-externe-kritik.md](pruefungen/2026-10-11-externe-kritik.md) | Externe Kritik der zweiten Fassung: zwei falsche Heftangaben, Sinnverschiebungen (10.4, 7.8, 3.3, 17.3), Verkürzungen | geprüft in der Korrekturliste |
-| [pruefungen/2026-10-11-korrekturliste.md](pruefungen/2026-10-11-korrekturliste.md) | Prüfung dieser Kritik an den Primärtexten: 7 bestätigte Fehler, 4 Präzisierungen, 2 Punkte, in denen die Kritik überzieht | eingearbeitet in die dritte Fassung |
-| [pruefungen/2026-10-12-review-3.md](pruefungen/2026-10-12-review-3.md) | Review der dritten Fassung: „gelungene Rekonstruktion“, aber Verdichtung in der Prosa (2.3, 3.3, 5.3, 7.4, 16.2, 17.3); Lücken bei Psychologie, Frauenfrage, Wissenschaftskritik | Prosa präzisiert (Fassung vom 12.10.); Einwände gegen GSP-Sätze selbst als [Angriffspunkte 09–13](../angriffspunkte/README.md) |
-| [pruefungen/2026-10-12-astra-pruefung.md](pruefungen/2026-10-12-astra-pruefung.md) | Astras Prüfung der dritten Fassung mit sieben Entwürfen ([pruefungen/2026-10-12-astra-entwuerfe/](pruefungen/2026-10-12-astra-entwuerfe/)): Geldersatz, Inflation, Wachstumszwang, Profitrate, Klimapolitik, Krise, Wechselkurs | Korrekturen in der Fassung mit 1508 Zitaten; Einwände als [Angriffspunkte 14–21](../angriffspunkte/README.md) |
-| [pruefungen/2026-10-13-gesamtkritik.md](pruefungen/2026-10-13-gesamtkritik.md) | Quellenkritisches Gesamtgutachten zur Ableitung: Beweisstatus, Typen von Voraussetzung und Notwendigkeit, Einzelkritik zu allen 18 Kapiteln | [geprüft](pruefungen/2026-10-13-gesamtkritik-pruefung.md): Darstellung an rund 20 Stellen korrigiert (Einschränkungen des GSP wiederhergestellt, „Also“-Sätze begrenzt); neuer Befund zu [19](../angriffspunkte/19-von-der-konkurrenz-zur-krise.md), Ergänzungen zu 09 und 14 |
-| [pruefungen/2026-10-13-vertiefung.md](pruefungen/2026-10-13-vertiefung.md) | manuels Vertiefung der stärksten Angriffspunkte (23+22, 24+03, 02+25, 19, 15, 01) | [geprüft](pruefungen/2026-10-13-vertiefung-pruefung.md): Fundstellen stimmen; 23 und 19 überziehen gegenüber dem Text, 15 hat ein eigenes GSP-Maß; Akten 02, 15, 19, 22, 23, 24 überarbeitet |
-| [pruefungen/2026-10-13-schrittpruefung.md](pruefungen/2026-10-13-schrittpruefung.md) | manuels Schrittprüfung der Ableitung nach Texttreue, Argumenttreue und Schlüssigkeit, mit [Register aller 801 Schritte](pruefungen/2026-10-13-schrittpruefung-register.md) und 170 Prüfhinweisen | [geprüft](pruefungen/2026-10-13-schrittpruefung-pruefung.md): der behauptete Wiedergabefehler (3.3) steht so im Volltext; Darstellung korrigiert in 1.4, 3.1, 4.3, 4.7, 6.2, 9.5, 11.6, 18.1 und 18.10; neue Einwände zu Wertgröße (2.3), Kapitalzweck (2.5) und Staatskredit (7.8) |
-| [pruefungen/2026-10-13-nachpruefung.md](pruefungen/2026-10-13-nachpruefung.md) | manuels Nachprüfung der Angriffspunkte nach PR #5 (23+22, 24+03, 02+25, 19+16, 15+20) mit Vorschlag einer Akte 26 zur Wahl | [geprüft](pruefungen/2026-10-13-nachpruefung-pruefung.md): Fundstellen stimmen; 23, 24, 25, 19 und 15 schon so in den Akten; Gegenrede in 16 korrigiert (§ 7 begründet das Wachstum vor der Konkurrenz), 20 enger gefasst, 02 und 23 ergänzt; [Angriffspunkt 26](../angriffspunkte/26-wahl-als-ermaechtigung.md) angelegt, enger als vorgeschlagen |
-| [pruefungen/2026-10-13-schwachstellen.md](pruefungen/2026-10-13-schwachstellen.md) | manuels Liste von 16 Schwachstellen nach Schweregrad, von Zirkeln in Staat und Bewusstsein bis zu Begriffsunschärfen | [geprüft](pruefungen/2026-10-13-schwachstellen-pruefung.md): sechs treffen unsere Darstellung (Handelsbilanz 6.6, relativer Mehrwert 3.3, Geschlechterrollen 8.11, Gesundheitswesen 8.3, New Economy 4.8, Faschismus 9.5) und sind korrigiert; die Grundsatzeinwände zu Staatszweck (7.6), Zirkel (7.1) und Bewusstsein (1.5) treffen eine Lesart, die die Ableitung ausschließt, und sind mit ihrem offenen Kern vermerkt |
-| [pruefungen/2026-11-10-bestandskritik.md](pruefungen/2026-11-10-bestandskritik.md) | Kritik des ganzen Bestands: Zustand des Repositorys, Treue zum GSP, Neubewertung aller Angriffspunkte auf einer Skala (Befund und Gewicht), ein zweites Muster (was der Zweck nicht bestimmt), sieben neue Punkte | umgesetzt: Skripte und Verweise berichtigt, Gesamtdarstellung und Kern überarbeitet, Akten 32 bis 38 angelegt; eine eigene Fehldiagnose zum Sozialstaat an der Quelle berichtigt (Abschnitt 3.1) |
-
-## Was sich als tragfähig erwiesen hat
-
-Alle Prüfungen bestätigen die Kernthesen als GSP-nah und sauber wiedergegeben, unter anderem: Erklären statt Idealvergleich; Wert als Eigentums- und Gewaltverhältnis; der Lohn kauft die Verfügung über die Arbeitskraft; Ausbeutung vermittelt durch den freien Austausch; fiktives Kapital als reale Verfügungsmacht; Unterschied zwischen praktischem Zwang zum Gelderwerb und Zustimmung zum Kapitalismus; Staat als ideeller Gesamtkapitalist; Sozialstaat als Umverteilung innerhalb der Klasse; Wahl als Ermächtigung; ‚Kriegsgründe entstehen im Frieden‘; keine Geschichtsteleologie und kein selbsttätiger Zusammenbruch. Die dritte Review hebt außerdem hervor: Konkurrenz als Rückwirkung der gegeneinander betätigten Interessen (3.5), fiktives Kapital als wirksame, aber an künftige Erträge gebundene Verfügungsmacht (4.1–4.6).
-
-## Offene Fragen
-
-- **Ableitungsordnung.** Die Zitatsammlung bleibt nach Themen geordnet. Die [Ableitung](GSP-Ableitung.md) behält dieselbe Ordnung, markiert Vorgriffe und gibt in Anhang A die sachliche Reihenfolge der Begründung an.
-- **Gegenstellen, die noch fehlen:** Die Reichweitenhinweise des Kerns nennen Stellen (zu 7.5, 8.1, 8.7, 10.5, 15.1, 16.2), die in Zitatsammlung und Ableitung noch nicht eingearbeitet sind. Liste mit Fundorten in den [Forschungsfeldern](../angriffspunkte/forschungsfelder.md).
-- **Dünne Kapitel:** Psychologie (Systematik der Psychologieschrift nicht nachgebildet), Lage der Frau, Identitätspolitik, Soziologie und Wissenschaftskritik. Die Bücher liegen nicht vor. Siehe [../angriffspunkte/forschungsfelder.md](../angriffspunkte/forschungsfelder.md).
-- **Was manuels Vorlage vom 12.10. für die Rekonstruktion vorschlägt:** in Kapitel 11 staatlichen Kriegszweck, Motiv des Widerstands und Veränderung der Lebensverhältnisse trennen; in Kapitel 15 klären, ob „praktiziertes Urteil“ die Fortdauer der Gewohnheit erklären soll; in Kapitel 18 Erklärung, Überzeugungsbildung und gemeinsame Praxis unterscheiden. Ausgearbeitet als [Angriffspunkte 22–25](../angriffspunkte/README.md); in der Ableitung als Anmerkungen zu 11.6, 18.1 und 18.10 vermerkt, in der Zitatsammlung noch nicht eingearbeitet.
-
-## Herkunft
-
-Zitatsammlung und Ableitung werden im Projekt ‚GSP‘ bearbeitet und hier als Kopie geführt. Neue Fassungen ersetzen die Dateien; ältere bleiben in der Git-Historie.
+| [Erste Durchsicht](pruefungen/2026-10-11-review-manuel.md) | die Form der ersten Fassung und falsche Quellenangaben | zweite Fassung der Zitatsammlung |
+| [Externe Kritik](pruefungen/2026-10-11-externe-kritik.md) mit [Korrekturliste](pruefungen/2026-10-11-korrekturliste.md) | verschobene und verkürzte Wiedergaben | sieben Fehler bestätigt und berichtigt; in zwei Punkten ging die Kritik zu weit |
+| [Dritte Durchsicht](pruefungen/2026-10-12-review-3.md) | zu dichte Formulierungen, Lücken bei Psychologie und Frauenfrage | Text präzisiert, mehrere Angriffspunkte angelegt |
+| [Prüfung der ökonomischen Kapitel](pruefungen/2026-10-12-astra-pruefung.md) | Bankgeld, Inflation, Wachstum, Profitrate, Klima, Krise, Wechselkurs | acht Angriffspunkte |
+| [Gesamtkritik](pruefungen/2026-10-13-gesamtkritik.md) und ihre [Überprüfung](pruefungen/2026-10-13-gesamtkritik-pruefung.md) | alle achtzehn Kapitel der Ableitung | an rund zwanzig Stellen Einschränkungen wiederhergestellt, die der GegenStandpunkt selbst macht |
+| [Vertiefung](pruefungen/2026-10-13-vertiefung.md) und ihre [Überprüfung](pruefungen/2026-10-13-vertiefung-pruefung.md) | die stärksten Einwände | zwei Einwände enger gefasst, weil sie mehr behaupteten, als die Texte hergeben |
+| [Schrittprüfung](pruefungen/2026-10-13-schrittpruefung.md) und ihre [Überprüfung](pruefungen/2026-10-13-schrittpruefung-pruefung.md) | jeder der 801 Schritte der Ableitung | neun Abschnitte berichtigt, drei neue offene Fragen |
+| [Nachprüfung](pruefungen/2026-10-13-nachpruefung.md) und ihre [Überprüfung](pruefungen/2026-10-13-nachpruefung-pruefung.md) | die überarbeiteten Angriffspunkte | neuer Angriffspunkt zur Wahl |
+| [Liste der Schwachstellen](pruefungen/2026-10-13-schwachstellen.md) und ihre [Überprüfung](pruefungen/2026-10-13-schwachstellen-pruefung.md) | sechzehn vermutete Schwächen | sechs trafen unsere Darstellung und sind berichtigt, die Grundsatzeinwände trafen den Text nicht |
+| [Kritik des ganzen Bestands](pruefungen/2026-11-10-bestandskritik.md) | alle Dokumente und Urteile | Urteile neu bewertet, sieben neue Angriffspunkte |
