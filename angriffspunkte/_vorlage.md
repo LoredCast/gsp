@@ -1,45 +1,48 @@
-# NN Titel als Frage
+# Titel als Frage, die ohne Vorwissen verständlich ist
 
-**Status:** offen | in der Korrespondenz | zurückgestellt | abgeschlossen · **Befund:** trägt | trägt eingeschränkt | offene Frage | schwach | erledigt · **Gewicht:** hoch | mittel | gering · **Stand:** TT.MM.JJJJ
+**Urteil:** Der Einwand trägt | Der Einwand trägt zum Teil | Noch nicht entschieden | Der Einwand ist schwach | Erledigt · **Gewicht:** hoch | mittel | gering | keines · **Stand:** Datum · **Bearbeitung:** offen | im Briefwechsel | abgeschlossen
 
-**Einschätzung:** Zwei bis drei Sätze: was der Einwand trifft, was nicht, und woran er hängt. Befund und Gewicht sind getrennt anzugeben (siehe [README](README.md), Abschnitt ‚Bewertung‘).
+**Wer hat recht?** Eine Seite nennen und mit *weil* begründen. Auch sagen, worin die andere Seite recht behält. Drei bis sechs Sätze, die jemand versteht, der weder den Artikel noch die anderen Punkte kennt.
 
-## These
+## Der Einwand
 
-Was genau behauptet wird, in zwei bis vier Sätzen. Eine bestimmte Aussage des GSP, kein Formbegriff. Hier steht der geltende Stand, nicht der Weg dorthin.
+Was genau behauptet wird, in zwei bis vier Sätzen. Es geht um eine bestimmte Aussage des GSP. Hier steht der geltende Stand, nicht der Weg dorthin.
 
 ## Was der GSP sagt
 
 - „Wörtliches Zitat.“
-  ‚Titel‘, GS x-yy, Abschnitt, `sources/<datei>.md:<zeile>` ([online](https://de.gegenstandpunkt.com/artikel/…))
+  [*Titel des Artikels*](https://de.gegenstandpunkt.com/artikel/…), Heft x-yy, Abschnitt
 
-In „…“ steht nur Wortlaut aus `sources/` oder `korrespondenz/`; `scripts/check-quotes.mjs` prüft das. Titel und eigene Formulierungen stehen in ‚…‘, Zitate aus externen Texten in »…«. Zitate, die nur auf der Website stehen, mit „(nur online)“ in derselben Zeile markieren; das Skript überspringt sie dann.
+In „…“ steht nur, was wörtlich in den Quellen oder im Briefwechsel steht. Eigene Formulierungen stehen in ‚…‘, Zitate anderer Autoren in »…«. Zitate, die nur auf der Website stehen, bekommen in derselben Zeile den Zusatz „(nur online)“.
 
 ## Wo der GSP selbst unterscheidet
 
-Stellen, an denen der GSP die Unterscheidung, die der Einwand verlangt, schon macht oder seine Aussage selbst begrenzt. Dieser Abschnitt entfällt nur, wenn danach gesucht und nichts gefunden wurde; dann das hier sagen.
+Stellen, an denen er die Unterscheidung schon macht, die der Einwand verlangt. Wenn danach gesucht und nichts gefunden wurde, das sagen.
 
-## Stärkste Gegenrede
+## Was dagegen spricht
 
 Die beste Antwort, die der GSP geben könnte, möglichst mit eigener Textstelle.
 
 ## Was bleibt
 
-Was nach der Gegenrede noch offen ist. Woran man eine Antwort erkennen würde, die den Punkt klärt (Erfolgskriterium).
+Was nach der Gegenrede noch offen ist, und woran man eine Antwort erkennen würde, die den Punkt klärt.
 
-## Nicht weiterverfolgen
+## Was man nicht behaupten sollte
 
-Varianten des Einwands, die nicht halten, mit Grund. Bei Bedarf in [verworfen.md](verworfen.md) übernehmen.
+Varianten des Einwands, die nicht halten, mit Grund.
 
-## Weiterarbeiten
+## Was noch zu prüfen ist
 
-- Suchbefehle: `rg -n -i "…" sources/`
-- Texte, die noch zu lesen sind; fehlende Quellen.
+Texte, die noch zu lesen sind, fehlende Quellen, Suchbefehle.
 
-## Außenstimmen aus externen Texten
+## Was andere Autoren dazu sagen
 
-- **Autor, Titel** (Verweis auf `../extern/<ordner>/auswertung.md`): was der Text zu diesem Punkt beiträgt und ob seine eigene Antwort hält. Entfällt, wenn keine Auswertung den Punkt berührt.
+Autor, Titel und Link zur Auswertung: was der Text zu dieser Frage beiträgt und ob seine eigene Antwort hält.
 
-## Herkunft
+## Woher der Punkt stammt
 
-Wo der Punkt entstanden und diskutiert worden ist (Briefe, Entwürfe, Bewertungen, Prüfberichte). Frühere Fassungen der These und Korrekturen stehen hier mit Datum, nicht in den Abschnitten darüber.
+Wo er entstanden ist und wie er sich geändert hat, mit Datum.
+
+---
+
+**Regeln für die Sprache:** Andere Punkte, Artikel und Abschnitte mit ihrem Titel nennen und verlinken, nicht mit Nummern. Keine Kürzel, die man nachschlagen muss. Kein Urteil ohne *weil*.
