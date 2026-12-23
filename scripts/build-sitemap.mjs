@@ -170,13 +170,16 @@ const tree = [
   '├── README.md',
   '├── sources/',
   ...files.map((file, index) => `│   ${index === files.length - 1 ? '└' : '├'}── ${file}`),
-  '├── theorie/        # Theorieschrift und ihre Prüfungen',
+  '├── theorie/        # die Theorie in vier Dokumenten, dazu frühere Prüfungen',
   '│   ├── GSP-Gesamtdarstellung.md',
   '│   ├── GSP-Kern.md',
-  '│   ├── GSP-Theorie.md',
   '│   ├── GSP-Ableitung.md',
+  '│   ├── ableitung/   # die achtzehn Kapitel der Ableitung',
+  '│   ├── GSP-Theorie.md',
+  '│   ├── zitate/      # die achtzehn Kapitel der Zitatsammlung',
   '│   └── pruefungen/',
-  '├── angriffspunkte/  # Probleme, Inkonsistenzen, offene Fragen',
+  '├── angriffspunkte/  # Einwände und offene Fragen, je mit Urteil und Begründung',
+  '├── neue-texte/      # Auswertungen neuer Ausgaben und der Weltlage',
   '├── korrespondenz/   # Briefwechsel, Entwürfe, Bewertungen',
   '│   ├── entwuerfe/',
   '│   └── bewertungen/',
@@ -196,12 +199,13 @@ const readme = `# gsp: GegenStandpunkt source collection
 
 ## Arbeitsstand
 
-Dieses Repository dient dazu, die Theorie des GegenStandpunkt (GSP) korrekt herauszuarbeiten und ebenso ihre Probleme, Inkonsistenzen und die Bereiche, die sie nicht erklären oder erfassen kann. Neben den Primärtexten in \`sources/\` gibt es vier Arbeitsordner:
+Dieses Repository dient dazu, die Theorie des GegenStandpunkt (GSP) korrekt herauszuarbeiten und ebenso ihre Probleme und die Bereiche, die sie nicht erklärt. Wer nur eines lesen will, liest die [Gesamtdarstellung](theorie/GSP-Gesamtdarstellung.md). Neben den Primärtexten in \`sources/\` gibt es fünf Arbeitsordner:
 
-- **[theorie/](theorie/)**: [GSP-Gesamtdarstellung.md](theorie/GSP-Gesamtdarstellung.md), der zusammenhängende Lesetext mit Theorie, Einwänden und Bilanz; [GSP-Kern.md](theorie/GSP-Kern.md), was jeder bisherigen Prüfung standhält; [GSP-Theorie.md](theorie/GSP-Theorie.md), die Rekonstruktion aus den Zeitschriftenartikeln, nach Themen geordnet und mit wörtlichen, geprüften Zitaten belegt; [GSP-Ableitung.md](theorie/GSP-Ableitung.md), dieselben Argumente als Ableitung in Prämissen, Schritten und Schlüssen; dazu die Prüfungen, zuletzt die [Bestandskritik vom 10.11.2026](theorie/pruefungen/2026-11-10-bestandskritik.md).
-- **[angriffspunkte/](angriffspunkte/)**: die bisher erarbeiteten Probleme und offenen Fragen, je eine Datei mit These, GSP-Fundstellen, stärkster Gegenrede, Stand und Suchansätzen, alle nach Befund und Gewicht bewertet; dazu verworfene Einwände und noch offene Forschungsfelder.
-- **[korrespondenz/](korrespondenz/)**: der Briefwechsel mit dem GSP-Verlag, alle Antwortentwürfe und ihre Bewertungen.
-- **[extern/](extern/)**: Texte von außerhalb des GSP (Interviews, Bücher, Hausarbeiten), je mit einer Auswertung, was der GSP zu ihnen sagen würde und wer in welcher Frage stärker ist; was daraus für Theorie und Angriffspunkte folgt, ist in die übrigen Ordner übernommen.
+- **[theorie/](theorie/)**: die Theorie in vier Dokumenten. Die [Gesamtdarstellung](theorie/GSP-Gesamtdarstellung.md) ist der Lesetext mit Theorie, Einwänden und Bilanz. Der [feste Kern](theorie/GSP-Kern.md) sammelt, was jeder Prüfung standhält, und sagt, warum. Die [Ableitung](theorie/GSP-Ableitung.md) führt die Argumente Schritt für Schritt aus, die [Zitatsammlung](theorie/GSP-Theorie.md) belegt sie mit wörtlichen, geprüften Zitaten.
+- **[angriffspunkte/](angriffspunkte/)**: die Einwände und offenen Fragen, je eine Datei mit Urteil, Begründung, Belegen und stärkster Gegenrede. Die [Übersicht](angriffspunkte/README.md) sagt zu jedem, wer recht hat und weshalb.
+- **[neue-texte/](neue-texte/)**: Auswertungen neuer Ausgaben des GSP und der Ereignisse, an denen sich seine Aussagen prüfen lassen, zuletzt zu [Heft 4-26 und der Weltlage im Dezember 2026](neue-texte/2026-12-23-heft-4-26-und-weltlage.md).
+- **[extern/](extern/)**: Texte von außerhalb des GSP (Interviews, Bücher, Hausarbeiten), je mit einer Auswertung, was der GSP zu ihnen sagen würde und wer in welcher Frage recht hat.
+- **[korrespondenz/](korrespondenz/)**: der Briefwechsel mit dem Verlag, die Antwortentwürfe und ihre Bewertungen.
 
 Zitate in Arbeitsdateien lassen sich mit \`node scripts/check-quotes.mjs <dateien>\` gegen \`sources/\` prüfen.
 
@@ -250,7 +254,7 @@ The category names are those of the existing extraction, not a new editorial tax
 ${tree}
 \`\`\`
 
-The \`sources/\` files are the materials; \`docs/sitemap/\` is generated navigation, not an additional article collection. The generator reads the materials without rewriting them. The working folders \`theorie/\`, \`angriffspunkte/\`, \`korrespondenz/\` and \`extern/\` are not part of the ${count(articleCount)}-article total; each has its own README.
+The \`sources/\` files are the materials; \`docs/sitemap/\` is generated navigation, not an additional article collection. The generator reads the materials without rewriting them. The working folders \`theorie/\`, \`angriffspunkte/\`, \`neue-texte/\`, \`extern/\` and \`korrespondenz/\` are not part of the ${count(articleCount)}-article total.
 
 ## Reading and searching
 

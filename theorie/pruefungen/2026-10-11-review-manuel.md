@@ -1,6 +1,6 @@
 # Review der ersten Fassung von GSP-Theorie.md
 
-> Von manuel am 11.10.2026 in den Projekt-Chat gestellt. Der Prüfer hatte die Primärtexte nicht vorliegen. Die Punkte wurden im Thread „GSP-Theorie aus Primärtexten“ an den Primärtexten geprüft und in die zweite Fassung eingearbeitet (Stand 11.10., 18:37). Offen geblieben ist nur die Frage nach der Ableitungsordnung, siehe [../README.md](../README.md#offene-fragen).
+> Von manuel am 11.10.2026 in den Projekt-Chat gestellt. Der Prüfer hatte die Primärtexte nicht vorliegen. Die Punkte wurden im Thread „GSP-Theorie aus Primärtexten“ an den Primärtexten geprüft und in die zweite Fassung eingearbeitet (Stand 11.10., 18:37). Offen geblieben ist nur die Frage nach der Ableitungsordnung, siehe [../README.md](../README.md).
 
 **Kurzurteil:** In den Kernthesen trifft das Dokument den GSP gut. Vollständig ist es aber nicht, und „genau so“ würde der GSP es kaum unterschreiben. Der Hauptgrund liegt weniger bei einzelnen Thesen als in der Form.
 

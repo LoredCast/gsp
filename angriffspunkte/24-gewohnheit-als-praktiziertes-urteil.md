@@ -1,38 +1,38 @@
-# 24 Gewohnheit als „praktiziertes Urteil“: Was wirkt, wenn das Urteil verworfen ist?
+# Was wirkt in einer Gewohnheit, wenn das Urteil verworfen ist?
 
-**Status:** offen · **Befund:** trägt · **Gewicht:** hoch · **Stand:** 10.11.2026
+**Urteil:** Der Einwand trägt · **Gewicht:** hoch · **Stand:** 23. Dezember 2026 · **Bearbeitung:** offen
 
-**Einschätzung:** Trifft eine Zweideutigkeit im Begriff „Urteil“, die der GSP in derselben Antwort selbst anlegt. Gestützt durch Hegels Begriff der Gesinnung als Gewohnheit aus Einrichtungen (§ 268).
+**Wer hat recht?** Der Einwand, weil der GegenStandpunkt zwei Dinge sagt, die nicht zusammenpassen. Eine Gewohnheit sei nichts Automatisches, sondern ein praktiziertes Urteil. Und wer seinen Fehler eingesehen hat, habe ihn damit noch nicht abgelegt. Dann wirkt etwas weiter, das der Betreffende nicht mehr für richtig hält. Ein Urteil, das niemand mehr fällt, ist keines. Was es ist und wodurch es verschwindet, müsste der GegenStandpunkt sagen. Die Frage danach, wie lange eine Gewohnheit weiterwirkt, weist er aber ab.
 
-## These
+## Der Einwand
 
 Der GSP sagt, Gewohnheit sei „etwas ganz anderes als ein Automatismus, nämlich ein praktiziertes Urteil“. In derselben Antwort räumt er ein, dass die Einsicht „nicht automatisch zusammen“ fällt mit der Korrektur des gewohnheitsmäßig betätigten Maßstabs. Dann wirkt etwas weiter, das die Person nach ihrer eigenen Einsicht nicht mehr vertritt. Ein Urteil ist das nur noch im Sinn seiner Herkunft und seines Inhalts, nicht im Sinn gegenwärtiger Zustimmung. Dass eine Gewohnheit aus Urteilen entstanden ist, beweist nicht, dass ihre Fortdauer aus einem jetzt vertretenen Urteil erklärt ist.
 
-Dieser Punkt vertieft [03](03-psychologie-fortwirkung-und-entschluss.md), der die Antwort GS 2-18 behandelt.
+Dieser Punkt vertieft [*Ist es ein Widerspruch, dass eine Störung ihre Gründe überlebt?*](03-psychologie-fortwirkung-und-entschluss.md), der die Antwort aus Heft 2-18 behandelt.
 
 ## Was der GSP sagt
 
 - **Der Fall stand schon in der Zuschrift:** Der Leser von 2021 bringt genau das Beispiel, an dem sich der Punkt entscheidet: „So mag sich der dem Patriotismus Abgewandte zwar in seiner neuen Stellung zum Vaterstaat zurechtfinden, das gewohnte Gefühl und Gänsehaut schaudert ihm dennoch, zumindest eine Zeit, wenn ihm das Gedudel der Hymne um die Ohren fliegt.“ Dazu beruft er sich auf Karl Held, der in einer Tonaufzeichnung gesagt habe, das Abgewöhnen der Heuchelei brauche einen Zeitraum („gesprochen wurde von Jahren“). Die Antwort der Redaktion ist also eine Antwort auf diesen Fall.
-  GS 4-21, Zuschrift, `sources/14-linke-arbeiterbewegung-marxismus-kritik.md:26773`
+  [*Zuschrift zur Psychologie des bürgerlichen Individuums*](https://de.gegenstandpunkt.com/artikel/zuschrift-zu-psychologie-buergerlichen-individuums-0), Heft 4-21, Zuschrift
 - Die These im Zusammenhang: „Gewohnheit ist aber etwas ganz anderes als ein Automatismus, nämlich ein praktiziertes Urteil; du setzt das in eins als Ausdruck von Determination.“
-  „Zuschrift zu ‚Die Psychologie des bürgerlichen Individuums‘“, Antwort der Redaktion, GS 4-21, Abschnitt III, `sources/14-linke-arbeiterbewegung-marxismus-kritik.md:26799` (Artikel ab Zeile 26766, [online](https://de.gegenstandpunkt.com/artikel/zuschrift-zu-psychologie-buergerlichen-individuums-0))
+  „Zuschrift zu ‚Die Psychologie des bürgerlichen Individuums‘“, Antwort der Redaktion, [*Zuschrift zur Psychologie des bürgerlichen Individuums*](https://de.gegenstandpunkt.com/artikel/zuschrift-zu-psychologie-buergerlichen-individuums-0), Heft 4-21, Abschnitt III
 - Das Zugeständnis: Urteile werden zur Gewohnheit, „die sich am Ende sogar in unmittelbarer Form als Gefühl, ohne neuerliche Anstrengung des Gedankens betätigen. Was die natürlich auch uns geläufige Erfahrung mit einschließt, dass sich Gefühlsurteile durchaus von Verstandesurteilen unterscheiden. Die gewonnene Einsicht über das moralische Denken fällt nicht automatisch zusammen mit der Korrektur des als Gefühlsurteil angelegten und gewohnheitsmäßig betätigten Maßstabs.“
-  ebd., `sources/14-…:26797`
+  ebenda
 - Die Grenze: Dass der Mensch „nicht immer will, was er als vernünftig eingesehen haben will“, spreche „keineswegs dafür, dass es zwangsläufig den Menschen bestimmende Gründe geben müsse, die außerhalb dessen liegen, was da in Gegensatz zueinander gerät“. „Mit dem Verweis auf die Gewohnheit hat man nichts erklärt von dem, was da an Urteilen gefällt wird“.
-  ebd., `sources/14-…:26795`
+  ebenda
 - Die Frage nach der Dauer wird abgewiesen: „Offen ist da für dich nur noch die Frage, in welchem Kräfteverhältnis die beiden Instanzen stehen und wie lange die Macht der Gewohnheit wohl zum Abklingen braucht. Damit bist du mitten drin in der psychologischen Weltanschauung, dass der Mensch ein Problem mit sich und den Kräften in seiner Psyche hat.“
-  ebd., `sources/14-…:26801`
+  ebenda
 - In Analysen beschreibt der GSP Habitualisierung selbst. Schule: Die Schüler lernen „im Sinne einer Selbstverständlichkeit, die eine tagein tagaus geübte Praxis für sie annimmt“; „Der freie Schülerwille wird nicht negiert: Er wird praktisch daran gewöhnt“; die Lehre „bleibt haften“.
-  „Schule der Konkurrenz“, GS 3-20, Abschnitt I.4 a) „Erfolgsmoral – oder: Die Macht der Gewohnheit“, `sources/4-lohnarbeit-lohnkampf-gewerkschaften.md:32321` bis `:32325` (Artikel ab Zeile 32243, [online](https://de.gegenstandpunkt.com/artikel/schule-konkurrenz))
+  [*Schule der Konkurrenz*](https://de.gegenstandpunkt.com/artikel/schule-konkurrenz), Heft 3-20, Abschnitt I.4 a) „Erfolgsmoral – oder: Die Macht der Gewohnheit“
 - Nationalismus als „zeitlebens geschulte und praktizierte *Gewohnheit*“, die Staatsbürgern „‚in Fleisch und Blut übergegangen‘, ihnen also zu ihrer ‚zweiten Natur‘ geworden ist“.
-  „Erdoğan vs. Özdemir“, GS 3-16, `sources/15-ideologien-moral-religion-weltanschauung.md:4150` ff. (Artikel ab Zeile 4117, [online](https://de.gegenstandpunkt.com/artikel/erdogan-vs-oezdemir))
+  [*Erdoğan vs. Özdemir*](https://de.gegenstandpunkt.com/artikel/erdogan-vs-oezdemir), Heft 3-16
 - Rassismus: Die Konkurrenz liefert die Maßstäbe, „nach denen sie sich selbst und andere gewohnheitsmäßig beurteilen, also schon *wahrnehmen*“.
-  „Zum Beispiel Ferguson“, GS 1-15, Abschnitt 4, `sources/7-nation-volk-rechte-ideologien-rassismus.md:45427` (Artikel ab Zeile 45362, [online](https://de.gegenstandpunkt.com/artikel/rassismus-usa))
+  [*Zum Beispiel Ferguson*](https://de.gegenstandpunkt.com/artikel/rassismus-usa), Heft 1-15, Abschnitt 4
 
-## Stärkste Gegenrede
+## Was dagegen spricht
 
 1. „Praktiziertes Urteil“ ist eine Inhaltsbestimmung, keine Kausaltheorie. Der GSP bestreitet nicht, dass eine Gewohnheit fortwirkt; er bestreitet, dass der Verweis „weil gewohnt“ den Inhalt erklärt. Einer, der bei der Nationalhymne erschaudert, betätigt ein Urteil über die Nation, auch wenn er es nicht jedes Mal neu fällt.
-2. Der GSP vertritt keinen naiven Voluntarismus. Er weist ausdrücklich zurück, man könne eingesehene Unarten „jederzeit“ wieder lassen (GS 4-21, Abschnitt I, `sources/14-…:26781`). Die Freiheit, die er behauptet, ist die Freiheit, sich etwas zu erklären, nicht die, eine Praxis sofort abzulegen.
+2. Der GSP vertritt keinen naiven Voluntarismus. Er weist ausdrücklich zurück, man könne eingesehene Unarten „jederzeit“ wieder lassen ([*Zuschrift zur Psychologie des bürgerlichen Individuums*](https://de.gegenstandpunkt.com/artikel/zuschrift-zu-psychologie-buergerlichen-individuums-0), Heft 4-21, Abschnitt I). Die Freiheit, die er behauptet, ist die Freiheit, sich etwas zu erklären, nicht die, eine Praxis sofort abzulegen.
 3. Der Konflikt bleibt bei ihm innerhalb der Person: Gefühlsurteil gegen Verstandesurteil. Er braucht dafür keine zweite, „für Wille & Bewusstsein unzugängliche“ Instanz.
 
 ## Was bleibt
@@ -44,28 +44,32 @@ Dieser Punkt vertieft [03](03-psychologie-fortwirkung-und-entschluss.md), der di
 - Empirisch: Die Gewohnheitsforschung beschreibt Gewohnheiten als Reaktionen, die in wiederkehrenden Situationen ausgelöst werden und gegenüber geänderten Zielen träge sind. Wendy Wood und Dennis Rünger fassen zusammen, dass Gewohnheiten entstehen, wenn Menschen ihre Ziele verfolgen, indem sie im selben Kontext dieselben Reaktionen wiederholen; danach werden sie zur effizienten Standardreaktion (Annual Review of Psychology 67, 2016, S. 289–314, [DOI](https://doi.org/10.1146/annurev-psych-122414-033417); geprüft ist nur das Abstract). Ein Feldexperiment mit 25.200 Wahlberechtigten fand, dass eine durch Zufall angestoßene Wahlteilnahme die Teilnahme an der nächsten Wahl erhöht (Gerber, Green, Shachar, American Journal of Political Science 47(3), 2003, S. 540–550, [DOI](https://doi.org/10.1111/1540-5907.00038)). Das widerlegt den GSP nicht, zeigt aber, dass eine frühere Handlung zur späteren beiträgt, ohne dass ein neues Urteil dazwischen nachgewiesen wäre.
 - Vorsicht bei einem dritten Beleg aus manuels Vorlage: Dass Stress das Verhalten von zielgerichteter zu gewohnheitsmäßiger Steuerung verschiebt (Schwabe, Wolf, Behavioural Brain Research 219(2), 2011, [DOI](https://doi.org/10.1016/j.bbr.2010.12.038)), ist in zwei vorregistrierten Replikationen nicht bestätigt worden (Smeets u. a., Neurobiology of Stress 23, 2023, [DOI](https://doi.org/10.1016/j.ynstr.2023.100528)). Nicht als tragenden Beleg verwenden.
 
-## Nicht weiterverfolgen
+## Was seit November 2026 dazugekommen ist
 
-- ‚Der GSP behauptet, man könne jederzeit umdenken und anders handeln‘: GS 4-21 weist genau das zurück.
+Der Artikel über den Potsdamer Parteitag der Linken (Heft 3-26) erklärt die Heimatliebe der Wutbürger so: Für die Heimat spreche nichts anderes, „als dass man in sie eingehaust und ihre Härten schon gewohnt ist“. Hier ist die Gewohnheit der ganze Grund. Ein Urteil über die Heimat kommt nicht vor, der Text sagt sogar, dass es keine Gründe für sie gibt. Dann gilt auch hier nicht, dass Gewohnheit ein praktiziertes Urteil sei.
+
+## Was man nicht behaupten sollte
+
+- ‚Der GSP behauptet, man könne jederzeit umdenken und anders handeln‘: [Heft 4-21](https://de.gegenstandpunkt.com/artikel/zuschrift-zu-psychologie-buergerlichen-individuums-0) weist genau das zurück.
 - ‚Der GSP leugnet, dass Gewohnheiten fortwirken‘: Er gibt es in derselben Antwort zu.
 
-## Weiterarbeiten
+## Was noch zu prüfen ist
 
 - `rg -n -o ".{0,200}(Gefühlsleben einprägt|Gefühlsurteil|zweite[nr]? Natur|in Fleisch und Blut|gewohnheitsmäßig (beurteil|betätig)).{0,200}" sources/*.md`
-- Weitere Stellen, an denen eine Prägung ins Gefühl anerkannt und als „Fehlschluß“ gedeutet wird: GS 4-14 (Nürnberg, `sources/7-…:13536`) und GS 1-94 (`sources/15-…:4874` ff.).
+- Weitere Stellen, an denen eine Prägung ins Gefühl anerkannt und als „Fehlschluß“ gedeutet wird: [Heft 4-14](https://de.gegenstandpunkt.com/artikel/dokumentationszentrum-reichsparteitagsgelaende) (Nürnberg,) und [Heft 1-94](https://de.gegenstandpunkt.com/artikel/feindbildpflege).
 - Das Buch „Die Psychologie des bürgerlichen Individuums“ liegt nicht vor; ob es die Dauerfrage behandelt, ist offen.
-- Für eine Zuschrift an den GSP eignet sich die Frage aus „Was bleibt“, zusammen mit [03](03-psychologie-fortwirkung-und-entschluss.md).
+- Für eine Zuschrift an den GSP eignet sich die Frage aus „Was bleibt“, zusammen mit [*Ist es ein Widerspruch, dass eine Störung ihre Gründe überlebt?*](03-psychologie-fortwirkung-und-entschluss.md).
 
-## Außenstimmen aus externen Texten
+## Was andere Autoren dazu sagen
 
-- **Anti-Ödipus** ([Auswertung](../extern/deleuze-anti-oedipus/auswertung.md), Abschnitte 2.2 und 2.10): Der stärkste Befund des Buches ist, dass Menschen das System, das sie unterdrückt, mit Leidenschaft besetzen, »with passion« (Kap. 4.5, Z. 2467). Der GSP bestimmt den Inhalt dieser Bindung, aber nicht ihre Stärke, ihre Dauer und ihre Unempfindlichkeit gegen Argumente. Das ist die Frage dieser Akte, auf den Nationalismus angewandt.
-- **Tausend Plateaus** ([Auswertung](../extern/deleuze-tausend-plateaus/auswertung.md), Abschnitt 2.1): Das Begehren ist dort kein Trieb mehr, sondern »always assembled« (Plateau 9, Z. 1371), eingerichtet in Paar, Familie, Schule und Büro (Z. 1325). Das liegt nahe an der Gewohnheit als praktiziertem Urteil und an der „zweiten Natur“, zu der den Bürgern ihre Subsumtion unter die Staatsmacht wird (GS 1-06, `sources/6-staat-recht-demokratie.md:99778`). Der GSP sagt, *was* gewohnt ist; das Buch zeigt, *wo* es eingeübt wird. Wie es sich gegen die Einsicht hält, sagen beide nicht.
-- Ob die Bindung an die Nation überhaupt als Urteil entsteht, führt [30](30-kommt-das-interesse-danach.md).
-- **Hegel, Rechtsphilosophie § 268** ([Auswertung](../extern/hegel-grundlinien-rechtsphilosophie/auswertung.md)): Die Gesinnung ist »das zur Gewohnheit gewordene Wollen« und »nur Resultat der im Staate bestehenden Institutionen« (Z. 9295); wer sie aus Vorstellungen hervorgehen lässt, verwechselt sie mit der Meinung. Anders als der Anti-Ödipus erklärt Hegel die Bindung nicht aus einem Trieb, sondern aus Einrichtungen. Zugleich beginnt sie bei ihm mit einer Rechnung (§§ 261, 289 Anm.), und das stützt die Abfolge des GSP vom Staat als Mittel zum „Wir“. Für diese Akte heißt das: Es gibt einen Begriff für ein Wollen, das als Gewohnheit dauert, ohne jedes Mal als Urteil gefällt zu werden, und er schärft die Frage, wie sich ein Urteil, das zur Gewohnheit geworden ist, wieder als Urteil behandeln lässt.
+- **Anti-Ödipus** ([Auswertung](../extern/deleuze-anti-oedipus/auswertung.md), [*Begehren statt Bewusstsein: Die GSP-Kritik der Psychologie trifft auch den Anti-Ödipus*](../extern/deleuze-anti-oedipus/auswertung.md#22-begehren-statt-bewusstsein-die-gsp-kritik-der-psychologie-trifft-auch-den-anti-ödipus) und [*Wo der GSP dem Text nicht beikommt*](../extern/deleuze-anti-oedipus/auswertung.md#210-wo-der-gsp-dem-text-nicht-beikommt)): Der stärkste Befund des Buches ist, dass Menschen das System, das sie unterdrückt, mit Leidenschaft besetzen, »with passion« (Kap. 4.5). Der GSP bestimmt den Inhalt dieser Bindung, aber nicht ihre Stärke, ihre Dauer und ihre Unempfindlichkeit gegen Argumente. Das ist die Frage dieses Angriffspunkts, auf den Nationalismus angewandt.
+- **Tausend Plateaus** ([Auswertung](../extern/deleuze-tausend-plateaus/auswertung.md), [*Vom Begehren zum Gefüge: Was von der Kritik am Anti-Ödipus bleibt*](../extern/deleuze-tausend-plateaus/auswertung.md#21-vom-begehren-zum-gefüge-was-von-der-kritik-am-anti-ödipus-bleibt)): Das Begehren ist dort kein Trieb mehr, sondern »always assembled« (Plateau 9), eingerichtet in Paar, Familie, Schule und Büro. Das liegt nahe an der Gewohnheit als praktiziertem Urteil und an der „zweiten Natur“, zu der den Bürgern ihre Subsumtion unter die Staatsmacht wird ([*Das Volk: eine furchtbare Abstraktion*](https://de.gegenstandpunkt.com/artikel/volk), Heft 1-06). Der GSP sagt, *was* gewohnt ist; das Buch zeigt, *wo* es eingeübt wird. Wie es sich gegen die Einsicht hält, sagen beide nicht.
+- Ob die Bindung an die Nation überhaupt als Urteil entsteht, führt [*Ist Nationalismus ein Urteil, oder geht er dem Urteil voraus?*](30-kommt-das-interesse-danach.md).
+- **Hegel, Rechtsphilosophie § 268** ([Auswertung](../extern/hegel-grundlinien-rechtsphilosophie/auswertung.md)): Die Gesinnung ist »das zur Gewohnheit gewordene Wollen« und »nur Resultat der im Staate bestehenden Institutionen«; wer sie aus Vorstellungen hervorgehen lässt, verwechselt sie mit der Meinung. Anders als der Anti-Ödipus erklärt Hegel die Bindung nicht aus einem Trieb, sondern aus Einrichtungen. Zugleich beginnt sie bei ihm mit einer Rechnung (§§ 261, 289 Anm.), und das stützt die Abfolge des GSP vom Staat als Mittel zum „Wir“. Für diesen Punkt heißt das: Es gibt einen Begriff für ein Wollen, das als Gewohnheit dauert, ohne jedes Mal als Urteil gefällt zu werden, und er schärft die Frage, wie sich ein Urteil, das zur Gewohnheit geworden ist, wieder als Urteil behandeln lässt.
 - **Hegels Lehre von der Gewohnheit** (Enzyklopädie §§ 409–410; [Seminarvorbereitung](../extern/hegel-wille-wood/auswertung.md), 11.7): Gewohnheit als Leistung des Geistes und als zweite Natur, die befreit und mechanisiert. Sie stützt die These des GSP gegen die Vorstellung einer fremden Macht und gibt zugleich eine Antwort auf die Frage nach dem Fortbestand. Nur über Allen Woods Darstellung belegt; vor jeder Verwendung an einer Ausgabe der Enzyklopädie zu prüfen.
-- **Sophia Fritz, Toxische Weiblichkeit** ([Auswertung](../extern/fritz-toxische-weiblichkeit/auswertung.md)): Fritz beschreibt an sich selbst Einsicht ohne Änderung (Z. 168, 426, 572). Der Einwand des GSP wäre, dass sie die Mittel verwirft und den Zweck der Bewährung behält. Zu prüfen ist, ob es unter ihren Fällen einen gibt, in dem das Urteil wirklich aufgegeben ist und die Gewohnheit bleibt.
-- **Tausend Plateaus, Zeichenregime** ([Auswertung](../extern/deleuze-tausend-plateaus-zeichenregime/auswertung.md)): »it is relatively easy to stop saying “I,” but that does not mean that you have gotten away from the regime of subjectification«; man glaube leicht, außerhalb zu sein, »when you are in fact still secreting them« (Z. 112). Das ist die Frage der Akte in anderer Sprache: Eine Form wirkt weiter, nachdem ihr Inhalt verworfen ist.
+- **Sophia Fritz, Toxische Weiblichkeit** ([Auswertung](../extern/fritz-toxische-weiblichkeit/auswertung.md)): Fritz beschreibt an sich selbst Einsicht ohne Änderung. Der Einwand des GSP wäre, dass sie die Mittel verwirft und den Zweck der Bewährung behält. Zu prüfen ist, ob es unter ihren Fällen einen gibt, in dem das Urteil wirklich aufgegeben ist und die Gewohnheit bleibt.
+- **Tausend Plateaus, Zeichenregime** ([Auswertung](../extern/deleuze-tausend-plateaus-zeichenregime/auswertung.md)): »it is relatively easy to stop saying “I,” but that does not mean that you have gotten away from the regime of subjectification«; man glaube leicht, außerhalb zu sein, »when you are in fact still secreting them«. Das ist die Frage dieses Punkts in anderer Sprache: Eine Form wirkt weiter, nachdem ihr Inhalt verworfen ist.
 
-## Herkunft
+## Woher der Punkt stammt
 
-manuels Vorlage „Vertiefte GSP-Kritik“ (12.10.2026), Abschnitte III.9, III.10, III.12 und V.C. GSP-Stellen in den Sammlungen gesucht, externe Belege am 13.10.2026 geprüft. Zuschrift und Antwort GS 4-21 nach der [Vertiefung vom 13.10.2026](../theorie/pruefungen/2026-10-13-vertiefung-pruefung.md) im Ganzen gelesen. Außenstimmen am 16.10.2026 aus den Auswertungen zum Anti-Ödipus und zu Tausend Plateaus ergänzt.
+manuels Vorlage „Vertiefte GSP-Kritik“ (12.10.2026), Abschnitte III.9, III.10, III.12 und V.C. GSP-Stellen in den Sammlungen gesucht, externe Belege am 13.10.2026 geprüft. Zuschrift und Antwort aus [Heft 4-21](https://de.gegenstandpunkt.com/artikel/zuschrift-zu-psychologie-buergerlichen-individuums-0) nach der [Vertiefung vom 13.10.2026](../theorie/pruefungen/2026-10-13-vertiefung-pruefung.md) im Ganzen gelesen. Außenstimmen am 16.10.2026 aus den Auswertungen zum Anti-Ödipus und zu Tausend Plateaus ergänzt.

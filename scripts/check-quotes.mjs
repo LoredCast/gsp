@@ -2,7 +2,7 @@
 // Prüft, ob die „…“-Zitate in den angegebenen Markdown-Dateien wörtlich in sources/ oder korrespondenz/ stehen.
 // Aufruf: node scripts/check-quotes.mjs angriffspunkte/*.md
 // Nicht geprüft werden: Zeilen mit „(nur online)“ und Stücke unter vier Wörtern. Ein Stück, das nicht gefunden wird
-// und in Belegposition steht (direkt vor einer Heftangabe wie „, GS 3-17“ oder „ (GS 3-17)“, oder direkt nach „ — “),
+// und in Belegposition steht (direkt vor einer Heftangabe wie „, Heft 3-17“ oder „ (Heft 3-17)“, auch als Link, oder direkt nach „ — “),
 // gilt als Artikeltitel und wird nur gezählt.
 // Eigene Formulierungen und Titel fremder Schriften gehören in ‚…‘, Zitate aus externen Texten in »…«.
 import fs from 'node:fs';
@@ -36,8 +36,8 @@ for (const target of targets) {
     for (const match of line.matchAll(/„([^„“"]+)[“"]/g)) {
       const after = line.slice(match.index + match[0].length);
       const before = line.slice(0, match.index);
-      // Belegposition: direkt vor einer Heftangabe oder direkt nach „ — “. Dort stehen meist Artikeltitel.
-      const titlePosition = /^,? \(?GS \d-\d\d/.test(after) || / — $/.test(before);
+      // Belegposition: direkt vor einer Heftangabe („Heft 3-17“, in älteren Berichten „GS 3-17“) oder direkt nach „ — “. Dort stehen meist Artikeltitel.
+      const titlePosition = /^\*?(?:\]\([^)]*\))?,? \(?\[?(?:GS|Heft) \d-\d\d/.test(after) || / — $/.test(before);
       // Auslassungen trennen das Zitat in Stücke, die einzeln vorkommen müssen.
       const pieces = match[1].split(/\s*(?:\[…\]|…|\.\.\.)\s*/).map(normalize).filter(piece => piece.split(' ').length >= 4);
       for (const piece of pieces) {

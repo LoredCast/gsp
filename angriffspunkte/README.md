@@ -1,106 +1,132 @@
 # Angriffspunkte
 
-Probleme, Inkonsistenzen und Bereiche, die der GegenStandpunkt nicht erklären oder erfassen kann, soweit sie bisher erarbeitet sind. Jede Datei hält einen Punkt fest: die These, die GSP-Stellen mit Fundstelle in `sources/`, die Unterscheidungen, die der GSP selbst macht, die stärkste Gegenrede, was danach übrig bleibt, und wie man weitersucht.
+Hier steht, wo die Theorie des GegenStandpunkt (GSP) angreifbar ist: Widersprüche, zu weit gehende Schlüsse und Fragen, auf die er keine Antwort gibt. Jede Datei behandelt eine Frage. Sie sagt zuerst, wer recht hat und warum, und danach, worauf sich das stützt: der Einwand, die Stellen beim GSP, was dagegen spricht, was übrig bleibt und was noch zu prüfen ist.
 
-Stand: 10. November 2026. Alle Punkte sind mit der [Bestandskritik vom 10.11.2026](../theorie/pruefungen/2026-11-10-bestandskritik.md) neu bewertet; die Punkte 32 bis 38 sind dabei neu angelegt. Woher ein Punkt stammt, steht in seiner Datei unter ‚Herkunft‘.
+Stand: 23. Dezember 2026. Alle Punkte sind an diesem Tag neu durchgegangen worden, auch anhand von Heft 4-26 und der Ereignisse seit November.
 
-## Zwei Leitfragen
+## Das Wichtigste in Kürze
+
+- **Der stärkste Einwand** ist [Reicht es, dass die Kritik stimmt?](25-einsicht-und-handlungsfaehigkeit.md) Er trägt, weil Einsicht niemandem sagt, ob die anderen mitgehen, und davon hängt ab, was der Einzelne tun kann. Die neuen Texte zum Schülerprotest in Frankreich und zur Linkspartei zeigen dieselbe Lücke.
+- **Stärker geworden** ist [War die Einschätzung zu Iran von 2020 falsch?](04-iran-reichweite-der-prognose.md) Im November galt der Einwand als schwach. Jetzt trägt er, weil die drei Gründe, die der GSP 2020 gegen einen Krieg der USA nannte, alle nicht gehalten haben.
+- **Neu** ist [Passt der Faschismusbegriff auf eine regierende AfD?](39-faschismusbegriff-und-regierende-afd.md) Seit dem 8. Dezember 2026 regiert die AfD in Sachsen-Anhalt, und die Texte sagen nicht, ob das der Fall ist, den ihr Faschismusbegriff meint.
+- **Besser gestützt als vorher ist der GSP** bei der Erklärung der Wahl als Ermächtigung. Die Wahl in Sachsen-Anhalt lief so ab, wie er es 2020 an Thüringen erklärt hatte. Was sonst standhält, steht im [festen Kern der Theorie](../theorie/GSP-Kern.md).
+
+## Alle Punkte mit Begründung
+
+Das Gewicht sagt, wie viel für die Theorie daran hängt, wenn der Einwand recht hat.
+
+### Der Einwand trägt (5)
+
+Hier hat nach dem jetzigen Stand der Einwand recht, nicht der GegenStandpunkt.
+
+| Frage | Gewicht | Warum |
+|---|---|---|
+| [Reicht es, dass die Kritik stimmt?](25-einsicht-und-handlungsfaehigkeit.md) | hoch | Einsicht ist nötig, aber sie sagt niemandem, ob die anderen mitgehen, und davon hängt ab, was der Einzelne tun kann. |
+| [Ist es ein Widerspruch, dass eine Störung ihre Gründe überlebt?](03-psychologie-fortwirkung-und-entschluss.md) | hoch | Eine Wirkung kann fortbestehen, wenn ihr Anlass weg ist; das ist erklärungsbedürftig, aber kein Widerspruch. |
+| [Was wirkt in einer Gewohnheit, wenn das Urteil verworfen ist?](24-gewohnheit-als-praktiziertes-urteil.md) | hoch | Was gegen die eigene Einsicht weiterwirkt, kann kein Urteil sein, das man noch fällt. |
+| [Ist Nationalismus ein Urteil, oder geht er dem Urteil voraus?](30-kommt-das-interesse-danach.md) | hoch | Er beschreibt den Nationalismus einmal als Urteil und einmal als Haltung, die gegen jede Erfahrung feststeht; das zweite lässt sich nicht einfach widerlegen. |
+| [War die Einschätzung zu Iran von 2020 falsch?](04-iran-reichweite-der-prognose.md) | mittel | Präsident und Ziel waren dieselben, der Druck hat nicht genügt, und Iran konnte den USA Kosten auferlegen. |
+
+### Der Einwand trägt zum Teil (12)
+
+Hier hat der Einwand in einem bestimmten Punkt recht. Die Erklärung des GegenStandpunkt im Ganzen bleibt davon unberührt.
+
+| Frage | Gewicht | Warum |
+|---|---|---|
+| [Wann ist die Frage nach den Mitteln ein Einwand?](02-alternativen-und-motivschluss.md) | hoch | Wer die Erklärung teilt und an den Kräften zweifelt, kommt in der Antwort des GegenStandpunkt nicht vor. |
+| [Woran könnte eine Lageanalyse des GegenStandpunkt scheitern?](07-antikritik-und-revidierbarkeit.md) | mittel | Mit Iran gibt es eine Einschätzung, die unter ihren eigenen Voraussetzungen gescheitert ist; ob der GegenStandpunkt das als Fehler behandelt, ist offen. |
+| [Entwerten Staatsschulden das Geld in jedem Fall?](15-geldentwertung-aus-kredit.md) | mittel | Das „allemal“ gibt weder Zeitpunkt noch Kennzeichen an; die spätere Fassung, Schulden trügen zur Entwertung bei, ist dagegen haltbar. |
+| [Gibt es Gewinn ohne Wachstum?](16-verwertung-ohne-wachstum.md) | mittel | Begründet ist, dass das Vermögen wachsen soll, nicht, dass jedes einzelne Unternehmen wachsen muss. |
+| [Warum kehrt die allgemeine Krise regelmäßig wieder?](19-von-der-konkurrenz-zur-krise.md) | mittel | Er zeigt, warum Krisen möglich sind und wie sie sich ausbreiten, aber nicht, woraus ihre Regelmäßigkeit folgt. |
+| [Nützt die Befreiung von Fremdherrschaft niemandem?](22-nationale-befreiung.md) | mittel | Dass ein eigener Staat keine Befreiung von Armut ist, zeigt nicht, dass der Wegfall einer bestimmten Unterdrückung nichts wert ist. |
+| [Zählt bei der Wahl der Unterschied der Programme?](26-wahl-als-ermaechtigung.md) | mittel | Die Wahl ermächtigt Herrschaft, das stimmt; aber welche Regierung es wird, trifft Menschen verschieden, und das ist ein Grund, sich dafür zu interessieren. |
+| [Warum ziehen gerade die Unsicheren den nationalistischen Schluss?](27-lage-und-schluss.md) | mittel | Dass die Lage den Schluss nicht erzwingt, stimmt; warum er bei den Unsicheren häufiger ist, bleibt damit unerklärt. |
+| [Ist Klimaschutz nur Energiepolitik?](18-klimaschutz-und-energiepolitik.md) | gering | Ein großer Teil der Treibhausgase stammt nicht aus der Energie; als Aussage über die Zwecke der Staaten ist der Satz dagegen gut begründet. |
+| [Ist jede Gegenwehr gegen eine Besatzung Nationalismus?](23-widerstand-gegen-besatzung.md) | gering | Der GegenStandpunkt unterscheidet Zwang und Opferbereitschaft selbst; es fehlt nur die freiwillige Hilfe, die der Nation nicht gilt. |
+| [Ist am demokratischen Protest etwas, woran Kritik anknüpfen kann?](28-ideelle-negation.md) | gering | Er stellt selbst fest, dass der Protest das Eigentum in Gedanken verneint, und sagt nicht, warum das für die Kritik nichts zählt. |
+| [Ist Rücksicht auch ohne Eigentum Moral?](29-konflikte-ohne-eigentum.md) | gering | Rücksicht im Streit um laute Musik bejaht keine Eigentumsordnung; die Bestimmung der Moral ist also zu allgemein formuliert. |
+
+### Noch nicht entschieden (10)
+
+Hier ist kein Fehler nachgewiesen. Es fehlt eine Auskunft, die der GegenStandpunkt geben müsste, oder ein Text, der hier nicht vorliegt.
+
+| Frage | Gewicht | Warum |
+|---|---|---|
+| [Was drückt der Preis aus, wenn er vom Wert abweichen kann?](34-wertgroesse-und-preis.md) | hoch | Einmal entscheidet erst der Verkauf über den Wert, einmal weicht der Lohn vom Wert ab; wie beides zusammengeht, sagt kein geprüfter Text. |
+| [Kann Erfahrung eine Theorie prüfen?](13-erfahrung-und-pruefung-von-theorien.md) | mittel | Gezeigt ist, dass Beobachtungen allein nichts entscheiden, nicht, dass sie nichts beitragen. |
+| [Was geht in Organisationen schief, deren Zweck richtig ist?](31-organisationen-mit-richtigem-zweck.md) | mittel | Er erklärt Fehler von Organisationen aus falschen Zwecken; ob es andere gibt, sagt kein geprüfter Text. |
+| [Welches Interesse verdirbt das Urteil?](32-interesse-und-urteil.md) | mittel | Er weist Fehler an einzelnen Theorien nach, nennt aber kein Kennzeichen, das ein verderbliches von einem nützlichen Interesse trennt. |
+| [Warum fällt die Familienrolle der Frau zu?](33-familienrolle-der-frau.md) | mittel | Erklärt ist, warum die Verteilung sich verfestigt, nicht, warum sie gerade die Frauen trifft. |
+| [Braucht das Kapital den Rassismus?](36-rassismus-als-recht.md) | mittel | Heute genügt die Konkurrenz ohne Rassengesetze; die Rassentrennung im Süden der USA bis 1965 ist damit aber nicht erklärt. |
+| [Bildet das Kapital die Bedürfnisse?](38-bildung-der-beduerfnisse.md) | mittel | Er lehnt die Lehre von der Manipulation ab und beschreibt zugleich, wie Unternehmen Bedürfnisse formen wollen; wie weit das gelingt, sagt er nicht. |
+| [Passt der Faschismusbegriff auf eine regierende AfD?](39-faschismusbegriff-und-regierende-afd.md) | mittel | Der GegenStandpunkt sagt, was Faschismus ist, aber nicht, woran man ihn vor dem Regieren erkennt; und der Fall ist erst zwei Wochen alt. |
+| [Schöpft jeder Staatskredit neues Geld?](35-staatskredit-als-geldschoepfung.md) | gering | Der Text unterscheidet nicht, ob der Staat vorhandenes Geld leiht oder ob neues geschaffen wird. |
+| [Wovon hängen Maß und Form der Strafe ab?](37-mass-und-form-der-strafe.md) | gering | Er erklärt, warum gestraft wird, aber nicht, wovon abhängt, wie hart und wie viele. |
+
+### Der Einwand ist schwach (9)
+
+Hier behält der GegenStandpunkt im Wesentlichen recht. Übrig bleibt meist eine ungenaue Formulierung.
+
+| Frage | Gewicht | Warum |
+|---|---|---|
+| [Wo beginnt der Fehler beim Gelderwerb?](01-erwerbsquelle-und-kalkulation.md) | mittel | Der GegenStandpunkt gesteht das Vergleichen von Angeboten selbst zu; falsch nennt er erst die Meinung, der Lohn sei ein verlässliches eigenes Mittel. |
+| [Widerlegt Kritik ein Urteil oder ein Interesse?](06-interessenkritik-und-zweckkritik.md) | gering | Keine Stelle behauptet, dass ein bewusst gewähltes Interesse widerlegbar sei. |
+| [Senkt jede schnellere Produktion den Wert der Ware?](09-produktivitaet-und-wert.md) | gering | Die Trennung von einzelnem Unternehmen und Gesellschaft macht der GegenStandpunkt in seinen systematischen Texten selbst. |
+| [Fällt der Lohn „schrankenlos“?](10-schrankenloser-lohnverfall.md) | gering | Das Überangebot erklärt den Druck auf den Lohn; nur das Wort „schrankenlos“ sagt mehr, als begründet ist. |
+| [Ist alles Recht, was der Staat tut?](11-recht-ist-was-der-staat-tut.md) | gering | Der Satz stimmt für die Gesetzgebung; dass Ämter an Gesetze gebunden sind, sagt der GegenStandpunkt selbst. |
+| [Können Ratschläge an alle Konkurrenten nützen?](12-tipps-an-alle-konkurrenten.md) | gering | Ein Vorsprung für alle ist unmöglich; ein Nutzen für alle ist es nicht, aber den bestreitet er wohl auch nicht. |
+| [Ist das Guthaben auf dem Konto nur „Geldersatz“?](14-giralgeld-als-geldersatz.md) | gering | In der Bankenkrise ist das Guthaben weg und der Geldschein nicht; der Unterschied besteht also. |
+| [Ist der Wechselkurs ein „permanenter Inflationsvergleich“?](20-wechselkurs-als-inflationsvergleich.md) | gering | Er behauptet einen letzten Grund, keine Erklärung jeder Kursbewegung. |
+| [Entsteht Kapital erst aus der Mehrarbeit?](21-kapital-aus-der-differenz.md) | gering | Es geht um eine verkürzte Formulierung in einem Artikel, nicht um die Theorie. |
+
+### Erledigt (3)
+
+Hier ist der Einwand geklärt und zurückgenommen.
+
+| Frage | Gewicht | Warum |
+|---|---|---|
+| [Ist manches falsche Bewusstsein „nicht ganz so notwendig“?](05-abstufung-der-notwendigkeit.md) | keines | Der GegenStandpunkt macht die geforderte Abstufung selbst. |
+| [Hängt der Bestand der Verhältnisse am Bewusstsein oder an der Gewalt?](08-bewusstsein-und-gewalt.md) | keines | Mitmachen und Gewalt sind zwei Voraussetzungen, die sich nicht ausschließen. |
+| [Senkt Rationalisierung notwendig die Profitrate?](17-fall-der-profitrate.md) | keines | Die spätere Fassung nennt die Bedingung, unter der die Rate fällt; nur der Satz von 1996 lässt sie weg. |
+
+## Welche Fragen zusammengehören
+
+1. **Einsicht und gemeinsames Handeln.** [Reicht es, dass die Kritik stimmt?](25-einsicht-und-handlungsfaehigkeit.md) [Wann ist die Frage nach den Mitteln ein Einwand?](02-alternativen-und-motivschluss.md) [Was geht in Organisationen schief, deren Zweck richtig ist?](31-organisationen-mit-richtigem-zweck.md) Dass eine Kritik stimmt, beseitigt nicht die Gründe, aus denen der Einzelne weiter mitmacht, solange die anderen es tun.
+2. **Urteil, Gewohnheit, Bindung.** [Was wirkt in einer Gewohnheit, wenn das Urteil verworfen ist?](24-gewohnheit-als-praktiziertes-urteil.md) [Ist es ein Widerspruch, dass eine Störung ihre Gründe überlebt?](03-psychologie-fortwirkung-und-entschluss.md) [Ist Nationalismus ein Urteil, oder geht er dem Urteil voraus?](30-kommt-das-interesse-danach.md) [Bildet das Kapital die Bedürfnisse?](38-bildung-der-beduerfnisse.md) Der GSP erklärt Nationalismus, Konkurrenzmoral und die Deutung der eigenen Psyche als Urteile, die man fällt und zurücknehmen kann. Zugleich beschreibt er Gewohnheiten, die bleiben, wenn das Urteil verworfen ist. Eine Antwort auf eine dieser vier Fragen wäre an den anderen zu prüfen.
+3. **Wert und Preis.** [Was drückt der Preis aus, wenn er vom Wert abweichen kann?](34-wertgroesse-und-preis.md) [Senkt jede schnellere Produktion den Wert der Ware?](09-produktivitaet-und-wert.md) Die Antwort hängt an Texten, die hier nicht vorliegen.
+4. **Der Nutzen für die Herrschaft und der eigene Grund.** [Nützt die Befreiung von Fremdherrschaft niemandem?](22-nationale-befreiung.md) [Zählt bei der Wahl der Unterschied der Programme?](26-wahl-als-ermaechtigung.md) [Ist jede Gegenwehr gegen eine Besatzung Nationalismus?](23-widerstand-gegen-besatzung.md) [Ist am demokratischen Protest etwas, woran Kritik anknüpfen kann?](28-ideelle-negation.md) Folgt daraus, dass eine Handlung der Herrschaft nützt, dass die Handelnden keinen eigenen Grund für sie haben?
+5. **Was aus dem Zweck einer Einrichtung nicht folgt.** [Warum kehrt die allgemeine Krise regelmäßig wieder?](19-von-der-konkurrenz-zur-krise.md) [Entwerten Staatsschulden das Geld in jedem Fall?](15-geldentwertung-aus-kredit.md) [Gibt es Gewinn ohne Wachstum?](16-verwertung-ohne-wachstum.md) [Warum ziehen gerade die Unsicheren den nationalistischen Schluss?](27-lage-und-schluss.md) [Warum fällt die Familienrolle der Frau zu?](33-familienrolle-der-frau.md) [Braucht das Kapital den Rassismus?](36-rassismus-als-recht.md) [Wovon hängen Maß und Form der Strafe ab?](37-mass-und-form-der-strafe.md) [Passt der Faschismusbegriff auf eine regierende AfD?](39-faschismusbegriff-und-regierende-afd.md) Der Zweck erklärt oft nicht, wie viel, wann, wie oft und wen es trifft.
+6. **Prüfung und Irrtum.** [War die Einschätzung zu Iran von 2020 falsch?](04-iran-reichweite-der-prognose.md) [Woran könnte eine Lageanalyse des GegenStandpunkt scheitern?](07-antikritik-und-revidierbarkeit.md) [Kann Erfahrung eine Theorie prüfen?](13-erfahrung-und-pruefung-von-theorien.md) [Welches Interesse verdirbt das Urteil?](32-interesse-und-urteil.md) Woran erkennt man, dass eine Analyse falsch war?
+
+## Zwei Fragen, mit denen man Schwachstellen findet
 
 > Wo wird aus der richtigen Bestimmung eines gesellschaftlichen Verhältnisses mehr über das Bewusstsein und die Handlungsmöglichkeiten seiner Teilnehmer geschlossen, als diese Bestimmung begründet?
 
-(aus [Astras Überarbeitung](../korrespondenz/bewertungen/astra-kommentierte-ueberarbeitung.md)). So gestellt braucht ein Einwand weder einen Maßstab von außen noch die Behauptung, jede Kritik sei subjektiv. Er verlangt nur, dass ein zusätzlicher Schluss ebenso begründet wird wie die Erklärung, auf der er aufbaut.
+So gefragt braucht ein Einwand keinen Maßstab von außen. Er verlangt nur, dass ein zusätzlicher Schluss genauso begründet wird wie die Erklärung, auf der er aufbaut.
 
-> Wo beansprucht eine Erklärung aus dem Zweck mehr Bestimmtheit (Maß, Zeitpunkt, Häufigkeit, Träger, Form), als der Zweck hergibt?
+> Wo behauptet eine Erklärung aus dem Zweck mehr, als der Zweck hergibt?
 
-Diese Grenze zieht der GSP selbst: Wie der Staat den Notwendigkeiten des Sozialstaats Rechnung trägt, sei „weder ausgemacht noch aus ihr deduzierbar“ (GS 2-16, `sources/5-sozialstaat-armut-reproduktion-alltag.md:8585`). Die zweite Frage prüft, wo er sie nicht einhält (ein ‚nur‘, ‚allemal‘, ‚schrankenlos‘, ‚deckungsgleich‘) und wo er zu Maß, Zeitpunkt oder Träger nichts sagt.
+Diese Grenze zieht der GSP selbst. Wie der Staat den Notwendigkeiten des Sozialstaats Rechnung trägt, sei „weder ausgemacht noch aus ihr deduzierbar“ ([*Fragen zum Sozialstaat*](https://de.gegenstandpunkt.com/artikel/fragen-zum-sozialstaat-zu-freiheit-zwang-politik), Heft 2-16). Verdächtig sind deshalb Wörter wie ‚nur‘, ‚allemal‘, ‚schrankenlos‘ und ‚deckungsgleich‘.
 
-## Bewertung
+## Was man daraus schließen kann
 
-Jede Akte trägt in der Kopfzeile drei Angaben, die Verschiedenes sagen:
+Keiner dieser Punkte widerlegt bisher die Theorie des Werts, des Kapitals, des Staates oder des Imperialismus. Die tragfähigen Einwände betreffen Übergänge: von der Erklärung eines Verhältnisses zur Kritik am Bewusstsein der Leute, von dort zur gemeinsamen Veränderung, vom Zweck einer Einrichtung zu ihrer bestimmten Gestalt und, seit dem Iran-Krieg, von der Überlegenheit einer Macht zur Voraussage ihrer Mittel.
 
-- **Befund:** Was nach der stärksten Gegenrede übrig ist. *trägt*: Der Einwand ist am Text belegt und durch keine geprüfte Gegenrede aufgehoben. *trägt eingeschränkt*: Er trifft eine bestimmte Formulierung, einen Text oder eine Lücke, nicht die Bestimmung im Ganzen. *offene Frage*: Kein Fehler nachgewiesen; es fehlt eine Bestimmung oder ein Text, der die Frage entscheidet. *schwach*: Die Gegenrede beantwortet den Einwand im Wesentlichen. *erledigt*: am Text geklärt.
-- **Gewicht:** Was für die Theorie daran hängt, wenn der Einwand hält: *hoch*, *mittel*, *gering*.
-- **Status:** Was mit dem Punkt geschieht (offen, in der Korrespondenz, zurückgestellt, abgeschlossen). Der Status sagt nichts über die Stärke.
+- **Der GSP unterscheidet selbst zwischen dem, was eine Handlung bewirkt, und dem, was der Handelnde will.** Ein Kampf nützt dem Staat „unabhängig davon, ob sie das mit Hurra auf den Lippen tun oder nicht“ ([Heft 4-23](https://de.gegenstandpunkt.com/artikel/blutige-lektionen-ueber-segen-staatlicher-souveraenitaet)). Ein Einwand, der ihm vorwirft, er schließe von der Wirkung auf die Gesinnung, geht deshalb ins Leere. Tragfähig ist der Einwand gegen den nächsten Schritt: dass eine Schutzhandlung Dienst am Staat, eine Frage nach dem Wie bloßer Unwille und eine Stimme für das kleinere Übel ohne Interesse sei.
+- **Andere Autoren stellen oft die richtige Frage und geben eine Antwort, die nicht hält.** Das gilt für Angela Davis bei Strafe und Rassismus, für die feministische Wissenschaftstheorie bei Interesse und Urteil, für Fritz bei der Rolle der Frau und für Baudrillard, Deleuze und Guattari bei der Bindung an die Verhältnisse. Die Fragen stehen hier, die gescheiterten Antworten unter [verworfene Einwände](verworfen.md).
 
-## Übersicht
+## Weitere Dateien
 
-| Nr. | Punkt | Befund | Gewicht | Status |
-|---|---|---|---|---|
-| [01](01-erwerbsquelle-und-kalkulation.md) | Wo beginnt der Fehler beim Gelderwerb? („in Wahrheit gar nicht kalkulieren“, 2-03 gegen 2-08) | schwach | mittel | in der Korrespondenz |
-| [02](02-alternativen-und-motivschluss.md) | Fragen nach den Mitteln als Motivschluss („Kritik statt Alternativen“, 1-04), Planung konkurrierender Bedürfnisse | trägt eingeschränkt | hoch | in der Korrespondenz |
-| [03](03-psychologie-fortwirkung-und-entschluss.md) | Fortbestehende Wirkung als „Widerspruch“, „Entschluss“ als Erklärung (2-18, 4-21) | trägt, mit [24](24-gewohnheit-als-praktiziertes-urteil.md) zu lesen | hoch | offen, nicht Teil der laufenden Korrespondenz |
-| [04](04-iran-reichweite-der-prognose.md) | Reichweite des Iran-Ausschlusses von 2020 gegenüber 2025 und 2026 | schwach | gering | zurückgestellt |
-| [05](05-abstufung-der-notwendigkeit.md) | „Nicht ganz so notwendig“: Abstufungen im falschen Bewusstsein (3-25) | erledigt | – | abgeschlossen, aufgegangen in [01](01-erwerbsquelle-und-kalkulation.md) |
-| [06](06-interessenkritik-und-zweckkritik.md) | Interessenkritik und Zweckkritik, der bewusste Opferentschluss (4-13, 1-06) | schwach | gering | offen, aus dem Brief gestrichen |
-| [07](07-antikritik-und-revidierbarkeit.md) | Antikritik und Revidierbarkeit: woran eine Lageanalyse scheitern könnte | offene Frage | mittel | offen als Frage, als Vorwurf zurückgenommen |
-| [08](08-bewusstsein-und-gewalt.md) | Bewusstsein und Gewalt: „hängt an beidem“ (3-17) | erledigt | – | abgeschlossen; der Rest steckt in [02](02-alternativen-und-motivschluss.md) |
-| [09](09-produktivitaet-und-wert.md) | Produktivität und Wert: einzelnes Kapital oder gesellschaftliche Ebene? (1-04 gegen 1-19 § 13) | schwach | gering | offen |
-| [10](10-schrankenloser-lohnverfall.md) | „Schrankenloser“ Verfall des Lohns (2-08 gegen 2-92) | schwach | gering | offen |
-| [11](11-recht-ist-was-der-staat-tut.md) | „Recht ist, was der Staat tut“: Rechtsetzung oder jedes Amtshandeln? (1-92, 4-92) | schwach | gering | offen |
-| [12](12-tipps-an-alle-konkurrenten.md) | Tipps an alle Konkurrenten: ‚funktionieren nicht‘ oder ‚kein Vorsprung für alle‘? (3-25, 1-19 § 14) | schwach | gering | offen |
-| [13](13-erfahrung-und-pruefung-von-theorien.md) | Popper: Kann Erfahrung Theorien prüfen? (4-94) | offene Frage | mittel | offen |
-| [14](14-giralgeld-als-geldersatz.md) | Ist Giralgeld nur „Geldersatz“? (1-98, 2-10) | schwach | gering | offen |
-| [15](15-geldentwertung-aus-kredit.md) | Folgt Geldentwertung notwendig aus nicht verwertetem Kredit? (4-97, 1-18 § 11) | trägt eingeschränkt | mittel | offen |
-| [16](16-verwertung-ohne-wachstum.md) | Kapitalverwertung ohne Wachstum? (1-18 § 7) | trägt eingeschränkt | mittel | offen |
-| [17](17-fall-der-profitrate.md) | Senkt Rationalisierung notwendig die Profitrate? (4-96, 2-10) | erledigt | – | abgeschlossen für GS 2-10, offen nur für die Formulierung von 1996 |
-| [18](18-klimaschutz-und-energiepolitik.md) | Klimaschutz „deckungsgleich“ mit Energiepolitik? (1-10, 1-21, 2-07) | trägt eingeschränkt | gering | offen |
-| [19](19-von-der-konkurrenz-zur-krise.md) | Wie wird aus der Konkurrenz die allgemeine Krise? (4-98) | trägt eingeschränkt | mittel | offen |
-| [20](20-wechselkurs-als-inflationsvergleich.md) | Wechselkurs als „permanenter Inflationsvergleich“? (1-18 § 11, 2-94) | schwach | gering | offen |
-| [21](21-kapital-aus-der-differenz.md) | ‚Kapital entsteht aus der Differenz‘: Vorschuss oder Zuwachs? (4-99) | schwach | gering | offen |
-| [22](22-nationale-befreiung.md) | Nationale Befreiung: aus „nicht hinreichend“ wird „kein Nutzen“ (4-23, 3-24, 1-06, MSZ 1985) | trägt eingeschränkt | mittel | offen |
-| [23](23-widerstand-gegen-besatzung.md) | Widerstand gegen Besatzung: jede Gegenwehr „opferbereiter Nationalismus“? (4-23, 2-22) | trägt eingeschränkt, eng | gering | offen |
-| [24](24-gewohnheit-als-praktiziertes-urteil.md) | Gewohnheit als „praktiziertes Urteil“: was wirkt, wenn das Urteil verworfen ist? (4-21) | trägt | hoch | offen |
-| [25](25-einsicht-und-handlungsfaehigkeit.md) | Einsicht und Handlungsfähigkeit: reicht es, dass die Kritik stimmt? (1-04, 1-10, 3-25, 3-24) | trägt | hoch | offen |
-| [26](26-wahl-als-ermaechtigung.md) | Wahl als Ermächtigung: Zählt der Unterschied der Programme für den, der das weiß? (4-23 § 27, 1-10) | trägt eingeschränkt | mittel | offen |
-| [27](27-lage-und-schluss.md) | Lage und Schluss: Wenn aus der Lage „überhaupt nichts“ folgt, warum ist der Schluss so regelmäßig verteilt? (1-93, 2-01, 4-16, 3-20 § 18) | trägt eingeschränkt, als Lücke | mittel | offen |
-| [28](28-ideelle-negation.md) | Ideelle Negation: Zählt das Moment, das der GSP dem Occupy-Protest zugesteht? (4-11, 4-12, 2-97) | trägt eingeschränkt, eng | gering | offen |
-| [29](29-konflikte-ohne-eigentum.md) | Konflikte ohne Eigentum: Moral, wo der Gegensatz nicht aus dem Privateigentum stammt (1-11, 1-03) | trägt eingeschränkt, gegen die Moralbestimmung | gering | offen |
-| [30](30-kommt-das-interesse-danach.md) | Kommt das Interesse danach? Nationalismus als Urteil oder als Voraussetzung des Urteils (1-06, 4-21, 2-18, 3-17) | trägt, mit [24](24-gewohnheit-als-praktiziertes-urteil.md) zu lesen | hoch | offen |
-| [31](31-organisationen-mit-richtigem-zweck.md) | Organisationen mit richtigem Zweck: Fehler, die nicht aus dem Zweck kommen (2-98, 3-24, 4-17) | offene Frage | mittel | offen |
-| [32](32-interesse-und-urteil.md) | Welches Interesse verdirbt das Urteil? Kriterium für das Interesse, das Wissen braucht, gegen das, das es verdirbt (4-13, 3-20, 2-05) | offene Frage | mittel | offen |
-| [33](33-familienrolle-der-frau.md) | Warum fällt die Familienrolle der Frau zu? Die Zuweisung ist vorausgesetzt, nicht erklärt (4-19) | offene Frage | mittel | offen |
-| [34](34-wertgroesse-und-preis.md) | Wertgröße und Preis: Was beziffert der Erlös, wenn Preise von Werten abweichen? (2-10, 2-92) | offene Frage | hoch | offen |
-| [35](35-staatskredit-als-geldschoepfung.md) | Ist jeder Staatskredit Geldschöpfung? Aufnahme vorhandenen Geldes gegen neu geschaffenes (2-97) | offene Frage | gering | offen |
-| [36](36-rassismus-als-recht.md) | Rassismus als Recht: Instrument der Klassenherrschaft (1-94) oder Moral der Konkurrenz (1-21, 1-15, 3-20)? Der Süden der USA bis 1965 fehlt | offene Frage | mittel | offen |
-| [37](37-mass-und-form-der-strafe.md) | Maß und Form der Strafe: Rechtssubjekt (2-13) oder Säuberung (3-97); wovon die Festsetzung abhängt (4-15) | offene Frage | gering | offen |
-| [38](38-bildung-der-beduerfnisse.md) | Bildet das Kapital die Bedürfnisse? Absicht der Unternehmen gegen Urteil der Käufer (3-19, 2-21, 3-13, 4-23) | offene Frage | mittel | offen |
+- [Verworfene Einwände](verworfen.md): was nicht hält, mit Grund. Vor einem neuen Brief lesen.
+- [Forschungsfelder](forschungsfelder.md): was noch nicht untersucht oder zu dünn belegt ist.
+- [Vorlage](_vorlage.md) für einen neuen Punkt.
 
-Außerdem:
+## Wie man hier weiterarbeitet
 
-- [verworfen.md](verworfen.md): Einwände, die nicht halten, mit Grund. Vor einem neuen Brief lesen.
-- [forschungsfelder.md](forschungsfelder.md): Bereiche, die noch nicht untersucht oder zu dünn belegt sind, Grenzen der Quellenbasis, Revisionen im GSP selbst, Abgleich mit den offenen Stellen der [Ableitung](../theorie/GSP-Ableitung.md).
-- [_vorlage.md](_vorlage.md): Vorlage für einen neuen Punkt.
-
-## Rangfolge
-
-1. **Einsicht, Handlungsfähigkeit und Mittel** ([25](25-einsicht-und-handlungsfaehigkeit.md), [02](02-alternativen-und-motivschluss.md), dazu [31](31-organisationen-mit-richtigem-zweck.md)). Dass eine Kritik stimmt, hebt die Gründe nicht auf, aus denen der Einzelne weiter mitmacht, solange die anderen es tun. 02 ist die Form, in der das Problem im Briefwechsel aufgetreten ist; 25 ist der allgemeinere und besser belegte Punkt.
-2. **Urteil, Gewohnheit, Bindung** ([24](24-gewohnheit-als-praktiziertes-urteil.md), [03](03-psychologie-fortwirkung-und-entschluss.md), [30](30-kommt-das-interesse-danach.md), dazu [38](38-bildung-der-beduerfnisse.md)). Der GSP erklärt Nationalismus, Konkurrenzmoral und psychologische Selbstdeutung als Urteile, die man fällt und zurücknehmen kann, und beschreibt zugleich Gewohnheiten, die bleiben, wenn das Urteil verworfen ist. Dieser Komplex ist durch die Auswertungen externer Texte am stärksten gewachsen.
-3. **Wertgröße und Preis** ([34](34-wertgroesse-und-preis.md), dazu [09](09-produktivitaet-und-wert.md)). Offene Frage mit hohem Gewicht: Die Antwort hängt an Texten, die nicht vorliegen.
-4. **Funktion und eigener Grund** ([22](22-nationale-befreiung.md), [26](26-wahl-als-ermaechtigung.md), enger [23](23-widerstand-gegen-besatzung.md) und [28](28-ideelle-negation.md)). Folgt daraus, dass eine Handlung der Herrschaft dient, dass sie für die Handelnden keinen eigenen Grund hat?
-5. **Was der Zweck nicht bestimmt** ([19](19-von-der-konkurrenz-zur-krise.md), [15](15-geldentwertung-aus-kredit.md), [16](16-verwertung-ohne-wachstum.md), [27](27-lage-und-schluss.md), [33](33-familienrolle-der-frau.md), [36](36-rassismus-als-recht.md), [37](37-mass-und-form-der-strafe.md), dazu [10](10-schrankenloser-lohnverfall.md) und [18](18-klimaschutz-und-energiepolitik.md)). Die Punkte der zweiten Leitfrage.
-6. **Methode** ([13](13-erfahrung-und-pruefung-von-theorien.md), [32](32-interesse-und-urteil.md), [07](07-antikritik-und-revidierbarkeit.md)). Fragen an das Verfahren, nicht an ein Ergebnis.
-7. **Die übrigen.** Schwache und erledigte Punkte bleiben als Akten stehen, damit sie nicht noch einmal aufgestellt werden.
-
-## Einordnung
-
-Aus keinem dieser Befunde folgt bisher eine Widerlegung der Wert-, Kapital-, Staats- oder Imperialismustheorie. Die tragfähigen Punkte betreffen Übergänge: von der Erklärung eines Verhältnisses zur Kritik des Bewusstseins seiner Teilnehmer, von dort zur Begründung einer gemeinsamen Veränderung, und vom Zweck einer Einrichtung zu ihrer bestimmten Gestalt. Eine Antwort, die die Reichweite einer Aussage einschränkt oder eine praktische Begründungsaufgabe anerkennt, ist deshalb schon ein Ergebnis.
-
-Drei Dinge gelten für mehrere Punkte zugleich:
-
-- **Der GSP trennt Gehalt und Motiv selbst.** In 02, 22, 23 und 26 schließt er nicht von der Wirkung einer Handlung auf die Gesinnung („unabhängig davon, ob sie das mit Hurra auf den Lippen tun oder nicht“ in GS 4-23; die Zustimmung sei „nicht das selbstbewusste Motiv der Wählenden“ in GS 1-10; „mögen sie sich darüber im Klaren sein oder nicht“ in GS 1-04). Ein Einwand, der ihm diesen Schluss vorwirft, geht ins Leere. Tragfähig ist der Einwand gegen die Bestimmung des Gehalts selbst oder gegen den Schritt vom Gehalt zum Interesse: dass eine Schutzhandlung Dienst an der Souveränität, eine Frage nach dem Wie Unwille, eine Stimme für das kleinere Übel ohne Interesse sei.
-- **Die Punkte um Urteil und Gewohnheit sind eine Frage in vier Fassungen.** 03 fragt, ob eine fortbestehende Wirkung ein Widerspruch ist; 24, was wirkt, wenn das Urteil verworfen ist; 30, ob die Bindung an die Nation überhaupt als Urteil entsteht; 38, ob ein Bedürfnis eingerichtet werden kann, ohne dass geurteilt wird. Eine Antwort des GSP auf eine davon wäre an den anderen zu prüfen.
-- **Externe Autoren stellen oft die richtige Frage und geben eine Antwort, die nicht hält.** Das gilt für Davis (36, 37), die feministische Wissenschaftstheorie (13, 32), Fritz (33), Baudrillard und Deleuze/Guattari (30, 38). Die gescheiterten Antworten stehen in [verworfen.md](verworfen.md) und im [Kern](../theorie/GSP-Kern.md) unter ‚Einwände, die sich nicht lohnen‘; die Fragen stehen hier.
-
-## So arbeitet man hier weiter
-
-1. **Erst den Wortlaut.** Jede These hängt an einer bestimmten Stelle. Die Fundstellen stehen als `sources/<datei>.md:<zeile>` in den Dateien. Die Sitemaps in [../docs/sitemap/](../docs/sitemap/) helfen, Artikel zu finden.
-2. **Zuerst nachsehen, was Kern und Ableitung zu der Stelle angeben.** Wer einen Satz des GSP für falsch oder unbelegt hält, prüft zuerst die Belegstelle in [Kern](../theorie/GSP-Kern.md) und [Ableitung](../theorie/GSP-Ableitung.md). Die Bestandskritik hat an dieser Regel selbst einen Fehler berichtigt (Abschnitt 3.1).
-3. **Die stärkste Gegenrede aufschreiben**, möglichst mit eigener GSP-Stelle. Viele frühe Einwände sind daran gescheitert, dass der GSP die Unterscheidung schon selbst macht.
-4. **Zitate prüfen** mit
-   ```sh
-   node scripts/check-quotes.mjs angriffspunkte/*.md
-   ```
-   Das Skript sucht jedes „…“-Zitat wörtlich in `sources/` und `korrespondenz/`. In „…“ steht deshalb nur Wortlaut des GSP oder des Briefwechsels. Eigene Formulierungen und Titel stehen in ‚…‘, Zitate aus externen Texten in »…«. Zitate, die nur online stehen, in der Zeile mit „(nur online)“ markieren.
-5. **Heftangaben von Antworttexten** (Leserbriefe, Repliken) auf gegenstandpunkt.com gegenprüfen; die Kopfzeilen der Sammlungen sind dort manchmal falsch (siehe [forschungsfelder.md](forschungsfelder.md)).
-6. **Befund und Gewicht getrennt angeben** und bei jeder Änderung den Stand in der Kopfzeile nachziehen. Geschichte gehört unter ‚Herkunft‘, nicht in These und ‚Was bleibt‘.
-7. Was nicht hält, nach [verworfen.md](verworfen.md) verschieben statt zu löschen.
+1. **Erst den Wortlaut lesen.** Jeder Einwand hängt an einer bestimmten Stelle. Der Titel des Artikels ist verlinkt; der Volltext steht in [../sources/](../sources/), und die [Verzeichnisse](../docs/sitemap/) helfen beim Finden.
+2. **Die beste Gegenrede aufschreiben**, möglichst mit einer eigenen Stelle des GSP. Viele frühe Einwände sind daran gescheitert, dass er die Unterscheidung schon selbst macht.
+3. **Jedes Urteil begründen.** „Der Einwand trägt“ genügt nicht. Dahinter steht ein *weil*, das auch jemand versteht, der den Rest nicht gelesen hat.
+4. **Sagen, was gemeint ist.** Andere Punkte und Artikel mit ihrem Titel nennen, nicht mit Nummern oder Kürzeln.
+5. **Zitate prüfen:** `node scripts/check-quotes.mjs angriffspunkte/*.md` sucht jedes Zitat in „…“ wörtlich in den Quellen. Eigene Formulierungen stehen deshalb in ‚…‘, Zitate anderer Autoren in »…«. Steht ein Zitat nur auf der Website, gehört „(nur online)“ in dieselbe Zeile.
+6. **Heftangaben von Leserbriefen** auf der Seite des Verlags gegenprüfen; in den Sammlungen sind sie manchmal falsch.
+7. Was nicht hält, kommt zu den [verworfenen Einwänden](verworfen.md) und wird nicht gelöscht.

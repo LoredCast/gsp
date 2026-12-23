@@ -40,6 +40,6 @@ Einseitige Kurzfassung der [Seminarvorbereitung](auswertung.md). Zahlen in Klamm
 
 ## GSP (9)
 
-- **Begriff = Kritik:** Der Begriff schädlicher Notwendigkeiten wäre „ihre Kritik und der erste Schritt zu ihrer Abschaffung“ (GS 1-06, Fn. 2); dort auch die Vulgärform „Was wirklich ist, ist allemal notwendig!“. Hegel: Begriff = Versöhnung.
-- **Gemeinsam:** gegen Ideal und Sollen (GS 4-13), gegen Gefühl als Argument, gegen das Volk »von unten«. **Nivellierung** (S. 23) ≈ Meinung als „ein Stück Eigentum“ (GS 1-12).
-- **Staatsdienst** (S. 21) ≈ „Freiheit der Wissenschaft als Modus ihrer Unterordnung“ (GS 4-05). **Gesetz:** Form der Vernunft (Hegel) oder Form der Gewalt (Kern 7.3 f.); die dritte Position, erklären und kritisieren, kennt die Vorrede nicht.
+- **Begriff = Kritik:** Der Begriff schädlicher Notwendigkeiten wäre „ihre Kritik und der erste Schritt zu ihrer Abschaffung“ (Heft 1-06, Fn. 2); dort auch die Vulgärform „Was wirklich ist, ist allemal notwendig!“. Hegel: Begriff = Versöhnung.
+- **Gemeinsam:** gegen Ideal und Sollen (Heft 4-13), gegen Gefühl als Argument, gegen das Volk »von unten«. **Nivellierung** (S. 23) ≈ Meinung als „ein Stück Eigentum“ (Heft 1-12).
+- **Staatsdienst** (S. 21) ≈ „Freiheit der Wissenschaft als Modus ihrer Unterordnung“ (Heft 4-05). **Gesetz:** Form der Vernunft (Hegel) oder Form der Gewalt (Kernsatz [*Freiheit und Gleichheit sind verwirklicht*](../../theorie/GSP-Kern.md#freiheit-und-gleichheit-sind-verwirklicht) f.); die dritte Position, erklären und kritisieren, kennt die Vorrede nicht.
