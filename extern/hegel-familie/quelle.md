@@ -1,6 +1,6 @@
 # Hegel, Rechtsphilosophie §§ 158–164: Familie, Liebe, Ehe, und Knowles, Routledge Guidebook, S. 242–252. Angaben zu den Quellen
 
-**Anlass:** Seminarvorbereitung zu den §§ 158–164 der *Grundlinien der Philosophie des Rechts* (Anfang des Abschnitts »Die Familie«) und zu Dudley Knowles' Kommentar dazu, für das Seminar, zu dem auch die Papiere zu den [§§ 5–7](../hegel-wille-wood/auswertung.md), zur [Vorrede](../hegel-vorrede/auswertung.md) und zum Vertrag (§§ 71–75, `extern/hegel-vertrag/`) gehören · **Ausgewertet am:** 23.11.2026
+**Anlass:** Seminarvorbereitung zu den §§ 158–164 der *Grundlinien der Philosophie des Rechts* (Anfang des Abschnitts »Die Familie«) und zu Dudley Knowles' Kommentar dazu, für das Seminar, zu dem auch die Papiere zu den [§§ 5–7](../hegel-wille-wood/auswertung.md), zur [Vorrede](../hegel-vorrede/auswertung.md) und zum Vertrag (§§ 71–75, `extern/hegel-vertrag/`) gehören · **Ausgewertet am:** 23.11.2026, ergänzt am 3.12.2026 (Vorlese-Skript zur Wiederholung)
 
 ## Was hier liegt
 
@@ -9,6 +9,7 @@
 | [text.md](text.md) | Lesefassung der TWA 7, S. 306–318: § 157 mit Randnotizen, §§ 158–164 mit Anmerkungen, Randnotizen und Zusätzen |
 | [seminarvorbereitung.md](seminarvorbereitung.md) | die Seminarvorbereitung: Gang des Textes, die Paragraphen Schritt für Schritt, Problemfelder, Knowles rekonstruiert und geprüft, wahrscheinliche Fragen mit Antworten, Thesen, Querverweise, Bezug zum GSP, Stellen zum Markieren |
 | [spickzettel.md](spickzettel.md) | einseitige Kurzfassung der Seminarvorbereitung |
+| [tts-wiederholung.txt](tts-wiederholung.txt) | Vorlesetext für eine Stimme (Text-to-Speech, etwa 15 Minuten) zur Wiederholung der Sitzung vor der nächsten zu den §§ 173–181: Liebe als Widerspruch, kein Recht an Liebe, die Ehe als rechtlich sittliche Liebe, Einwilligung als Befreiung, die Zeremonie, die Asymmetrie und Knowles, dann die Brücke zu § 173, § 177 und § 181; mit Merksätzen und Selbsttest. Reiner Text ohne Klammern, Tabellen und Seitenzahlen; die Zitate stehen wörtlich in der [Lesefassung](text.md) und in der Lesefassung zu den [§§ 173–181](../hegel-familie-aufloesung/text.md), die Belege in Abschnitt 4 der Seminarvorbereitung |
 
 Im Projektordner liegen dazu `spickzettel.pdf` und `markierstellen.pdf` (je eine A4-Seite, aus dem Spickzettel und aus Abschnitt 12 der Seminarvorbereitung gesetzt).
 
