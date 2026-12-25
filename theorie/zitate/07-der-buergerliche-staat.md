@@ -22,7 +22,7 @@ Marktwirtschaft ist die Exekution staatlich verfügter Gewaltverhältnisse. Ihre
 
 > „Marktwirtschaft – das ist die Exekution staatlich verfügter, im Eigentumsrecht kodifizierter, im Geld vergegenständlichter und vom Kreditgewerbe inszenierter und betreuter Gewaltverhältnisse.“ — [*Anmerkungen zur Krise ’09*](https://de.gegenstandpunkt.com/artikel/lehren-weltwirtschaftskrise), Heft 3-09
 
-> „Seine vielberufenen „Sachzwänge“ treten offenbar gar nicht in Kraft ohne den segensreichen Zwang, den ein politischer Souverän mit seinem Gewaltmonopol ausübt.“ — [*Notwendige Klarstellungen zum Geld des Staates*](https://de.gegenstandpunkt.com/artikel/leserbriefe-zum-geld-staates), Heft 4-97, Abschnitt „II. Zweck und Mittel des Staatshaushalts – oder: Der Gebrauch von Geld und Kredit durch den …“
+> „Seine vielberufenen „Sachzwänge“ treten offenbar gar nicht in Kraft ohne den segensreichen Zwang, den ein politischer Souverän mit seinem Gewaltmonopol ausübt.“ — [*Der Staatshaushalt*](https://de.gegenstandpunkt.com/artikel/staatshaushalt), Heft 4-97, Abschnitt „II. Zweck und Mittel des Staatshaushalts – oder: Der Gebrauch von Geld und Kredit durch den …“
 
 > „Daß seine Zentralbank mit ihren fälschungssicheren Noten nur einem Imperativ zum Durchbruch verhilft, der ein ganzes Produktionsverhältnis etabliert – das bekannte nämlich, in dem alles Arbeiten und Leben dem Geld, das immer wem gehört, untergeordnet ist –, scheint wenigstens den Profis von der „politischen Klasse“ geläufig zu sein.“ — ebenda
 
@@ -32,7 +32,7 @@ Marktwirtschaft ist die Exekution staatlich verfügter Gewaltverhältnisse. Ihre
 
 Eigentum ist wechselseitiger Ausschluss; über ihn stellt sich der gesellschaftliche Zusammenhang als negative Abhängigkeit der Eigentümer voneinander her. Der Staat monopolisiert die Gewalt, die diesem Konkurrenzverhältnis immanent ist, und etabliert sie damit: Er verbietet private Gewalt und stellt seine hoheitliche Gewalt hinter die von ihm ins Recht gesetzten Interessen. Er produziert sonst nichts, aber das marktwirtschaftliche Produktionsverhältnis selbst.
 
-> „Über ihn, durch die Scheidung zwischen ausschließend verfügungsberechtigten Eigentümern und deren dementsprechend negative Abhängigkeit voneinander, stellt sich der produktive Zusammenhang zwischen den einzelnen und der gesellschaftliche Lebensprozeß her.“ — [*Notwendige Klarstellungen zum Geld des Staates*](https://de.gegenstandpunkt.com/artikel/leserbriefe-zum-geld-staates), Heft 4-97, Abschnitt „II. Zweck und Mittel des Staatshaushalts – oder: Der Gebrauch von Geld und Kredit durch den …“, „1. Recht & Ordnung“
+> „Über ihn, durch die Scheidung zwischen ausschließend verfügungsberechtigten Eigentümern und deren dementsprechend negative Abhängigkeit voneinander, stellt sich der produktive Zusammenhang zwischen den einzelnen und der gesellschaftliche Lebensprozeß her.“ — [*Der Staatshaushalt*](https://de.gegenstandpunkt.com/artikel/staatshaushalt), Heft 4-97, Abschnitt „II. Zweck und Mittel des Staatshaushalts – oder: Der Gebrauch von Geld und Kredit durch den …“, „1. Recht & Ordnung“
 
 > „Die Absurdität ist damit fertig: Der Konkurrenzkampf um Geld, um immer mehr Eigentum, was mit wechselseitigem Ausschluß von der Verfügung über Gebrauchsgüter zusammenfällt, ist die gültige Verlaufsform und der eigentliche Inhalt und Zweck des gesellschaftlichen Produzierens und Konsumierens.“ — ebenda
 
@@ -84,7 +84,7 @@ Freiheit heißt, dass der Staat alles Tun der Bürger unter seinen Genehmigungsv
 
 > „Auf dem Feld der wirtschaftlichen Aktivitäten erlaubt das Grundgesetz den Bürgern alles, was sie müssen“ — ebenda, Abschnitt „II. Die Grund- und Menschenrechte: Was die Bürger dürfen, also müssen“, „Zur Freiheit en gros kommen die vielen Freiheiten en détail“
 
-> „Jede Menge Unterschiede zwischen seinen Bürgern schreibt der Staat mit der Macht seines Gesetzes fest und lässt ihnen daher überhaupt erst die Besonderheit zukommen, die ihren ‚gesellschaftlichen Status‘ im Allgemeinen und den eines ‚Schwächeren‘ im Besonderen ausmacht.“ — *Ein neues Gesetz für den lauteren Wettbewerb: […] ab sofort ist Diskriminieren gesetzlich verboten!*, Heft 2-05, Abschnitt „Vom Recht des Staates, das die Unterschiede seiner Bürger schafft“
+> „Jede Menge Unterschiede zwischen seinen Bürgern schreibt der Staat mit der Macht seines Gesetzes fest und lässt ihnen daher überhaupt erst die Besonderheit zukommen, die ihren ‚gesellschaftlichen Status‘ im Allgemeinen und den eines ‚Schwächeren‘ im Besonderen ausmacht.“ — [*Ein neues Gesetz für den lauteren Wettbewerb*](https://de.gegenstandpunkt.com/artikel/antidiskriminierungsgesetz), Heft 2-05, Abschnitt „Vom Recht des Staates, das die Unterschiede seiner Bürger schafft“
 
 > „Diesem Widerspruch entspricht der unterschiedslos freie Wille der Bürger, den der Rechtsstaat an seinen Bürgern nicht etwa vorfindet, sondern als deren erste und entscheidende Bestimmung definiert und als ihre für ihn einzig relevante „zweite Natur“ setzt.“ — [*Leserbrief zum Thema Gerechtigkeit*](https://de.gegenstandpunkt.com/artikel/nochn-leserbrief-zum-thema-gerechtigkeit), Heft 1-17, Antwort der Redaktion auf Leserbrief, Abschnitt „Ad 2.“
 
@@ -194,7 +194,7 @@ Die marktwirtschaftliche Staatsräson hat keinen anderen ökonomischen Inhalt al
 
 > „Denn die marktwirtschaftliche Staatsraison hat keinen anderen ökonomischen Inhalt als den der Betreuung eines Kapitalstandorts.“ — [*Europäische Wirtschafts- und Währungsunion, Teil I*](https://de.gegenstandpunkt.com/artikel/europaeische-wirtschafts-waehrungsunion-i), Heft 2-97, Abschnitt „1. Der Aufbruch“, „Die „Weiterentwicklung des Binnenmarktes““
 
-> „Der bürgerliche Staat übernimmt daher die Rolle des ideellen Gesamtkapitalisten. Er nimmt den real existierenden Einzelkapitalisten weder die Macht über die gesellschaftliche Produktion noch die Freiheit zum Konkurrieren, sondern ergänzt ihre verheerenden Leistungen durch den Einsatz seiner Macht für einen kontinuierlichen und dauerhaften Fortgang des kapitalistischen Geschäfts insgesamt.“ — [*Notwendige Klarstellungen zum Geld des Staates*](https://de.gegenstandpunkt.com/artikel/leserbriefe-zum-geld-staates), Heft 4-97, Abschnitt „II. Zweck und Mittel des Staatshaushalts – oder: Der Gebrauch von Geld und Kredit durch den …“, „B. Einsatz für ein kontinuierliches kapitalistisches Wachstum“
+> „Der bürgerliche Staat übernimmt daher die Rolle des ideellen Gesamtkapitalisten. Er nimmt den real existierenden Einzelkapitalisten weder die Macht über die gesellschaftliche Produktion noch die Freiheit zum Konkurrieren, sondern ergänzt ihre verheerenden Leistungen durch den Einsatz seiner Macht für einen kontinuierlichen und dauerhaften Fortgang des kapitalistischen Geschäfts insgesamt.“ — [*Der Staatshaushalt*](https://de.gegenstandpunkt.com/artikel/staatshaushalt), Heft 4-97, Abschnitt „II. Zweck und Mittel des Staatshaushalts – oder: Der Gebrauch von Geld und Kredit durch den …“, „B. Einsatz für ein kontinuierliches kapitalistisches Wachstum“
 
 > „Ein krisenfreies Wachstum garantiert der Staat seinen kapitalistischen Unternehmern damit zwar nicht – wie auch! –; er bewahrt aber das Universalmittel des kapitalistischen Unternehmertums vor seiner Ruinierung durch seinen wachstumsfördernden Gebrauch.“ — ebenda, Abschnitt „II. Zweck und Mittel des Staatshaushalts – oder: Der Gebrauch von Geld und Kredit durch den …“, „1. Die Herstellung der allgemeinen Produktions- und Zirkulationsbedingungen“
 
@@ -224,7 +224,7 @@ Ein Kapitalismus, der den Ansprüchen moderner Staaten genügt, ist ohne massive
 
 > „„Privatisierung“ ist der Titel für die zeitgemäße Art einer funktionellen Verstaatlichung privaten Eigentums, dem damit ungeahnte Wachstumschancen zum nationalen Wohl eröffnet werden.“ — ebenda, Abschnitt „IV.“
 
-> „Wenn „Kritik“, dann wäre es jedenfalls die immanenteste, die sich überhaupt denken läßt: Ihr Ziel ist die Vergrößerung der Erfolge des nationalen Kapitalismus.“ — [*Notwendige Klarstellungen zum Geld des Staates*](https://de.gegenstandpunkt.com/artikel/leserbriefe-zum-geld-staates), Heft 4-97, Abschnitt „II. Zweck und Mittel des Staatshaushalts – oder: Der Gebrauch von Geld und Kredit durch den …“, „5. Die Verwendung öffentlicher Mittel als Kapital“
+> „Wenn „Kritik“, dann wäre es jedenfalls die immanenteste, die sich überhaupt denken läßt: Ihr Ziel ist die Vergrößerung der Erfolge des nationalen Kapitalismus.“ — [*Der Staatshaushalt*](https://de.gegenstandpunkt.com/artikel/staatshaushalt), Heft 4-97, Abschnitt „II. Zweck und Mittel des Staatshaushalts – oder: Der Gebrauch von Geld und Kredit durch den …“, „5. Die Verwendung öffentlicher Mittel als Kapital“
 
 > „Denn wenn der bürgerliche Staat als Kapitalist agiert, will er nicht zu seinen privaten Geschäftsleuten in Konkurrenz treten, sondern das private Geschäftsleben insgesamt auf ein höheres Wachstumsniveau heben. Er handelt dann als nationaler Gesamtkapitalist“ — ebenda
 
@@ -234,7 +234,7 @@ Ein Kapitalismus, der den Ansprüchen moderner Staaten genügt, ist ohne massive
 
 Der Staat verdient sein Geld nicht, sondern eignet es sich durch das höhere Recht seiner Gewalt an. Er beugt sich den Gesetzen des Geldes, weil Geld und seine Mehrung sein eigener erster Zweck sind; was die Bürger gegeneinander erwirtschaften, ist der Inbegriff seiner ökonomischen Macht. Er lebt von verstaatlichtem Privateigentum, und das Steueraufkommen ist die einzig objektive Zusammenfassung der privaten Wirtschaftstätigkeit, die ökonomische Leistungsbilanz der Nation.
 
-> „Der Staat verdient sich das Geld nicht, sondern eignet es sich durch das höhere Recht seiner legitimen Gewalt an.“ — [*Notwendige Klarstellungen zum Geld des Staates*](https://de.gegenstandpunkt.com/artikel/leserbriefe-zum-geld-staates), Heft 4-97, Abschnitt „Kein Haushalt wie jeder andere“
+> „Der Staat verdient sich das Geld nicht, sondern eignet es sich durch das höhere Recht seiner legitimen Gewalt an.“ — [*Der Staatshaushalt*](https://de.gegenstandpunkt.com/artikel/staatshaushalt), Heft 4-97, Abschnitt „Kein Haushalt wie jeder andere“
 
 > „Der politische Souverän beugt sich dessen Gesetzen, weil Geld und seine Mehrung sein eigener erster Zweck ist.“ — ebenda
 
@@ -254,7 +254,7 @@ Steuern sind faux frais: notwendige Kosten der Gewalt, ohne die die Gesellschaft
 
 > „Besteuert werden die Transaktionen, mit denen Geld verdient, also in letzter Instanz Kapital erfolgreich vermehrt wird; die unerlässliche Belastung des Wachstums geschieht so in Abhängigkeit von dessen Gelingen.“ — [*Die Konkurrenz der Kapitalisten, Kapitel II*](https://de.gegenstandpunkt.com/artikel/konkurrenz-kapitalisten-ii), Heft 1-18, Abschnitt „§ 9 Staatsaufgaben“, „5. Sicherstellung ausreichender Staatsfinanzen unter Schonung des Kapitalwachstums (1): Das Steuerwesen“
 
-> „Darauf bedacht, möglichst viel Steuern einzusammeln, achtet der Regisseur des Etats auf die Schonung seiner Quellen, damit aus niedrigen Raten große Massen an Geld in die Staatskasse fließen.“ — [*Notwendige Klarstellungen zum Geld des Staates*](https://de.gegenstandpunkt.com/artikel/leserbriefe-zum-geld-staates), Heft 4-97, Abschnitt „III. Der Haushalt: Die staatliche Planung in Nationen, in welchen „Marktwirtschaft“ herrscht“, „2. Haushaltsdebatten“
+> „Darauf bedacht, möglichst viel Steuern einzusammeln, achtet der Regisseur des Etats auf die Schonung seiner Quellen, damit aus niedrigen Raten große Massen an Geld in die Staatskasse fließen.“ — [*Der Staatshaushalt*](https://de.gegenstandpunkt.com/artikel/staatshaushalt), Heft 4-97, Abschnitt „III. Der Haushalt: Die staatliche Planung in Nationen, in welchen „Marktwirtschaft“ herrscht“, „2. Haushaltsdebatten“
 
 > „Wo das verdiente Geld bloß seinen Verdiener ernährt, also bloß verbraucht wird, langt er zu, denn bloß verbrauchen kann er es besser und mit besserem Recht als sein bequemes Volk. Wo das verdiente Geld der Geldvermehrung dient, muß noch mehr hin und auf Biegen und Brechen ein gedeihliches Umfeld geschaffen werden.“ — [*Rechte Reformpolitik für den Standort Deutschland*](https://de.gegenstandpunkt.com/artikel/standortpolitik-deutschlands), Heft 3-93, Abschnitt „Zwischenfazit:“
 
@@ -264,7 +264,7 @@ Steuern sind faux frais: notwendige Kosten der Gewalt, ohne die die Gesellschaft
 
 Mit dem Haushalt organisiert der Staat die Sorte Wachstum, von der er lebt; an alle Abteilungen seiner Machtausübung legt er den Maßstab des Etats an. Mit Sparen hat ein Staatshaushalt nichts zu tun. Alle Bestimmungen, die Marx von der kapitalistischen Produktionsweise aufgeschrieben hat, kommen hier als Bedingungen vor, die der Gesellschaft aufgeherrscht werden.
 
-> „Mit dem Haushalt organisiert der Staat die Sorte Wachstum im Lande, von dem er lebt.“ — [*Notwendige Klarstellungen zum Geld des Staates*](https://de.gegenstandpunkt.com/artikel/leserbriefe-zum-geld-staates), Heft 4-97, Abschnitt „III. Der Haushalt: Die staatliche Planung in Nationen, in welchen „Marktwirtschaft“ herrscht“, „1. Die Gestaltung des Haushalts“
+> „Mit dem Haushalt organisiert der Staat die Sorte Wachstum im Lande, von dem er lebt.“ — [*Der Staatshaushalt*](https://de.gegenstandpunkt.com/artikel/staatshaushalt), Heft 4-97, Abschnitt „III. Der Haushalt: Die staatliche Planung in Nationen, in welchen „Marktwirtschaft“ herrscht“, „1. Die Gestaltung des Haushalts“
 
 > „Mit ihm legt die politische Herrschaft an sämtliche Abteilungen ihrer Machtausübung den unerbittlichen Maßstab an, den der Bedarf des Etats vorgibt: Alternativen des Regierens sind daraufhin zu begutachten, ob sie Geldquellen für den Haushalt der Nation mobilisieren.“ — ebenda
 
@@ -272,7 +272,7 @@ Mit dem Haushalt organisiert der Staat die Sorte Wachstum, von der er lebt; an a
 
 > „In ihnen kommt Sparen überhaupt nicht vor, weil der Staat nicht mit der Einteilung einer begrenzten Masse von Zirkulationsmitteln befaßt ist.“ — ebenda
 
-> „Und wer einmal Marx studiert hat, stellt gar nicht erstaunt fest, daß alle Bestimmungen, die dieser Theoretiker von den Notwendigkeiten der kapitalistischen Produktionsweise aufgeschrieben hat, selbst heute noch und sogar in der Praxis vorkommen: als Bedingungen, die der Gesellschaft für Produktion, Verteilung und Konsum von Reichtum aufgeherrscht werden…“ — [*Notwendige Klarstellungen zum Geld des Staates*](https://de.gegenstandpunkt.com/artikel/leserbriefe-zum-geld-staates), Heft 4-97, Abschnitt „III. Der Haushalt: Die staatliche Planung in Nationen, in welchen „Marktwirtschaft“ herrscht“, „2. Haushaltsdebatten“
+> „Und wer einmal Marx studiert hat, stellt gar nicht erstaunt fest, daß alle Bestimmungen, die dieser Theoretiker von den Notwendigkeiten der kapitalistischen Produktionsweise aufgeschrieben hat, selbst heute noch und sogar in der Praxis vorkommen: als Bedingungen, die der Gesellschaft für Produktion, Verteilung und Konsum von Reichtum aufgeherrscht werden…“ — [*Der Staatshaushalt*](https://de.gegenstandpunkt.com/artikel/staatshaushalt), Heft 4-97, Abschnitt „III. Der Haushalt: Die staatliche Planung in Nationen, in welchen „Marktwirtschaft“ herrscht“, „2. Haushaltsdebatten“
 
 > „Fünftens schließlich steht und fällt also jede Staatsfunktion mit der ökonomischen Macht, die der politische Souverän in seine Verfügung bringt.“ — [*Exkurs über eine mächtige Ideologie: „Der Staat spart“*](https://de.gegenstandpunkt.com/artikel/wenn-staat-spart), Heft 4-92, Abschnitt „II.“
 
@@ -296,7 +296,7 @@ Jeder Staatskredit wird über das Bankwesen und die staatlichen Zahlungen zu ein
 
 > „Der Staat besteht darauf, daß das fiktive Kapital (und das sind Staatsschulden) wirkliches Kapital wird, also eine tatsächliche Vermehrung des abstrakten Reichtums darstellt, daß seine Schulden damit als Quelle und Instrument der staatlichen Macht taugen, also keine mehr sind.“ — [*Exkurs über eine mächtige Ideologie: „Der Staat spart“*](https://de.gegenstandpunkt.com/artikel/wenn-staat-spart), Heft 4-92, Abschnitt „V.“
 
-> „Die Schulden müssen sich in Gestalt steigender Steuereinnahmen bewähren, diese also den staatlichen Schuldenberg einschließlich der darauf zu zahlenden Zinsen rechtfertigen.“ — [*Notwendige Klarstellungen zum Geld des Staates*](https://de.gegenstandpunkt.com/artikel/leserbriefe-zum-geld-staates), Heft 4-97, Abschnitt „II. Zweck und Mittel des Staatshaushalts – oder: Der Gebrauch von Geld und Kredit durch den …“, „2. Das Schuldenmachen“
+> „Die Schulden müssen sich in Gestalt steigender Steuereinnahmen bewähren, diese also den staatlichen Schuldenberg einschließlich der darauf zu zahlenden Zinsen rechtfertigen.“ — [*Der Staatshaushalt*](https://de.gegenstandpunkt.com/artikel/staatshaushalt), Heft 4-97, Abschnitt „II. Zweck und Mittel des Staatshaushalts – oder: Der Gebrauch von Geld und Kredit durch den …“, „2. Das Schuldenmachen“
 
 > „Aber auf den einfachen Gedanken, daß Inflation nichts weiter als ein Fremdwort für das Maß ist, in dem sich der Staat systematisch an den Erträgen der Marktwirtschaft bedient, kommt niemand.“ — [*Exkurs über eine mächtige Ideologie: „Der Staat spart“*](https://de.gegenstandpunkt.com/artikel/wenn-staat-spart), Heft 4-92, Abschnitt „V.“
 
@@ -320,13 +320,13 @@ Kredit hat ein Staat, hinter dessen Geld die schlagkräftigste Wirtschaftsmacht 
 
 Das staatliche Geld bezieht seine fetischartige Kraft aus dem Gewaltmonopol; es verkörpert ein gesellschaftliches Gewaltverhältnis, die Zugriffsmacht des Eigentums auf die Arbeitsleistungen anderer. Das Recht des Staates, Kredit aller Art mit der Privatmacht des Geldes auszustatten, hat auf dem Weltmarkt eine tägliche Beweispflicht zur Folge; Preisstabilität und Beschäftigung sind demgegenüber bloße Mittel.
 
-> „Ihre fetischartige Kraft beziehen sie aus dem Gewaltmonopol, das der Staat über die Gesellschaft ausübt und mit dem er sie auf Eigentum, Austausch und die Benutzung seiner Geldzeichen verpflichtet. Das Geld selbst – das offenbart dieses politische Geld – verkörpert als aparter Gegenstand ein gesellschaftliches Gewaltverhältnis, die Zugriffs- und Verfügungsmacht, die das Privateigentum ist.“ — *Lassen sich Geld und Geldersatz noch unterscheiden?*, Heft 2-10, Antwort der Redaktion auf Diskussionsbeitrag, Abschnitt „2.“
+> „Ihre fetischartige Kraft beziehen sie aus dem Gewaltmonopol, das der Staat über die Gesellschaft ausübt und mit dem er sie auf Eigentum, Austausch und die Benutzung seiner Geldzeichen verpflichtet. Das Geld selbst – das offenbart dieses politische Geld – verkörpert als aparter Gegenstand ein gesellschaftliches Gewaltverhältnis, die Zugriffs- und Verfügungsmacht, die das Privateigentum ist.“ — [*Lassen sich Geld und Geldersatz noch unterscheiden?*](https://de.gegenstandpunkt.com/artikel/diskussionsbeitrag-zum-geld-staates-zum-giralgeld-banken), Heft 2-10, Antwort der Redaktion auf Diskussionsbeitrag, Abschnitt „2.“
 
-> „Gemessen wird nämlich in jedem nationalen Geld ein die gesamte Marktwirtschaft begründendes Gewaltverhältnis: die Zugriffsmacht des Eigentums auf die Arbeitsleistungen anderer, die ihrerseits durch Verkauf ihrer Produkte oder Dienste Geld erwerben.“ — *Klarstellungen zum Geld des Staates*, Heft 1-98, Antwort der Redaktion auf Leserbrief, Abschnitt „Antwort der Redaktion“, „2.“
+> „Gemessen wird nämlich in jedem nationalen Geld ein die gesamte Marktwirtschaft begründendes Gewaltverhältnis: die Zugriffsmacht des Eigentums auf die Arbeitsleistungen anderer, die ihrerseits durch Verkauf ihrer Produkte oder Dienste Geld erwerben.“ — [*Notwendige Klarstellungen zum Geld des Staates*](https://de.gegenstandpunkt.com/artikel/leserbriefe-zum-geld-staates), Heft 1-98, Antwort der Redaktion auf Leserbrief, Abschnitt „Antwort der Redaktion“, „2.“
 
 > „Mit seinem gesetzlichen Zahlungsmittel setzt der bürgerliche Staat das Ding in die Welt, in dem der dadurch gemessene gesellschaftliche Reichtum: die private Zugriffsmacht auf Arbeit und deren Produkte, als solcher, losgelöst von jedem besonderen Gebrauchswert und frei verfügbar, existiert.“ — ebenda
 
-> „Sein souveränes Recht, Kredit aller Art mit der Privatmacht des Geldes auszustatten, die sich im Erwerb von Eigentum und seiner Mehrung betätigt, hat auf dem Weltmarkt eine Beweispflicht zur Folge, der seine Währung tagtäglich genügen muß.“ — [*Notwendige Klarstellungen zum Geld des Staates*](https://de.gegenstandpunkt.com/artikel/leserbriefe-zum-geld-staates), Heft 4-97, Abschnitt „IV. Das letzte Erfolgskriterium des Haushalts: Stabilität des Geldes“
+> „Sein souveränes Recht, Kredit aller Art mit der Privatmacht des Geldes auszustatten, die sich im Erwerb von Eigentum und seiner Mehrung betätigt, hat auf dem Weltmarkt eine Beweispflicht zur Folge, der seine Währung tagtäglich genügen muß.“ — [*Der Staatshaushalt*](https://de.gegenstandpunkt.com/artikel/staatshaushalt), Heft 4-97, Abschnitt „IV. Das letzte Erfolgskriterium des Haushalts: Stabilität des Geldes“
 
 > „Das mit „Stärke“ und „Stabilität“ des Geldes formulierte Programm setzt die „Preisstabilität“ und die „Beschäftigung“ stets zu Mitteln herab – der Erfolg der Nation fällt nicht damit zusammen, daß diese beiden Größen hoch oder niedrig geraten.“ — ebenda, Abschnitt „IV. Das letzte Erfolgskriterium des Haushalts: Stabilität des Geldes“, „1. Vom Scheitern und Gelingen der Haushaltspolitik“
 

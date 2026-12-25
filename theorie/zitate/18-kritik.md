@@ -198,7 +198,7 @@ Die Klimabewegung erfährt von der Politik eine Absage nach der anderen und weig
 
 Die Frauenquote für Aufsichtsräte wird als Fortschritt der Emanzipation gefeiert. Was die Frauen dort tun, spielt dabei keine Rolle: Sie organisieren Herrschaft und Ausbeutung, im Gegensatz zur Mehrheit der Frauen und Männer. Die Begeisterung für die Quote erklärt das Geschlecht zur sozialen Identität und lässt dahinter den Herrschaftscharakter der Führungsaufgaben verschwinden. Zur Lage der Frau im Kapitalismus selbst siehe [Familie und die Lage der Frau](08-sozialstaat.md#87-familie-und-die-lage-der-frau).
 
-> „Dabei spielt das, was die neuen Frauen da im Dienste des großen Kapitals künftig machen sollen, jenseits der abstrakten Bestimmung, sie sollten eben vermehrt „führen“, keine Rolle.“ — *Chronik: Frauen in die Aufsichtsräte*, Heft 2-15
+> „Dabei spielt das, was die neuen Frauen da im Dienste des großen Kapitals künftig machen sollen, jenseits der abstrakten Bestimmung, sie sollten eben vermehrt „führen“, keine Rolle.“ — [*Frauen in die Aufsichtsräte*](https://de.gegenstandpunkt.com/artikel/frauen-aufsichtsraete), Heft 2-15
 
 > „Die Führungspositionen dieser mustergültigen Flintenweiber des Kapitalismus zeugen von dem Gegensatz, in dem ihre Tätigkeit zur Mehrheit der Frauen und Männer steht, seien sie Angehörige eines Betriebes oder eines zinspflichtigen Staatsvolkes.“ — ebenda, Abschnitt „2.“
 

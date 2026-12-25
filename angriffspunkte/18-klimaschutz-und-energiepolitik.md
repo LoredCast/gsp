@@ -19,7 +19,7 @@ Der GSP schreibt 2010: „Klimaschutz ist deckungsgleich mit Energiepolitik“. 
 
 ## Was dagegen spricht
 
-Der Satz von 2010 steht ausdrücklich unter „worum es auf Klimaschutzkonferenzen geht“. Er spricht über die Gipfel, nicht über die Atmosphäre. [Heft 1-21](https://de.gegenstandpunkt.com/artikel/deutschlands-energieimperialismus-wird-klimaneutral) sagt dasselbe über die Zwecke der Staaten: Sie unterscheiden „nicht groß“ zwischen dem Zweck ihrer Energiepolitik und ihrer CO2-mindernden Wirkung. Landwirtschaft und Landnutzung kommen auf den Gipfeln als Verhandlungsmasse ebenfalls vor; dass der GSP sie nicht eigens nennt, widerlegt die Aussage über den Zweck nicht.
+Der Satz von 2010 ([*Der Weltklimagipfel ist gescheitert*](https://de.gegenstandpunkt.com/artikel/weltklimagipfel-gescheitert), Heft 1-10) steht ausdrücklich unter „worum es auf Klimaschutzkonferenzen geht“. Er spricht über die Gipfel, nicht über die Atmosphäre. [Heft 1-21](https://de.gegenstandpunkt.com/artikel/deutschlands-energieimperialismus-wird-klimaneutral) sagt dasselbe über die Zwecke der Staaten: Sie unterscheiden „nicht groß“ zwischen dem Zweck ihrer Energiepolitik und ihrer CO2-mindernden Wirkung. Landwirtschaft und Landnutzung kommen auf den Gipfeln als Verhandlungsmasse ebenfalls vor; dass der GSP sie nicht eigens nennt, widerlegt die Aussage über den Zweck nicht.
 
 ## Was bleibt
 

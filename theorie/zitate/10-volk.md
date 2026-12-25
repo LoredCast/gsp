@@ -62,7 +62,7 @@ Die Politik richtet sich nicht nach einer vorgegebenen Identität, sie stiftet s
 
 > „Ein innerlich gefestigter und geschlossener Volkskörper ist das erste Machtmittel der Politik.“ — ebenda
 
-> „Das Nützliche an diesem Ding ist der Umstand, daß der Kapitalismus, diese materielle Lebensbedingung, um die sich alles Staatshandeln dreht, darin definitiv nicht vorkommt: Darin unterscheiden sich die modernen Nationen ja wirklich nicht.“ — [*Notwendige Klarstellungen zum Geld des Staates*](https://de.gegenstandpunkt.com/artikel/leserbriefe-zum-geld-staates), Heft 4-97, Abschnitt „II. Zweck und Mittel des Staatshaushalts – oder: Der Gebrauch von Geld und Kredit durch den …“, „3. Innen & Außen“
+> „Das Nützliche an diesem Ding ist der Umstand, daß der Kapitalismus, diese materielle Lebensbedingung, um die sich alles Staatshandeln dreht, darin definitiv nicht vorkommt: Darin unterscheiden sich die modernen Nationen ja wirklich nicht.“ — [*Der Staatshaushalt*](https://de.gegenstandpunkt.com/artikel/staatshaushalt), Heft 4-97, Abschnitt „II. Zweck und Mittel des Staatshaushalts – oder: Der Gebrauch von Geld und Kredit durch den …“, „3. Innen & Außen“
 
 > „Und sollten die Leute dann einmal ihre Unzufriedenheit mit ihren materiellen Lebensverhältnissen nicht mehr aushalten, dann richten sie sich in ihrem nationalen Idealismus ganz bestimmt nicht mehr einfach gegen diese Verhältnisse.“ — ebenda
 
