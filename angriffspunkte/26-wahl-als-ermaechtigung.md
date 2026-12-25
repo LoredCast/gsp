@@ -1,6 +1,6 @@
 # Zählt bei der Wahl der Unterschied der Programme?
 
-**Urteil:** Der Einwand trägt zum Teil · **Gewicht:** mittel · **Stand:** 23. Dezember 2026 · **Bearbeitung:** offen
+**Urteil:** Der Einwand trägt zum Teil · **Gewicht:** mittel · **Stand:** 25. Dezember 2026 · **Bearbeitung:** offen
 
 **Wer hat recht?** In der Hauptsache der GegenStandpunkt, im Schluss daraus der Einwand. Der GegenStandpunkt hat recht, dass eine Wahl Herrschaft ermächtigt, gleich wer gewinnt, weil das Kreuz nur bestimmt, wer regiert, und nicht, dass regiert wird. Er schließt daraus, wer das verstanden habe, könne kein Interesse mehr an der Wahl haben. Das folgt nicht, weil Regierungen Menschen verschieden hart treffen. Er gibt selbst zu, dass Wähler manchmal bekommen, was sie wollten, und dass Nichtwählen auch nichts ändert.
 
@@ -49,6 +49,10 @@ Dieser Punkt hat dieselbe Form wie [*Nützt die Befreiung von Fremdherrschaft ni
 - Der GSP sagt selbst, das Nichtwählen sei keine politische Tat ([*Verrät man durch ein Wahlkreuz seine herrschaftskritischen Überzeugungen?*](https://de.gegenstandpunkt.com/artikel/leserzuschrift-verraet-man-durch-wahlkreuz-seine-ueberzeugungen), Heft 1-10). Die Ermächtigung findet also auch ohne die Stimme des Kritikers statt. Was er durch das Wählen verliert, ist dann, dass sein Akt als Zustimmung zählt; was er gewinnen kann, ist der Unterschied der Programme. Der Satz „kein Interesse mehr haben kann“ gilt deshalb nur, wenn dieser Unterschied für ihn unerheblich ist, oder wenn die Zählung als Zustimmung schwerer wiegt als jeder Unterschied. Keines von beiden begründet der Text; es ist eine Abwägung im einzelnen Fall, kein Ergebnis der Bestimmung der Wahl.
 - Frage an den GSP: Ihr sagt, die Zustimmung liege im Wahlakt und sei nicht das Motiv der Wähler, und die Anhänger des Siegers bekämen in seltenen Fällen tatsächlich, was sie wollten. Warum kann dann, wer verstanden hat, was die Wahl ist, kein Interesse mehr haben, zwischen zwei Programmen zu wählen, von denen eines ihn konkret weniger schädigt? Haltet ihr den Unterschied für zu klein, oder wiegt für euch die Ermächtigung schwerer als jeder Unterschied, obwohl das Nichtwählen nach eurem eigenen Wort keine politische Tat ist?
 - Erfolgskriterium: Eine Antwort, die den Satz auf den Wähler einschränkt, der von der Wahl Einfluss auf die Politik erwartet, oder die angibt, warum ein konkret kleinerer Schaden für den Wähler nicht zählt.
+
+## Früher war der Satz schärfer
+
+In der Vorgängerzeitschrift steht die Behauptung, die der Einwand angreift, ohne Einschränkung: »Von den Wahlen hängt also nichts ab.« (*Wählen ist verkehrt*, [MSZ](https://msz.gegenstandpunkt.com/) 5-1990, über Webabruf gelesen). In den Heften steht sie so nicht mehr. Heft 1-10 begründet, warum die Ermächtigung nicht am Motiv hängt, und sagt ausdrücklich, auch das Nichtwählen sei keine politische Tat. Wer den GSP vertritt, sollte die spätere Fassung nehmen, weil die frühere an jedem Gesetz scheitert, das nach einem Regierungswechsel zurückgenommen wird.
 
 ## Was seit November 2026 dazugekommen ist
 

@@ -1,6 +1,6 @@
 # Ist Rücksicht auch ohne Eigentum Moral?
 
-**Urteil:** Der Einwand trägt zum Teil · **Gewicht:** gering · **Stand:** 23. Dezember 2026 · **Bearbeitung:** offen
+**Urteil:** Der Einwand trägt zum Teil · **Gewicht:** gering · **Stand:** 25. Dezember 2026 · **Bearbeitung:** offen
 
 **Wer hat recht?** Der Einwand gegen die allgemeine Bestimmung der Moral, weil der GegenStandpunkt selbst Konflikte nennt, die nichts mit Eigentum zu tun haben, zum Beispiel laute Musik und ein Nachbar, der schlafen will. Wer da Rücksicht verlangt, bejaht keine Eigentumsordnung. Entweder ist das dann keine Moral, oder Moral ist nicht nur die Zustimmung zu den Gegensätzen des Eigentums. Der GegenStandpunkt behält recht, was den Staat angeht, weil er nur behauptet, dass *notwendige* Gegensätze aus dem Eigentum kommen.
 
@@ -48,7 +48,7 @@ Damit hat der Punkt *Moral überhaupt* aus den [Forschungsfeldern](forschungsfel
 ## Was noch zu prüfen ist
 
 - `rg -n -o '.{0,200}(Nachbar|Rücksicht|kategorische[nr]? Imperativ).{0,200}' sources/15-ideologien-moral-religion-weltanschauung.md`: Gibt es eine Stelle, die Rücksicht ohne Eigentumsgegensatz behandelt?
-- [Heft 1-11](https://de.gegenstandpunkt.com/artikel/sind-marxistischen-kritiker-moral-nicht-selbst-groessten-moralisten) im Ganzen lesen, besonders die Abschnitte 2 und 3 der Antwort: Gibt es dort eine Aussage zur Moral nach dem Kapitalismus?
+- Erledigt am 25. Dezember 2026: [Heft 1-11](https://de.gegenstandpunkt.com/artikel/sind-marxistischen-kritiker-moral-nicht-selbst-groessten-moralisten) ist im Ganzen gelesen. Eine Bestimmung der Rücksicht nach dem Kapitalismus steht dort nicht.
 - Amborn, *Das Recht als Hort der Anarchie* (2016), darauf lesen, welche Konflikte dort geregelt werden und wie; nicht im Repository.
 - Clastres, *Staatsfeinde* (1974), als Gegenstück; Tausend Plateaus, Plateau 12 und 13, benutzt ihn.
 

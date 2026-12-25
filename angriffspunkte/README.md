@@ -2,20 +2,22 @@
 
 Hier steht, wo die Theorie des GegenStandpunkt (GSP) angreifbar ist: Widersprüche, zu weit gehende Schlüsse und Fragen, auf die er keine Antwort gibt. Jede Datei behandelt eine Frage. Sie sagt zuerst, wer recht hat und warum, und danach, worauf sich das stützt: der Einwand, die Stellen beim GSP, was dagegen spricht, was übrig bleibt und was noch zu prüfen ist.
 
-Stand: 23. Dezember 2026. Alle Punkte sind an diesem Tag neu durchgegangen worden, auch anhand von Heft 4-26 und der Ereignisse seit November.
+Stand: 25. Dezember 2026. Alle Punkte sind am 23. Dezember neu durchgegangen worden, auch anhand von Heft 4-26 und der Ereignisse seit November. Am 25. Dezember sind die Originaltexte zu Marx, zur Linken und zum realen Sozialismus noch einmal gelesen worden; was sich dabei geändert hat, steht im [Prüfbericht](../theorie/pruefungen/2026-12-25-gesamtpruefung.md). Wie man in einer Debatte mit diesen Einwänden umgeht, steht unter [Debatten](../debatten/README.md).
 
 ## Das Wichtigste in Kürze
 
 - **Der stärkste Einwand** ist [Reicht es, dass die Kritik stimmt?](25-einsicht-und-handlungsfaehigkeit.md) Er trägt, weil Einsicht niemandem sagt, ob die anderen mitgehen, und davon hängt ab, was der Einzelne tun kann. Die neuen Texte zum Schülerprotest in Frankreich und zur Linkspartei zeigen dieselbe Lücke.
 - **Stärker geworden** ist [War die Einschätzung zu Iran von 2020 falsch?](04-iran-reichweite-der-prognose.md) Im November galt der Einwand als schwach. Jetzt trägt er, weil die drei Gründe, die der GSP 2020 gegen einen Krieg der USA nannte, alle nicht gehalten haben.
-- **Neu** ist [Passt der Faschismusbegriff auf eine regierende AfD?](39-faschismusbegriff-und-regierende-afd.md) Seit dem 8. Dezember 2026 regiert die AfD in Sachsen-Anhalt, und die Texte sagen nicht, ob das der Fall ist, den ihr Faschismusbegriff meint.
+- **Wieder offen** ist [Hängt der Bestand der Verhältnisse am Bewusstsein oder an der Gewalt?](08-bewusstsein-und-gewalt.md) Der Punkt galt als erledigt. Ein Text von 2013 sagt aber, die ganze Macht des Staates beruhe auf dem Mitmachen, und zwei andere Texte widersprechen dem.
+- **Neu durch die Prüfung vom 25. Dezember** sind drei Punkte: [Was war der reale Sozialismus?](40-was-war-der-reale-sozialismus.md), [Sagt der GegenStandpunkt, wo er von Marx abweicht?](41-abweichungen-von-marx.md) und [Wollte die Arbeiterbewegung die Herrschaft nie loswerden?](42-wollte-die-arbeiterbewegung-nie.md) Alle drei kommen in Debatten mit anderen Marxisten vor.
+- **Seit dem 23. Dezember dabei** ist [Passt der Faschismusbegriff auf eine regierende AfD?](39-faschismusbegriff-und-regierende-afd.md) Seit dem 8. Dezember 2026 regiert die AfD in Sachsen-Anhalt, und die Texte sagen nicht, ob das der Fall ist, den ihr Faschismusbegriff meint.
 - **Besser gestützt als vorher ist der GSP** bei der Erklärung der Wahl als Ermächtigung. Die Wahl in Sachsen-Anhalt lief so ab, wie er es 2020 an Thüringen erklärt hatte. Was sonst standhält, steht im [festen Kern der Theorie](../theorie/GSP-Kern.md).
 
 ## Alle Punkte mit Begründung
 
 Das Gewicht sagt, wie viel für die Theorie daran hängt, wenn der Einwand recht hat.
 
-### Der Einwand trägt (5)
+### Der Einwand trägt (7)
 
 Hier hat nach dem jetzigen Stand der Einwand recht, nicht der GegenStandpunkt.
 
@@ -26,8 +28,10 @@ Hier hat nach dem jetzigen Stand der Einwand recht, nicht der GegenStandpunkt.
 | [Was wirkt in einer Gewohnheit, wenn das Urteil verworfen ist?](24-gewohnheit-als-praktiziertes-urteil.md) | hoch | Was gegen die eigene Einsicht weiterwirkt, kann kein Urteil sein, das man noch fällt. |
 | [Ist Nationalismus ein Urteil, oder geht er dem Urteil voraus?](30-kommt-das-interesse-danach.md) | hoch | Er beschreibt den Nationalismus einmal als Urteil und einmal als Haltung, die gegen jede Erfahrung feststeht; das zweite lässt sich nicht einfach widerlegen. |
 | [War die Einschätzung zu Iran von 2020 falsch?](04-iran-reichweite-der-prognose.md) | mittel | Präsident und Ziel waren dieselben, der Druck hat nicht genügt, und Iran konnte den USA Kosten auferlegen. |
+| [Sagt der GegenStandpunkt, wo er von Marx abweicht?](41-abweichungen-von-marx.md) | mittel | Er beruft sich bei der geschichtlichen Notwendigkeit und bei den Arbeitsscheinen auf Marx, obwohl Marx an beiden Stellen das Gegenteil geschrieben hat. |
+| [Wollte die Arbeiterbewegung die Herrschaft nie loswerden?](42-wollte-die-arbeiterbewegung-nie.md) | gering | Ein Text sagt das von allen Bewegungen, ein anderer beschreibt die frühe Sozialdemokratie als revolutionär. |
 
-### Der Einwand trägt zum Teil (12)
+### Der Einwand trägt zum Teil (13)
 
 Hier hat der Einwand in einem bestimmten Punkt recht. Die Erklärung des GegenStandpunkt im Ganzen bleibt davon unberührt.
 
@@ -41,12 +45,13 @@ Hier hat der Einwand in einem bestimmten Punkt recht. Die Erklärung des GegenSt
 | [Nützt die Befreiung von Fremdherrschaft niemandem?](22-nationale-befreiung.md) | mittel | Dass ein eigener Staat keine Befreiung von Armut ist, zeigt nicht, dass der Wegfall einer bestimmten Unterdrückung nichts wert ist. |
 | [Zählt bei der Wahl der Unterschied der Programme?](26-wahl-als-ermaechtigung.md) | mittel | Die Wahl ermächtigt Herrschaft, das stimmt; aber welche Regierung es wird, trifft Menschen verschieden, und das ist ein Grund, sich dafür zu interessieren. |
 | [Warum ziehen gerade die Unsicheren den nationalistischen Schluss?](27-lage-und-schluss.md) | mittel | Dass die Lage den Schluss nicht erzwingt, stimmt; warum er bei den Unsicheren häufiger ist, bleibt damit unerklärt. |
+| [Hängt der Bestand der Verhältnisse am Bewusstsein oder an der Gewalt?](08-bewusstsein-und-gewalt.md) | mittel | Beides gehört dazu, aber ein Text von 2013 lässt die Macht des Staates allein auf dem Mitmachen beruhen, und zwei andere widersprechen ihm. |
 | [Ist Klimaschutz nur Energiepolitik?](18-klimaschutz-und-energiepolitik.md) | gering | Ein großer Teil der Treibhausgase stammt nicht aus der Energie; als Aussage über die Zwecke der Staaten ist der Satz dagegen gut begründet. |
 | [Ist jede Gegenwehr gegen eine Besatzung Nationalismus?](23-widerstand-gegen-besatzung.md) | gering | Der GegenStandpunkt unterscheidet Zwang und Opferbereitschaft selbst; es fehlt nur die freiwillige Hilfe, die der Nation nicht gilt. |
 | [Ist am demokratischen Protest etwas, woran Kritik anknüpfen kann?](28-ideelle-negation.md) | gering | Er stellt selbst fest, dass der Protest das Eigentum in Gedanken verneint, und sagt nicht, warum das für die Kritik nichts zählt. |
 | [Ist Rücksicht auch ohne Eigentum Moral?](29-konflikte-ohne-eigentum.md) | gering | Rücksicht im Streit um laute Musik bejaht keine Eigentumsordnung; die Bestimmung der Moral ist also zu allgemein formuliert. |
 
-### Noch nicht entschieden (10)
+### Noch nicht entschieden (11)
 
 Hier ist kein Fehler nachgewiesen. Es fehlt eine Auskunft, die der GegenStandpunkt geben müsste, oder ein Text, der hier nicht vorliegt.
 
@@ -60,6 +65,7 @@ Hier ist kein Fehler nachgewiesen. Es fehlt eine Auskunft, die der GegenStandpun
 | [Braucht das Kapital den Rassismus?](36-rassismus-als-recht.md) | mittel | Heute genügt die Konkurrenz ohne Rassengesetze; die Rassentrennung im Süden der USA bis 1965 ist damit aber nicht erklärt. |
 | [Bildet das Kapital die Bedürfnisse?](38-bildung-der-beduerfnisse.md) | mittel | Er lehnt die Lehre von der Manipulation ab und beschreibt zugleich, wie Unternehmen Bedürfnisse formen wollen; wie weit das gelingt, sagt er nicht. |
 | [Passt der Faschismusbegriff auf eine regierende AfD?](39-faschismusbegriff-und-regierende-afd.md) | mittel | Der GegenStandpunkt sagt, was Faschismus ist, aber nicht, woran man ihn vor dem Regieren erkennt; und der Fall ist erst zwei Wochen alt. |
+| [Was war der reale Sozialismus?](40-was-war-der-reale-sozialismus.md) | mittel | Die Artikel sagen, was er nicht war, und geben für das, was er war, vier verschiedene Formeln; der Haupttext ist ein Buch, das hier fehlt. |
 | [Schöpft jeder Staatskredit neues Geld?](35-staatskredit-als-geldschoepfung.md) | gering | Der Text unterscheidet nicht, ob der Staat vorhandenes Geld leiht oder ob neues geschaffen wird. |
 | [Wovon hängen Maß und Form der Strafe ab?](37-mass-und-form-der-strafe.md) | gering | Er erklärt, warum gestraft wird, aber nicht, wovon abhängt, wie hart und wie viele. |
 
@@ -79,24 +85,24 @@ Hier behält der GegenStandpunkt im Wesentlichen recht. Übrig bleibt meist eine
 | [Ist der Wechselkurs ein „permanenter Inflationsvergleich“?](20-wechselkurs-als-inflationsvergleich.md) | gering | Er behauptet einen letzten Grund, keine Erklärung jeder Kursbewegung. |
 | [Entsteht Kapital erst aus der Mehrarbeit?](21-kapital-aus-der-differenz.md) | gering | Es geht um eine verkürzte Formulierung in einem Artikel, nicht um die Theorie. |
 
-### Erledigt (3)
+### Erledigt (2)
 
 Hier ist der Einwand geklärt und zurückgenommen.
 
 | Frage | Gewicht | Warum |
 |---|---|---|
 | [Ist manches falsche Bewusstsein „nicht ganz so notwendig“?](05-abstufung-der-notwendigkeit.md) | keines | Der GegenStandpunkt macht die geforderte Abstufung selbst. |
-| [Hängt der Bestand der Verhältnisse am Bewusstsein oder an der Gewalt?](08-bewusstsein-und-gewalt.md) | keines | Mitmachen und Gewalt sind zwei Voraussetzungen, die sich nicht ausschließen. |
 | [Senkt Rationalisierung notwendig die Profitrate?](17-fall-der-profitrate.md) | keines | Die spätere Fassung nennt die Bedingung, unter der die Rate fällt; nur der Satz von 1996 lässt sie weg. |
 
 ## Welche Fragen zusammengehören
 
-1. **Einsicht und gemeinsames Handeln.** [Reicht es, dass die Kritik stimmt?](25-einsicht-und-handlungsfaehigkeit.md) [Wann ist die Frage nach den Mitteln ein Einwand?](02-alternativen-und-motivschluss.md) [Was geht in Organisationen schief, deren Zweck richtig ist?](31-organisationen-mit-richtigem-zweck.md) Dass eine Kritik stimmt, beseitigt nicht die Gründe, aus denen der Einzelne weiter mitmacht, solange die anderen es tun.
+1. **Einsicht und gemeinsames Handeln.** [Reicht es, dass die Kritik stimmt?](25-einsicht-und-handlungsfaehigkeit.md) [Hängt der Bestand der Verhältnisse am Bewusstsein oder an der Gewalt?](08-bewusstsein-und-gewalt.md) [Wann ist die Frage nach den Mitteln ein Einwand?](02-alternativen-und-motivschluss.md) [Was geht in Organisationen schief, deren Zweck richtig ist?](31-organisationen-mit-richtigem-zweck.md) Dass eine Kritik stimmt, beseitigt nicht die Gründe, aus denen der Einzelne weiter mitmacht, solange die anderen es tun.
 2. **Urteil, Gewohnheit, Bindung.** [Was wirkt in einer Gewohnheit, wenn das Urteil verworfen ist?](24-gewohnheit-als-praktiziertes-urteil.md) [Ist es ein Widerspruch, dass eine Störung ihre Gründe überlebt?](03-psychologie-fortwirkung-und-entschluss.md) [Ist Nationalismus ein Urteil, oder geht er dem Urteil voraus?](30-kommt-das-interesse-danach.md) [Bildet das Kapital die Bedürfnisse?](38-bildung-der-beduerfnisse.md) Der GSP erklärt Nationalismus, Konkurrenzmoral und die Deutung der eigenen Psyche als Urteile, die man fällt und zurücknehmen kann. Zugleich beschreibt er Gewohnheiten, die bleiben, wenn das Urteil verworfen ist. Eine Antwort auf eine dieser vier Fragen wäre an den anderen zu prüfen.
 3. **Wert und Preis.** [Was drückt der Preis aus, wenn er vom Wert abweichen kann?](34-wertgroesse-und-preis.md) [Senkt jede schnellere Produktion den Wert der Ware?](09-produktivitaet-und-wert.md) Die Antwort hängt an Texten, die hier nicht vorliegen.
 4. **Der Nutzen für die Herrschaft und der eigene Grund.** [Nützt die Befreiung von Fremdherrschaft niemandem?](22-nationale-befreiung.md) [Zählt bei der Wahl der Unterschied der Programme?](26-wahl-als-ermaechtigung.md) [Ist jede Gegenwehr gegen eine Besatzung Nationalismus?](23-widerstand-gegen-besatzung.md) [Ist am demokratischen Protest etwas, woran Kritik anknüpfen kann?](28-ideelle-negation.md) Folgt daraus, dass eine Handlung der Herrschaft nützt, dass die Handelnden keinen eigenen Grund für sie haben?
 5. **Was aus dem Zweck einer Einrichtung nicht folgt.** [Warum kehrt die allgemeine Krise regelmäßig wieder?](19-von-der-konkurrenz-zur-krise.md) [Entwerten Staatsschulden das Geld in jedem Fall?](15-geldentwertung-aus-kredit.md) [Gibt es Gewinn ohne Wachstum?](16-verwertung-ohne-wachstum.md) [Warum ziehen gerade die Unsicheren den nationalistischen Schluss?](27-lage-und-schluss.md) [Warum fällt die Familienrolle der Frau zu?](33-familienrolle-der-frau.md) [Braucht das Kapital den Rassismus?](36-rassismus-als-recht.md) [Wovon hängen Maß und Form der Strafe ab?](37-mass-und-form-der-strafe.md) [Passt der Faschismusbegriff auf eine regierende AfD?](39-faschismusbegriff-und-regierende-afd.md) Der Zweck erklärt oft nicht, wie viel, wann, wie oft und wen es trifft.
 6. **Prüfung und Irrtum.** [War die Einschätzung zu Iran von 2020 falsch?](04-iran-reichweite-der-prognose.md) [Woran könnte eine Lageanalyse des GegenStandpunkt scheitern?](07-antikritik-und-revidierbarkeit.md) [Kann Erfahrung eine Theorie prüfen?](13-erfahrung-und-pruefung-von-theorien.md) [Welches Interesse verdirbt das Urteil?](32-interesse-und-urteil.md) Woran erkennt man, dass eine Analyse falsch war?
+7. **Marx, Arbeiterbewegung, realer Sozialismus.** [Was war der reale Sozialismus?](40-was-war-der-reale-sozialismus.md) [Sagt der GegenStandpunkt, wo er von Marx abweicht?](41-abweichungen-von-marx.md) [Wollte die Arbeiterbewegung die Herrschaft nie loswerden?](42-wollte-die-arbeiterbewegung-nie.md) Wie genau ist die Kritik an der eigenen Tradition?
 
 ## Zwei Fragen, mit denen man Schwachstellen findet
 

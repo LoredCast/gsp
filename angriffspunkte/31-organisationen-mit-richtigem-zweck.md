@@ -1,6 +1,6 @@
 # Was geht in Organisationen schief, deren Zweck richtig ist?
 
-**Urteil:** Noch nicht entschieden · **Gewicht:** mittel · **Stand:** 23. Dezember 2026 · **Bearbeitung:** offen
+**Urteil:** Noch nicht entschieden · **Gewicht:** mittel · **Stand:** 25. Dezember 2026 · **Bearbeitung:** offen
 
 **Wer hat recht?** Noch keiner, weil es keinen Text gibt, an dem man es prüfen könnte. Der GegenStandpunkt beurteilt Organisationen nach ihrem Zweck, und damit erklärt er viel. Bei Stalin sagt er auch, wie man in einer Partei streiten sollte: mit Argumenten statt mit dem Vorwurf der Abweichung. Den Fehler führt er aber auf eine falsche Lehre zurück. Ob eine Führung sich auch bei richtiger Lehre verselbständigen kann, sagt er nicht, und seine eigene Organisationsgeschichte kommt in den Texten nicht vor.
 
@@ -33,7 +33,7 @@ Dieser Punkt ist verwandt mit [*Reicht es, dass die Kritik stimmt?*](25-einsicht
 
 - Gegenrede 2 ist die stärkste und zeigt, dass der GSP den Maßstab schon hat: Einsicht statt Vorwurf. Sie erklärt Stalins Fehler aber nur, weil Stalin eine falsche Lehre hatte. Dass Organisationen mit richtiger Lehre dieselben Fehler machen, schließt sie nicht aus. Der GSP sagt selbst, dass Gewerkschaften eine entschlossene Führung brauchen. Wie eine Führung, die nötig ist, sich nicht verselbständigt, und woran Mitglieder erkennen, dass sie es tut, sagen die ausgewerteten Texte nicht.
 - Gegenrede 3 erklärt, warum die Frage für eine Zeitschrift klein ist. Sie wird groß, sobald aus der Kritik eine Bewegung werden soll, und das ist der Zweck, den der GSP seiner Kritik gibt.
-- Die eigene Organisationsgeschichte, die Marxistische Gruppe und ihre Auflösung 1991, kommt in den Sammlungen nicht vor (Gesamtdarstellung [*Bereiche ohne ausgearbeitetes Argument*](../theorie/GSP-Gesamtdarstellung.md#1-bereiche-ohne-ausgearbeitetes-argument)). Sie wäre der nächstliegende Fall, an dem der GSP zeigen könnte, was er unter Fehlern einer Organisation versteht.
+- Die eigene Organisationsgeschichte, die Marxistische Gruppe und ihre Auflösung 1991, wird in den Sammlungen nur beiläufig erwähnt (Gesamtdarstellung [*Bereiche ohne ausgearbeitetes Argument*](../theorie/GSP-Gesamtdarstellung.md#1-bereiche-ohne-ausgearbeitetes-argument)). Sie wäre der nächstliegende Fall, an dem der GSP zeigen könnte, was er unter Fehlern einer Organisation versteht.
 - Frage an den GSP: Ihr kritisiert an Stalin, dass er den Streit um die Linie mit dem Vorwurf der Abweichung führte statt mit Klarstellung und Einsicht, und führt das auf seinen Geschichtsmoralismus zurück. Gibt es nach eurer Auffassung solche Fehler auch in Organisationen, deren Zweck und Lehre richtig sind? Und wenn ja, woran erkennt man sie, bevor sie die Organisation verdorben haben?
 - Erfolgskriterium: eine Bestimmung, die Fehler des Organisierens von Fehlern des Zwecks trennt; oder eine Begründung, warum es solche Fehler bei richtigem Zweck nicht gibt.
 
@@ -46,9 +46,10 @@ Dieser Punkt ist verwandt mit [*Reicht es, dass die Kritik stimmt?*](25-einsicht
 ## Was noch zu prüfen ist
 
 - `rg -n -o '.{0,200}(Abweichler|Parteidisziplin|Kaderpartei|Vorhut).{0,200}' sources/11-russland-postsowjetischer-raum-realer-sozialismus.md sources/14-linke-arbeiterbewegung-marxismus-kritik.md`
-- [Heft 4-17](https://de.gegenstandpunkt.com/artikel/100-jahrestag-oktoberrevolution) im Ganzen lesen: Kritisiert der Text an Lenin und an der frühen Partei etwas, das nicht aus der Lehre kommt?
+- Erledigt am 25. Dezember 2026: [Heft 4-17](https://de.gegenstandpunkt.com/artikel/100-jahrestag-oktoberrevolution) ist gelesen. An Lenin kritisiert der Text die Lehre (geschichtliche Gesetze, revolutionäre Situation); an der Partei unter Stalin, dass sie Irrtum und Verstoß nicht mehr unterschied. Einen Fehler des Organisierens, der nicht aus der Lehre kommt, nennt er nicht.
 - Texte zu Gewerkschaftsführung und Basis ([Heft 3-24](https://de.gegenstandpunkt.com/artikel/claus-weselsky), [*Der letzte Arbeitskampf der IG Metall*](https://de.gegenstandpunkt.com/artikel/letzter-arbeitskampf-ig-metall), Heft 3-03) auf Aussagen zur Verselbständigung von Führungen lesen.
-- Ob der Verlag zur Auflösung der MG 1991 eine Erklärung veröffentlicht hat, die nicht in den Sammlungen steht.
+- Die Erklärung zur Auflösung der MG ist gefunden ([MSZ](https://msz.gegenstandpunkt.com/) 4-1991, datiert auf den 20. Mai 1991): »Wir lösen uns auf, weil uns der freiheitliche demokratische Rechtsstaat mit seinem Verfolgungswahn keine Wahl läßt.« Sie nennt nur den Druck von außen. Ob es auch innere Gründe gab, ist aus den gelesenen Texten nicht zu entnehmen.
+- Neu gefunden: Wolfgang Günther Meyer, *Die Marxistische Gruppe in der Bundesrepublik Deutschland* ([Dissertation, Universität Hamburg, 2025](https://ediss.sub.uni-hamburg.de/bitstream/ediss/11661/1/Dissertation%20wgM%202025.pdf)). Kapitel 4.2.3 behandelt die Organisation, Kapitel 6 (S. 179–203) die Auflösung. Gelesen sind bisher nur die Einleitung und Teile von Kapitel 2, über Webabruf. Dort steht, die Gruppe habe Außenstehenden als abgeschottet gegolten und »grundsätzlich mit keiner anderen Organisation zusammen« gearbeitet (S. 19). Diese Arbeit ist die erste Quelle, an der sich die Frage dieses Punkts am Fall der eigenen Organisation prüfen lässt.
 
 ## Was andere Autoren dazu sagen
 
