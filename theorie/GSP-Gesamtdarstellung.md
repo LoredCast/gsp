@@ -1115,7 +1115,7 @@ Wer den GSP verstehen will, findet in Teil I und II eine Theorie, die in ihren G
 
 # Übersicht über die Einwände
 
-Die Titel führen zur ausführlichen Prüfung mit allen Belegen. Was die Urteile und das Gewicht bedeuten, steht unter [*Woher die Einwände kommen und wonach sie fragen*](#1-woher-die-einwände-kommen-und-wonach-sie-fragen). Stand: 23. Dezember 2026.
+Die Titel führen zur ausführlichen Prüfung mit allen Belegen. Was die Urteile und das Gewicht bedeuten, steht unter [*Woher die Einwände kommen und wonach sie fragen*](#1-woher-die-einwände-kommen-und-wonach-sie-fragen). Stand: 25. Dezember 2026.
 
 **Der Einwand trägt**
 
@@ -1128,6 +1128,7 @@ Die Titel führen zur ausführlichen Prüfung mit allen Belegen. Was die Urteile
 | [*War die Einschätzung zu Iran von 2020 falsch?*](../angriffspunkte/04-iran-reichweite-der-prognose.md) | mittel | Präsident und Ziel waren dieselben, der Druck hat nicht genügt, und Iran konnte den USA Kosten auferlegen. |
 | [*Sagt der GegenStandpunkt, wo er von Marx abweicht?*](../angriffspunkte/41-abweichungen-von-marx.md) | mittel | Er beruft sich bei der geschichtlichen Notwendigkeit und bei den Arbeitsscheinen auf Marx, obwohl Marx an beiden Stellen das Gegenteil geschrieben hat. |
 | [*Wollte die Arbeiterbewegung die Herrschaft nie loswerden?*](../angriffspunkte/42-wollte-die-arbeiterbewegung-nie.md) | gering | Ein Text sagt das von allen Bewegungen, ein anderer beschreibt die frühe Sozialdemokratie als revolutionär. |
+| [*Ist die Wortwahl nur eine Kennzeichnung?*](../angriffspunkte/43-wortwahl-als-kennzeichnung.md) | gering | Er sagt in einem Text, das Wort sei bloß ein Name, und im selben Text, solche Namen seien zu Schimpfwörtern geworden. |
 
 **Der Einwand trägt zum Teil**
 

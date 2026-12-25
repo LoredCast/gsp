@@ -9,7 +9,7 @@ Stand: 25. Dezember 2026. Alle Punkte sind am 23. Dezember neu durchgegangen wor
 - **Der stärkste Einwand** ist [Reicht es, dass die Kritik stimmt?](25-einsicht-und-handlungsfaehigkeit.md) Er trägt, weil Einsicht niemandem sagt, ob die anderen mitgehen, und davon hängt ab, was der Einzelne tun kann. Die neuen Texte zum Schülerprotest in Frankreich und zur Linkspartei zeigen dieselbe Lücke.
 - **Stärker geworden** ist [War die Einschätzung zu Iran von 2020 falsch?](04-iran-reichweite-der-prognose.md) Im November galt der Einwand als schwach. Jetzt trägt er, weil die drei Gründe, die der GSP 2020 gegen einen Krieg der USA nannte, alle nicht gehalten haben.
 - **Wieder offen** ist [Hängt der Bestand der Verhältnisse am Bewusstsein oder an der Gewalt?](08-bewusstsein-und-gewalt.md) Der Punkt galt als erledigt. Ein Text von 2013 sagt aber, die ganze Macht des Staates beruhe auf dem Mitmachen, und zwei andere Texte widersprechen dem.
-- **Neu durch die Prüfung vom 25. Dezember** sind drei Punkte: [Was war der reale Sozialismus?](40-was-war-der-reale-sozialismus.md), [Sagt der GegenStandpunkt, wo er von Marx abweicht?](41-abweichungen-von-marx.md) und [Wollte die Arbeiterbewegung die Herrschaft nie loswerden?](42-wollte-die-arbeiterbewegung-nie.md) Alle drei kommen in Debatten mit anderen Marxisten vor.
+- **Neu durch die Prüfung vom 25. Dezember** sind vier Punkte: [Was war der reale Sozialismus?](40-was-war-der-reale-sozialismus.md), [Sagt der GegenStandpunkt, wo er von Marx abweicht?](41-abweichungen-von-marx.md), [Wollte die Arbeiterbewegung die Herrschaft nie loswerden?](42-wollte-die-arbeiterbewegung-nie.md) und [Ist die Wortwahl nur eine Kennzeichnung?](43-wortwahl-als-kennzeichnung.md) Die ersten drei kommen in Debatten mit anderen Marxisten vor, der vierte überall dort, wo über Rassismus gesprochen wird.
 - **Seit dem 23. Dezember dabei** ist [Passt der Faschismusbegriff auf eine regierende AfD?](39-faschismusbegriff-und-regierende-afd.md) Seit dem 8. Dezember 2026 regiert die AfD in Sachsen-Anhalt, und die Texte sagen nicht, ob das der Fall ist, den ihr Faschismusbegriff meint.
 - **Besser gestützt als vorher ist der GSP** bei der Erklärung der Wahl als Ermächtigung. Die Wahl in Sachsen-Anhalt lief so ab, wie er es 2020 an Thüringen erklärt hatte. Was sonst standhält, steht im [festen Kern der Theorie](../theorie/GSP-Kern.md).
 
@@ -17,7 +17,7 @@ Stand: 25. Dezember 2026. Alle Punkte sind am 23. Dezember neu durchgegangen wor
 
 Das Gewicht sagt, wie viel für die Theorie daran hängt, wenn der Einwand recht hat.
 
-### Der Einwand trägt (7)
+### Der Einwand trägt (8)
 
 Hier hat nach dem jetzigen Stand der Einwand recht, nicht der GegenStandpunkt.
 
@@ -30,6 +30,7 @@ Hier hat nach dem jetzigen Stand der Einwand recht, nicht der GegenStandpunkt.
 | [War die Einschätzung zu Iran von 2020 falsch?](04-iran-reichweite-der-prognose.md) | mittel | Präsident und Ziel waren dieselben, der Druck hat nicht genügt, und Iran konnte den USA Kosten auferlegen. |
 | [Sagt der GegenStandpunkt, wo er von Marx abweicht?](41-abweichungen-von-marx.md) | mittel | Er beruft sich bei der geschichtlichen Notwendigkeit und bei den Arbeitsscheinen auf Marx, obwohl Marx an beiden Stellen das Gegenteil geschrieben hat. |
 | [Wollte die Arbeiterbewegung die Herrschaft nie loswerden?](42-wollte-die-arbeiterbewegung-nie.md) | gering | Ein Text sagt das von allen Bewegungen, ein anderer beschreibt die frühe Sozialdemokratie als revolutionär. |
+| [Ist die Wortwahl nur eine Kennzeichnung?](43-wortwahl-als-kennzeichnung.md) | gering | Er sagt in einem Text, das Wort sei bloß ein Name, und im selben Text, solche Namen seien zu Schimpfwörtern geworden. |
 
 ### Der Einwand trägt zum Teil (13)
 
@@ -103,6 +104,8 @@ Hier ist der Einwand geklärt und zurückgenommen.
 5. **Was aus dem Zweck einer Einrichtung nicht folgt.** [Warum kehrt die allgemeine Krise regelmäßig wieder?](19-von-der-konkurrenz-zur-krise.md) [Entwerten Staatsschulden das Geld in jedem Fall?](15-geldentwertung-aus-kredit.md) [Gibt es Gewinn ohne Wachstum?](16-verwertung-ohne-wachstum.md) [Warum ziehen gerade die Unsicheren den nationalistischen Schluss?](27-lage-und-schluss.md) [Warum fällt die Familienrolle der Frau zu?](33-familienrolle-der-frau.md) [Braucht das Kapital den Rassismus?](36-rassismus-als-recht.md) [Wovon hängen Maß und Form der Strafe ab?](37-mass-und-form-der-strafe.md) [Passt der Faschismusbegriff auf eine regierende AfD?](39-faschismusbegriff-und-regierende-afd.md) Der Zweck erklärt oft nicht, wie viel, wann, wie oft und wen es trifft.
 6. **Prüfung und Irrtum.** [War die Einschätzung zu Iran von 2020 falsch?](04-iran-reichweite-der-prognose.md) [Woran könnte eine Lageanalyse des GegenStandpunkt scheitern?](07-antikritik-und-revidierbarkeit.md) [Kann Erfahrung eine Theorie prüfen?](13-erfahrung-und-pruefung-von-theorien.md) [Welches Interesse verdirbt das Urteil?](32-interesse-und-urteil.md) Woran erkennt man, dass eine Analyse falsch war?
 7. **Marx, Arbeiterbewegung, realer Sozialismus.** [Was war der reale Sozialismus?](40-was-war-der-reale-sozialismus.md) [Sagt der GegenStandpunkt, wo er von Marx abweicht?](41-abweichungen-von-marx.md) [Wollte die Arbeiterbewegung die Herrschaft nie loswerden?](42-wollte-die-arbeiterbewegung-nie.md) Wie genau ist die Kritik an der eigenen Tradition?
+
+Einzeln steht [Ist die Wortwahl nur eine Kennzeichnung?](43-wortwahl-als-kennzeichnung.md) Für die Theorie hängt daran wenig, für das Gespräch viel.
 
 ## Zwei Fragen, mit denen man Schwachstellen findet
 

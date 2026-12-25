@@ -9,7 +9,7 @@ Vier Dokumente beschreiben dieselbe Theorie auf verschiedene Weise. Jedes ist f�
 | [Ableitung](GSP-Ableitung.md), achtzehn Kapitel in [ableitung/](ableitung/) | die Argumente Schritt für Schritt: Frage, Voraussetzungen, Schritte, Ergebnis | um einen einzelnen Schluss zu prüfen |
 | [Zitatsammlung](GSP-Theorie.md), achtzehn Kapitel in [zitate/](zitate/) | der Wortlaut des GegenStandpunkt, nach denselben Kapiteln geordnet | um eine Stelle im Original zu finden |
 
-Alle vier haben den Stand vom 23. Dezember 2026. Was neu dazugekommen ist, steht in der [Auswertung von Heft 4-26 und der Weltlage](../neue-texte/2026-12-23-heft-4-26-und-weltlage.md). Die Einwände sind einzeln unter [Angriffspunkte](../angriffspunkte/README.md) ausgeführt, die Vergleiche mit fremden Texten unter [Extern](../extern/README.md).
+Zuletzt sind sie am 25. Dezember 2026 an den Originaltexten geprüft worden; was sich geändert hat und welche Texte dafür gelesen wurden, steht im [Prüfbericht](pruefungen/2026-12-25-gesamtpruefung.md). Was im Dezember neu erschienen ist, steht in der [Auswertung von Heft 4-26 und der Weltlage](../neue-texte/2026-12-23-heft-4-26-und-weltlage.md). Die Einwände sind einzeln unter [Angriffspunkte](../angriffspunkte/README.md) ausgeführt, der Streit mit anderen Positionen und die Antworten darauf unter [Debatten](../debatten/README.md), die Vergleiche mit fremden Texten unter [Extern](../extern/README.md).
 
 ## Wie die Dokumente zu lesen sind
 
@@ -32,9 +32,9 @@ node scripts/check-quotes.mjs theorie/*.md theorie/ableitung/*.md theorie/zitate
 - **Einige neue Artikel** sind online noch gesperrt, darunter der über die Dollarschulden aus Heft 4-26 und der Hauptartikel zum Iran-Krieg aus Heft 2-26.
 - **Mögliche weitere Themen** stehen in den [Forschungsfeldern](../angriffspunkte/forschungsfelder.md).
 
-## Frühere Prüfungen
+## Prüfberichte
 
-Der Ordner [pruefungen/](pruefungen/) enthält die Berichte vom Oktober und November 2026. Sie sind unverändert geblieben, weil sie festhalten, was damals geprüft wurde. Sie benutzen noch die alten Nummern und Abkürzungen. Ihre Ergebnisse sind in die vier Dokumente eingearbeitet; zum Verständnis braucht man sie nicht.
+Der jüngste ist die [Gesamtprüfung vom 25. Dezember 2026](pruefungen/2026-12-25-gesamtpruefung.md). Der Ordner [pruefungen/](pruefungen/) enthält außerdem die Berichte vom Oktober und November 2026. Sie sind unverändert geblieben, weil sie festhalten, was damals geprüft wurde. Sie benutzen noch die alten Nummern und Abkürzungen. Ihre Ergebnisse sind in die vier Dokumente eingearbeitet; zum Verständnis braucht man sie nicht.
 
 | Bericht | Worum es ging | Was daraus wurde |
 |---|---|---|

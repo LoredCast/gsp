@@ -1,6 +1,6 @@
 # Forschungsfelder
 
-Bereiche, in denen noch nicht geprüft ist, ob der GSP etwas erklären kann, oder in denen das Material hier zu dünn ist. Daraus werden Angriffspunkte, sobald eine bestimmte Textstelle vorliegt. Bis dahin sind es Suchaufträge, keine Befunde. Stand: 23. Dezember 2026.
+Bereiche, in denen noch nicht geprüft ist, ob der GSP etwas erklären kann, oder in denen das Material hier zu dünn ist. Daraus werden Angriffspunkte, sobald eine bestimmte Textstelle vorliegt. Bis dahin sind es Suchaufträge, keine Befunde. Stand: 25. Dezember 2026.
 
 ## Dünn belegte Themen
 
@@ -28,6 +28,7 @@ Aus dem [Review der ersten Fassung](../theorie/pruefungen/2026-10-11-review-manu
 - **Staatsschuld der USA:** Der Artikel *Dollarschulden heute* (Heft 4-26) ist noch gesperrt. Er ist zu lesen, weil an ihm hängt, ob der GSP bei der Behauptung bleibt, Staatsschulden entwerteten das Geld in jedem Fall. Siehe [*Entwerten Staatsschulden das Geld in jedem Fall?*](15-geldentwertung-aus-kredit.md).
 - **Künstliche Intelligenz:** Der Artikel *Katastrophenwarnungen über KI* (Heft 4-26) ist ebenfalls gesperrt. Bis dahin gibt es in den Sammlungen nur ältere Texte zur Digitalisierung.
 - **Irak als Nebenfront des Iran-Kriegs** (Heft 4-26) und der Hauptartikel zum Iran-Krieg (Heft 2-26): zu lesen, sobald sie frei sind, weil sie zeigen, ob der GSP seine Einschätzung von 2020 berichtigt. Siehe [*War die Einschätzung zu Iran von 2020 falsch?*](04-iran-reichweite-der-prognose.md).
+- **Warum gerade die Juden?** Heft 3-02 erklärt den Antisemitismus als Nationalismus, der für seine Enttäuschungen einen Volksfremden verantwortlich macht ([*Möllemanns ‚Tabubruch‘ und der neue deutsche ‚Antisemitismus-Streit‘*](https://de.gegenstandpunkt.com/artikel/antisemitismusstreit)). Damit ist erklärt, warum ein Schuldiger außerhalb des Volkes gesucht wird und warum es zugleich der Bankier und der Kommunist sein kann. Warum es die Juden waren, ist damit nicht erklärt. Dieselbe Lücke besteht bei der Familienrolle ([*Warum fällt die Familienrolle der Frau zu?*](33-familienrolle-der-frau.md)) und beim Rassismus ([*Braucht das Kapital den Rassismus?*](36-rassismus-als-recht.md)). In den übrigen Texten findet die Volltextsuche nichts dazu. Heft 2-24 spricht von den Juden, die „seit der Erfindung des Christentums“ unter dem Antisemitismus zu leiden hätten, gibt damit aber eine fremde Begründung wieder. Bevor daraus ein eigener Angriffspunkt wird, sind die Texte zur Judenvernichtung ganz zu lesen.
 - **Grundeigentum ohne Privateigentum:** In China wird Boden auf Zeit vergeben und hat trotzdem einen Preis. Es gibt dazu ein Diskussionsprotokoll vom November 2026, aber keinen Artikel. Der Fall prüft die Erklärung des Bodenpreises und die der Krise.
 
 ## Aus den Auswertungen externer Texte
@@ -83,6 +84,8 @@ Beim Lesen aufgefallen. Keiner davon entscheidet über ein Argument, aber wer di
 - [Heft 4-17](https://de.gegenstandpunkt.com/artikel/100-jahrestag-oktoberrevolution) spricht für Frankreich von „kommunistische Volksfrontminister“. In der Volksfrontregierung von 1936 saßen keine Kommunisten; die KP unterstützte sie von außen ([Larousse](https://www.larousse.fr/encyclopedie/divers/Front_populaire/120463)).
 - [Heft 1-98](https://de.gegenstandpunkt.com/artikel/schwarzbuch-kommunismus) verlegt den Hungertod der Kinder von Kulaken in die „großen Hungersnöten der 20er Jahre“. Die Hungersnot nach der Kollektivierung war 1932 und 1933; die von 1921 und 1922 hatte andere Gründe.
 - [Heft 4-95](https://de.gegenstandpunkt.com/artikel/terrorismus-heute) nennt die RAF „Anarchisten“. Sie selbst schreibt 1971: »Wir sind keine Blanquiten und keine Anarchisten« ([*Das Konzept Stadtguerilla*](https://www.socialhistoryportal.org/sites/default/files/raf/0019710501_7.pdf)).
+
+Eine Aussage über die Lage ist überholt: [Heft 3-02](https://de.gegenstandpunkt.com/artikel/antisemitismusstreit) schreibt, der Schluss auf ‚die Juden‘ werde „im heutigen Deutschland nicht mehr gezogen“. Schon 2002 war das zu allgemein, und 2024 hat die Polizei 6.236 antisemitische Straftaten gezählt ([LTO](https://www.lto.de/recht/nachrichten/n/neue-fallzahlen-zur-politisch-motivierten-kriminalitaet-rechtsextremismus-antisemitismus?r=rss)).
 
 ## Zeitschichten und Revisionen im GSP selbst
 
