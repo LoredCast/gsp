@@ -120,6 +120,8 @@ Das letzte Kapitel zieht die Konsequenzen für die Kritik selbst: was sie ist, a
 
 **Anmerkung.** In [Notstand, Rechtsradikale, Faschismus](09-demokratie.md#95-notstand-rechtsradikale-faschismus) und [Rassismus](10-volk.md#105-rassismus) wird auf diesen Abschnitt verwiesen, für die demokratieidealistische Linke und für einen Antirassismus, der die Vielfalt der Nationalcharaktere schätzt. Die Ableitung dafür steht dort; hier ist nur der gemeinsame Grund ausgeführt, das Messen an einem Ideal des Gemeinwesens.
 
+**Anmerkung (Reichweite).** Der Satz trifft Linksparteien, Globalisierungskritik und Gerechtigkeitsforderungen. Strömungen, die den Staat selbst abschaffen wollen (Marxismus-Leninismus, Trotzkismus, Anarchismus, Rätekommunismus) oder das Subjekt der Kritik anders bestimmen (Neue Marx-Lektüre, Wertkritik), kritisiert der GSP mit anderen Gründen oder gar nicht. Sie sind im [Debattenteil](../../debatten/README.md) einzeln behandelt. Schritt 6 verallgemeinert außerdem: Dass kämpfende Arbeiter immer Volk geblieben seien, bestreitet ein anderer Text des GSP ([*Wollte die Arbeiterbewegung die Herrschaft nie loswerden?*](../../angriffspunkte/42-wollte-die-arbeiterbewegung-nie.md)).
+
 ## 18.6 Das Ende des realen Sozialismus widerlegt kein Argument
 
 **Frage.** Was folgt aus dem Untergang des Ostblocks für die Kritik des Kapitalismus?
@@ -139,7 +141,7 @@ Das letzte Kapitel zieht die Konsequenzen für die Kritik selbst: was sie ist, a
 
 **Ergebnis.** Der reale Sozialismus war kein Kommunismus, sondern ein Staatsprogramm, das Wert und Volk beibehielt. Sein Ende sagt über die Richtigkeit der Kapitalismuskritik nichts.
 
-**Anmerkung.** Schritt 3 stützt sich auf einen Text zum 100. Jahrestag der Oktoberrevolution, der Stalins Schrift über die ‚Ökonomischen Probleme des Sozialismus‘ kritisiert. Eine Gesamtdarstellung der Ökonomie des realen Sozialismus wertet dieses Dokument nicht aus.
+**Anmerkung.** Schritt 3 stützt sich auf einen Text zum 100. Jahrestag der Oktoberrevolution, der Stalins Schrift über die ‚Ökonomischen Probleme des Sozialismus‘ kritisiert. Eine Gesamtdarstellung der Ökonomie des realen Sozialismus wertet dieses Dokument nicht aus; der GSP verweist dafür auf ein Buch von 1992, das hier nicht vorliegt. Was die Artikel über ihn sagen, ist auch nicht einheitlich ([*Was war der reale Sozialismus?*](../../angriffspunkte/40-was-war-der-reale-sozialismus.md)).
 
 ## 18.7 Antideutsche: Anti-Kritik statt Kritik des Nationalismus
 

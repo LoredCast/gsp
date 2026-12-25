@@ -1,6 +1,6 @@
 # Ist am demokratischen Protest etwas, woran Kritik anknüpfen kann?
 
-**Urteil:** Der Einwand trägt zum Teil · **Gewicht:** gering · **Stand:** 23. Dezember 2026 · **Bearbeitung:** offen
+**Urteil:** Der Einwand trägt zum Teil · **Gewicht:** gering · **Stand:** 25. Dezember 2026 · **Bearbeitung:** offen
 
 **Wer hat recht?** Der Einwand in einem engen Punkt, weil der GegenStandpunkt der Occupy-Bewegung selbst zugesteht, dass in ihrem Protest eine gedachte Absage an Eigentum und Unternehmerfreiheit steckt. Dann ist zu sagen, warum das nichts wert sein soll. Er begründet überzeugend, warum das Bekenntnis der Bewegung zur Demokratie in die Irre führt: weil die Demokratie das Eigentum schützt, gegen das sich der Protest richtet. Für das andere fehlt eine Begründung.
 
@@ -46,7 +46,7 @@ Dieser Punkt hat dieselbe Form wie [*Nützt die Befreiung von Fremdherrschaft ni
 
 - Andere Stellen suchen, an denen der GSP einer Bewegung ein Moment zugesteht, das über ihr Selbstverständnis hinausgeht: `rg -n -o '.{0,200}(ein Moment von|immerhin ein).{0,200}' sources/14-linke-arbeiterbewegung-marxismus-kritik.md`
 - Die Texte zu Gewerkschaften und Streiks darauf lesen, ob der GSP dort an die Erfahrung des Gegensatzes anknüpft (Heft 3-24 Weselsky, Heft 4-04).
-- [*Kritik – wie geht das?*](https://de.gegenstandpunkt.com/artikel/kritik-geht), Heft 4-13, im Ganzen lesen: Was sagt der Text über Kritik, die beim Vergleich von Versprechen und Lage beginnt?
+- Erledigt am 25. Dezember 2026: [*Kritik – wie geht das?*](https://de.gegenstandpunkt.com/artikel/kritik-geht), Heft 4-13, ist im Ganzen gelesen. Der Text sagt, wer unzufrieden ist, brauche ein objektives Urteil, und lässt drei Ergebnisse zu: Der Zweck ist gut und unvollkommen verwirklicht, der eigene Umgang mit der Sache ist verkehrt, oder die Sache selbst widerspricht dem Bedürfnis. Der Vergleich von Versprechen und Lage ist damit als Anfang erlaubt und als Ergebnis nicht. Linke Kritik kommt in dem Artikel nicht vor. Der Punkt bleibt deshalb offen.
 
 ## Woher der Punkt stammt
 

@@ -60,7 +60,7 @@ Wissen ist seiner Natur nach allgemein; als nationales Machtmittel muss es erst 
 
 Am Beispiel Habermas: Die kritische Gesellschaftstheorie benennt den Gegensatz von Erkenntnis und Interesse, nur um zu erklären, dass anders als interessiert gar nicht gedacht werden kann. Was Intellektuelle als Kritik praktizieren, ist Zustimmung zur Sache bei distanzierter Form.
 
-> „Der Mann bringt also den Gegensatz von Erkenntnis und Interesse zur Sprache – und gibt im Nachsatz zu verstehen, dass anders als interessiert in der Wissenschaft gar nicht gedacht werden kann.“ — *Das Lebenswerk des Jürgen Habermas*, Heft 3-09, Abschnitt „I. Der große Wurf zum Einstieg in die Wissenschaft: Idealdemokratische Regeln für die Wahrheitsfindung“
+> „Der Mann bringt also den Gegensatz von Erkenntnis und Interesse zur Sprache – und gibt im Nachsatz zu verstehen, dass anders als interessiert in der Wissenschaft gar nicht gedacht werden kann.“ — [*Das Lebenswerk des Jürgen Habermas*](https://de.gegenstandpunkt.com/artikel/juergen-habermas-werk), Heft 3-09, Abschnitt „I. Der große Wurf zum Einstieg in die Wissenschaft: Idealdemokratische Regeln für die Wahrheitsfindung“
 
 > „Affirmation in der Sache, notorisch distanziert in der Form – das ist es, was Intellektuelle als ‚Kritik‘ verstehen und praktizieren.“ — ebenda, Abschnitt „IV. Die fundamentalkritische Konsensphilosophie und ihre tatsächliche praktische Wahrheit“
 

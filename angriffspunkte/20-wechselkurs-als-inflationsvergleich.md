@@ -21,7 +21,7 @@ Der GSP nennt den Wechselkurs einen „permanenten Inflationsvergleich“ der na
 
 ## Was dagegen spricht
 
-„Inflation“ meint hier nicht den Verbraucherpreisindex. Der Satz definiert sie über die Kaufkraft, die sich „im Zuge des Wachstums des Kapitals und der Staatsschulden“ ändert, also über die Güte eines Kreditgeldes als Mittel des Geschäfts. Zinsen und Anlagechancen gehören nach [Heft 2-94](https://de.gegenstandpunkt.com/artikel/vom-gatt-zur-wto) zu dieser Güte. Dann sind Zinsschocks keine Gegenursache, sondern Teil dessen, was verglichen wird.
+„Inflation“ meint hier nicht den Verbraucherpreisindex. Der Satz definiert sie über die Kaufkraft, die sich „im Zuge des Wachstums des Kapitals und der Staatsschulden“ ändert ([*Die Konkurrenz der Kapitalisten, Kapitel II*](https://de.gegenstandpunkt.com/artikel/konkurrenz-kapitalisten-ii), Heft 1-18), also über die Güte eines Kreditgeldes als Mittel des Geschäfts. Zinsen und Anlagechancen gehören nach [Heft 2-94](https://de.gegenstandpunkt.com/artikel/vom-gatt-zur-wto) zu dieser Güte. Dann sind Zinsschocks keine Gegenursache, sondern Teil dessen, was verglichen wird.
 
 ## Was bleibt
 

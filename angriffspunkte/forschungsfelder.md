@@ -1,6 +1,6 @@
 # Forschungsfelder
 
-Bereiche, in denen noch nicht geprüft ist, ob der GSP etwas erklären kann, oder in denen das Material hier zu dünn ist. Daraus werden Angriffspunkte, sobald eine bestimmte Textstelle vorliegt. Bis dahin sind es Suchaufträge, keine Befunde. Stand: 23. Dezember 2026.
+Bereiche, in denen noch nicht geprüft ist, ob der GSP etwas erklären kann, oder in denen das Material hier zu dünn ist. Daraus werden Angriffspunkte, sobald eine bestimmte Textstelle vorliegt. Bis dahin sind es Suchaufträge, keine Befunde. Stand: 25. Dezember 2026.
 
 ## Dünn belegte Themen
 
@@ -28,6 +28,7 @@ Aus dem [Review der ersten Fassung](../theorie/pruefungen/2026-10-11-review-manu
 - **Staatsschuld der USA:** Der Artikel *Dollarschulden heute* (Heft 4-26) ist noch gesperrt. Er ist zu lesen, weil an ihm hängt, ob der GSP bei der Behauptung bleibt, Staatsschulden entwerteten das Geld in jedem Fall. Siehe [*Entwerten Staatsschulden das Geld in jedem Fall?*](15-geldentwertung-aus-kredit.md).
 - **Künstliche Intelligenz:** Der Artikel *Katastrophenwarnungen über KI* (Heft 4-26) ist ebenfalls gesperrt. Bis dahin gibt es in den Sammlungen nur ältere Texte zur Digitalisierung.
 - **Irak als Nebenfront des Iran-Kriegs** (Heft 4-26) und der Hauptartikel zum Iran-Krieg (Heft 2-26): zu lesen, sobald sie frei sind, weil sie zeigen, ob der GSP seine Einschätzung von 2020 berichtigt. Siehe [*War die Einschätzung zu Iran von 2020 falsch?*](04-iran-reichweite-der-prognose.md).
+- **Warum gerade die Juden?** Heft 3-02 erklärt den Antisemitismus als Nationalismus, der für seine Enttäuschungen einen Volksfremden verantwortlich macht ([*Möllemanns ‚Tabubruch‘ und der neue deutsche ‚Antisemitismus-Streit‘*](https://de.gegenstandpunkt.com/artikel/antisemitismusstreit)). Damit ist erklärt, warum ein Schuldiger außerhalb des Volkes gesucht wird und warum es zugleich der Bankier und der Kommunist sein kann. Warum es die Juden waren, ist damit nicht erklärt. Dieselbe Lücke besteht bei der Familienrolle ([*Warum fällt die Familienrolle der Frau zu?*](33-familienrolle-der-frau.md)) und beim Rassismus ([*Braucht das Kapital den Rassismus?*](36-rassismus-als-recht.md)). In den übrigen Texten findet die Volltextsuche nichts dazu. Heft 2-24 spricht von den Juden, die „seit der Erfindung des Christentums“ unter dem Antisemitismus zu leiden hätten, gibt damit aber eine fremde Begründung wieder. Bevor daraus ein eigener Angriffspunkt wird, sind die Texte zur Judenvernichtung ganz zu lesen.
 - **Grundeigentum ohne Privateigentum:** In China wird Boden auf Zeit vergeben und hat trotzdem einen Preis. Es gibt dazu ein Diskussionsprotokoll vom November 2026, aber keinen Artikel. Der Fall prüft die Erklärung des Bodenpreises und die der Krise.
 
 ## Aus den Auswertungen externer Texte
@@ -68,12 +69,23 @@ Der [Kern](../theorie/GSP-Kern.md) nennt sie in seinen Reichweitenhinweisen. In 
 ## Grenzen der Quellenbasis
 
 - Grundlage sind 18 Sammlungen aus der Zeitschrift (1992 bis 2026). Die Bücher des Verlags fehlen; „Das Proletariat“ und die „Psychologie“ kommen nur über Rezensionen und Antworten vor.
-- Die MSZ, die Vorgängerzeitschrift bis 1991, ist nicht in den Sammlungen. Ihr Korrespondenztext „Nationalismus von links“ (1985) behandelt den Einwand aus [*Nützt die Befreiung von Fremdherrschaft niemandem?*](22-nationale-befreiung.md) ausdrücklich; die Formeln kehren in den GS-Texten nicht wörtlich wieder.
+- Die MSZ, die Vorgängerzeitschrift bis 1991, ist nicht in den Sammlungen. Ihr Korrespondenztext „Nationalismus von links“ (1985) behandelt den Einwand aus [*Nützt die Befreiung von Fremdherrschaft niemandem?*](22-nationale-befreiung.md) ausdrücklich; die Formeln kehren in den GS-Texten nicht wörtlich wieder. Das Archiv der MSZ steht im Netz ([msz.gegenstandpunkt.com](https://msz.gegenstandpunkt.com/), nach Themen geordnet, darunter Klassiker des Marxismus-Leninismus, Linke, K-Gruppen, realer Sozialismus). Am 25. Dezember 2026 sind daraus rund fünfzehn Texte über Webabruf gelesen worden; sie sind im [Debattenteil](../debatten/README.md) verwendet. Für eine zeichengenaue Prüfung müssten sie heruntergeladen werden.
 - 15 von 1980 gefundenen Artikel-URLs haben keinen extrahierten Volltext (siehe Haupt-README).
+- **Linke Theorien ohne GSP-Text:** Die Volltextsuche über alle 1.965 Artikel ergibt null Treffer für Althusser, Poulantzas, Laclau und Mouffe, Postone, Hilferding, die MLPD, die Interventionistische Linke, ‚Diktatur des Proletariats‘, ‚Klassismus‘, ‚Intersektional…‘ und ‚Degrowth‘; einen für Gramsci, drei für Rosa Luxemburg, acht für Trotzki in fünf Artikeln. Was im [Debattenteil](../debatten/README.md) zu ihnen steht, ist als Übertragung gekennzeichnet.
 - **Autoren ohne GSP-Text:** Die [Auswertungen externer Texte](../extern/README.md) haben gezeigt, dass `sources/` zu folgenden Autoren nichts oder fast nichts enthält: Deleuze und Guattari, Foucault (nur eine Fußnote in [Heft 2-19](https://de.gegenstandpunkt.com/artikel/zur-kritik-geschichtswissenschaft)), Wilhelm Reich, Herbert Marcuse, Clastres, Amborn, Polanyi, Kalecki. Habermas ist in Heft 3-09 behandelt, aber vor allem in den frühen Schriften; *Faktizität und Geltung* bekommt einen Satz, die Diskursethik keinen. Was der GSP zu diesen Autoren sagen würde, ist in den Auswertungen immer als Ableitung markiert.
 - Neuere Texte sind teils online gesperrt, etwa [*Der Überfall der USA auf den Iran*](https://de.gegenstandpunkt.com/artikel/ueberfall-usa-auf-iran), Heft 2-26 (nur Gliederung).
 - [*Das Finanzkapital II*](https://de.gegenstandpunkt.com/artikel/finanzkapital-ii), Heft 2-09, steht nur mit Inhaltsverzeichnis in den Sammlungen und ist online nicht frei (geprüft 13.10.2026). Der GSP verweist für die Notwendigkeit der Krise ausdrücklich auf dessen Zusatz 3; ohne ihn bleibt [*Warum kehrt die allgemeine Krise regelmäßig wieder?*](19-von-der-konkurrenz-zur-krise.md) an diesem Punkt unentschieden.
 - **Falsche Heftangaben in den Kopfzeilen:** Bei Antworten auf Leserbriefe nennen die Sammlungen manchmal das Heft des besprochenen Artikels statt des eigenen (Heft 2-10 statt Heft 1-10, Heft 1-98 statt Heft 4-97). Unsichere Heftangaben auch außerhalb von Antworttexten: Kuba, Kopfzeile [Heft 1-12](https://de.gegenstandpunkt.com/artikel/kubas-juengster-aufbruch-zum-sozialismus) mit Datum 18.12.2010; Kriegschronik KW 17, Kopfzeile [Heft 2-23](https://de.gegenstandpunkt.com/artikel/kriegschronik-kw-17), inhaltlich eher 2024. Heftangaben von Antworttexten immer auf gegenstandpunkt.com gegenprüfen. Details in der [Korrekturliste](../theorie/pruefungen/2026-10-11-korrekturliste.md).
+
+## Sachliche Fehler in den Texten
+
+Beim Lesen aufgefallen. Keiner davon entscheidet über ein Argument, aber wer die Stellen wörtlich zitiert, macht sich angreifbar.
+
+- [Heft 4-17](https://de.gegenstandpunkt.com/artikel/100-jahrestag-oktoberrevolution) spricht für Frankreich von „kommunistische Volksfrontminister“. In der Volksfrontregierung von 1936 saßen keine Kommunisten; die KP unterstützte sie von außen ([Larousse](https://www.larousse.fr/encyclopedie/divers/Front_populaire/120463)).
+- [Heft 1-98](https://de.gegenstandpunkt.com/artikel/schwarzbuch-kommunismus) verlegt den Hungertod der Kinder von Kulaken in die „großen Hungersnöten der 20er Jahre“. Die Hungersnot nach der Kollektivierung war 1932 und 1933; die von 1921 und 1922 hatte andere Gründe.
+- [Heft 4-95](https://de.gegenstandpunkt.com/artikel/terrorismus-heute) nennt die RAF „Anarchisten“. Sie selbst schreibt 1971: »Wir sind keine Blanquiten und keine Anarchisten« ([*Das Konzept Stadtguerilla*](https://www.socialhistoryportal.org/sites/default/files/raf/0019710501_7.pdf)).
+
+Eine Aussage über die Lage ist überholt: [Heft 3-02](https://de.gegenstandpunkt.com/artikel/antisemitismusstreit) schreibt, der Schluss auf ‚die Juden‘ werde „im heutigen Deutschland nicht mehr gezogen“. Schon 2002 war das zu allgemein, und 2024 hat die Polizei 6.236 antisemitische Straftaten gezählt ([LTO](https://www.lto.de/recht/nachrichten/n/neue-fallzahlen-zur-politisch-motivierten-kriminalitaet-rechtsextremismus-antisemitismus?r=rss)).
 
 ## Zeitschichten und Revisionen im GSP selbst
 

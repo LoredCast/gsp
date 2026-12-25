@@ -179,6 +179,7 @@ const tree = [
   '│   ├── zitate/      # die achtzehn Kapitel der Zitatsammlung',
   '│   └── pruefungen/',
   '├── angriffspunkte/  # Einwände und offene Fragen, je mit Urteil und Begründung',
+  '├── debatten/        # Gegenpositionen, besonders von links, und was man ihnen antwortet',
   '├── neue-texte/      # Auswertungen neuer Ausgaben und der Weltlage',
   '├── korrespondenz/   # Briefwechsel, Entwürfe, Bewertungen',
   '│   ├── entwuerfe/',
@@ -199,10 +200,11 @@ const readme = `# gsp: GegenStandpunkt source collection
 
 ## Arbeitsstand
 
-Dieses Repository dient dazu, die Theorie des GegenStandpunkt (GSP) korrekt herauszuarbeiten und ebenso ihre Probleme und die Bereiche, die sie nicht erklärt. Wer nur eines lesen will, liest die [Gesamtdarstellung](theorie/GSP-Gesamtdarstellung.md). Neben den Primärtexten in \`sources/\` gibt es fünf Arbeitsordner:
+Dieses Repository dient dazu, die Theorie des GegenStandpunkt (GSP) korrekt herauszuarbeiten und ebenso ihre Probleme und die Bereiche, die sie nicht erklärt. Wer nur eines lesen will, liest die [Gesamtdarstellung](theorie/GSP-Gesamtdarstellung.md). Neben den Primärtexten in \`sources/\` gibt es sechs Arbeitsordner:
 
 - **[theorie/](theorie/)**: die Theorie in vier Dokumenten. Die [Gesamtdarstellung](theorie/GSP-Gesamtdarstellung.md) ist der Lesetext mit Theorie, Einwänden und Bilanz. Der [feste Kern](theorie/GSP-Kern.md) sammelt, was jeder Prüfung standhält, und sagt, warum. Die [Ableitung](theorie/GSP-Ableitung.md) führt die Argumente Schritt für Schritt aus, die [Zitatsammlung](theorie/GSP-Theorie.md) belegt sie mit wörtlichen, geprüften Zitaten.
 - **[angriffspunkte/](angriffspunkte/)**: die Einwände und offenen Fragen, je eine Datei mit Urteil, Begründung, Belegen und stärkster Gegenrede. Die [Übersicht](angriffspunkte/README.md) sagt zu jedem, wer recht hat und weshalb.
+- **[debatten/](debatten/)**: was Marxisten-Leninisten, Trotzkisten, Anarchisten und andere Linke gegen den GSP sagen, dazu die üblichen Vorwürfe, wer jeweils recht hat und was man im Gespräch antwortet. Die [Übersicht](debatten/README.md) hat eine Kurztabelle.
 - **[neue-texte/](neue-texte/)**: Auswertungen neuer Ausgaben des GSP und der Ereignisse, an denen sich seine Aussagen prüfen lassen, zuletzt zu [Heft 4-26 und der Weltlage im Dezember 2026](neue-texte/2026-12-23-heft-4-26-und-weltlage.md).
 - **[extern/](extern/)**: Texte von außerhalb des GSP (Interviews, Bücher, Hausarbeiten), je mit einer Auswertung, was der GSP zu ihnen sagen würde und wer in welcher Frage recht hat.
 - **[korrespondenz/](korrespondenz/)**: der Briefwechsel mit dem Verlag, die Antwortentwürfe und ihre Bewertungen.
@@ -254,7 +256,7 @@ The category names are those of the existing extraction, not a new editorial tax
 ${tree}
 \`\`\`
 
-The \`sources/\` files are the materials; \`docs/sitemap/\` is generated navigation, not an additional article collection. The generator reads the materials without rewriting them. The working folders \`theorie/\`, \`angriffspunkte/\`, \`neue-texte/\`, \`extern/\` and \`korrespondenz/\` are not part of the ${count(articleCount)}-article total.
+The \`sources/\` files are the materials; \`docs/sitemap/\` is generated navigation, not an additional article collection. The generator reads the materials without rewriting them. The working folders \`theorie/\`, \`angriffspunkte/\`, \`debatten/\`, \`neue-texte/\`, \`extern/\` and \`korrespondenz/\` are not part of the ${count(articleCount)}-article total.
 
 ## Reading and searching
 

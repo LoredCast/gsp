@@ -1,6 +1,6 @@
 # Nützt die Befreiung von Fremdherrschaft niemandem?
 
-**Urteil:** Der Einwand trägt zum Teil · **Gewicht:** mittel · **Stand:** 23. Dezember 2026 · **Bearbeitung:** offen
+**Urteil:** Der Einwand trägt zum Teil · **Gewicht:** mittel · **Stand:** 25. Dezember 2026 · **Bearbeitung:** offen
 
 **Wer hat recht?** Beide in einem Teil. Der GegenStandpunkt hat recht, dass ein eigener Staat niemanden von Armut und Herrschaft befreit, weil auch er Steuern, Soldaten und Dienst verlangt. Der Einwand hat recht, dass daraus nicht folgt, der Wechsel nütze den Betroffenen überhaupt nicht. Wer nicht mehr rechtlos ist oder nicht mehr nach Rassen sortiert wird, hat etwas davon. Der GegenStandpunkt gesteht solche Verbesserungen selbst zu und rechnet sie dann nicht, ohne zu sagen, warum.
 
@@ -38,10 +38,16 @@ Eine relative Verbesserung erklärt nicht den Nationalismus der Bewegung, die si
 ## Was bleibt
 
 - Der GSP bilanziert reale Verbesserungen und entwertet sie auf zwei Weisen: Sie werden als staatsdienlich gelesen (Algerien: Schulbildung, um „brauchbare Teilnehmer des nationalen Aufbauwerks“ zu machen, [Heft 2-98](https://de.gegenstandpunkt.com/artikel/algerien-terror-oel)), oder sie werden an einem Maßstab gemessen, den eine Befreiung nicht erfüllen kann: am ökonomischen Status (Südafrika, Heft 2-10) oder am sozialistischen Umsturz (Heft 1-94). Dass der Wegfall rechtlicher Diskriminierung ein Nutzen für die Betroffenen sein könnte, wird nicht gezählt.
-- „Auch nicht vergleichsweise“ wird mit einem Beispiel belegt, nicht mit einem Argument: „Davon zeugt ja das Leben im Reich der Hamas“. Gesenkte Ansprüche ([Heft 1-06](https://de.gegenstandpunkt.com/artikel/volk)) sind etwas anderes als ein realer Unterschied der Drangsal, den [Heft 1-06](https://de.gegenstandpunkt.com/artikel/volk) selbst einräumt.
+- „Auch nicht vergleichsweise“ wird mit einem Beispiel belegt, nicht mit einem Argument: „Davon zeugt ja das Leben im Reich der Hamas“ ([*Blutige Lektionen über den Segen staatlicher Souveränität*](https://de.gegenstandpunkt.com/artikel/blutige-lektionen-ueber-segen-staatlicher-souveraenitaet), Heft 4-23). Gesenkte Ansprüche ([Heft 1-06](https://de.gegenstandpunkt.com/artikel/volk)) sind etwas anderes als ein realer Unterschied der Drangsal, den [Heft 1-06](https://de.gegenstandpunkt.com/artikel/volk) selbst einräumt.
 - Reichweite (Hinweis aus der [Vertiefung vom 13.10.2026](../theorie/pruefungen/2026-10-13-vertiefung-pruefung.md)): Der Satz vergleicht im Zusammenhang die Staatenlosigkeit der Palästinenser mit der „Perspektive einer ‚eigenen‘ Souveränität“. Er ist kein allgemeines Urteil, dass kein Herrschaftswechsel den Betroffenen etwas ausmacht, und darf in einer Zuschrift nicht so zitiert werden.
 - Frage an den GSP: Mit welchem Argument ist die Beseitigung einer bestimmten Fremdherrschaft kein begrenztes eigenes Interesse der Betroffenen, solange es nicht mit der Identifikation mit dem neuen Staat verknüpft wird? Und wo zeigt der GSP am Material, statt es als „grundverkehrt“ zu setzen, dass die Widerständigen diese Verknüpfung schon vollzogen haben?
 - Zur Geschichte: Antikoloniale Bewegungen waren intern bis zum Bürgerkrieg umkämpft. Martin Thomas und Pierre Asselin zeigen für Vietnam und Algerien Zyklen von Massaker und Gegenmassaker unter den antikolonialen Kräften selbst (‚French Decolonisation and Civil War‘, Journal of Modern European History 20(4), 2022, S. 513–535, [DOI](https://doi.org/10.1177/16118944221130231)). Das spricht in beide Richtungen: gegen das Bild eines einheitlichen Volkswillens und gegen die Rückführung aller Bestandteile einer Bewegung auf die spätere Staatsgründung.
+
+## Was die Texte zur linken Solidarität beitragen
+
+- **Der Fehler, den der GSP den linken Freunden Kubas vorhält:** Sie hätten „die proletarische Revolution mit der Befreiung unterdrückter Nationen aus kolonialer und imperialistischer Abhängigkeit verwechselt“ ([*Kubas jüngster „Aufbruch zum Sozialismus“*](https://de.gegenstandpunkt.com/artikel/kubas-juengster-aufbruch-zum-sozialismus), Heft 1-12). Das trifft, wer beides gleichsetzt. Es sagt noch nicht, dass die Befreiung für sich genommen nichts nützt.
+- **Antiimperialismus als Standpunkt der Konkurrenten:** Mit ihrem „grundsätzlichen Antiimperialismus“ grenzten sich die freien Nationen „keineswegs ab gegen die Welt der kapitalistischen Märkte“ ([*Die Konkurrenz der Kapitalisten, Kapitel V*](https://de.gegenstandpunkt.com/artikel/konkurrenz-kapitalisten-v-1), Heft 1-25, § 29). Das ist das stärkste Argument des GSP in dieser Debatte, weil es an den Programmen der Staaten zu prüfen ist und nicht an der Gesinnung ihrer Bürger.
+- **MSZ 1-1983 über die nationale Frage** (über Webabruf gelesen): Lenin habe den Nationalismus »für eine von der Bourgeoisie erfundene Ideologie« gehalten und die Bewegungen deshalb ‚national-revolutionär‘ statt bürgerlich genannt. Die Erwiderungen darauf stehen unter [*Nationale Befreiung und Lager*](../debatten/marxismus-leninismus.md#7-nationale-befreiung-und-lager).
 
 ## Was seit November 2026 dazugekommen ist
 

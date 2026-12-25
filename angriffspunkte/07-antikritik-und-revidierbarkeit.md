@@ -1,6 +1,6 @@
 # Woran könnte eine Lageanalyse des GegenStandpunkt scheitern?
 
-**Urteil:** Der Einwand trägt zum Teil · **Gewicht:** mittel · **Stand:** 23. Dezember 2026 · **Bearbeitung:** offen; hat mit Iran jetzt ein Beispiel
+**Urteil:** Der Einwand trägt zum Teil · **Gewicht:** mittel · **Stand:** 25. Dezember 2026 · **Bearbeitung:** offen; hat mit Iran jetzt ein Beispiel
 
 **Wer hat recht?** Der Einwand zum Teil, weil es jetzt einen Fall gibt. Die Einschätzung von 2020, die USA brauchten keinen Krieg gegen Iran, ist an den Umständen gescheitert, für die sie aufgestellt war. Damit ist gezeigt, dass solche Analysen falsch sein können und nicht nur veralten. Nicht gezeigt ist der schärfere Vorwurf, der GegenStandpunkt mache seine Urteile unangreifbar. Dafür müsste er den Fehlschlag nachträglich zur bloßen Änderung der Lage erklären, und eine solche Stelle liegt nicht vor.
 
@@ -36,6 +36,10 @@ Bis November fehlte ein Beispiel, deshalb stand hier nur eine Frage. Das Beispie
 ## Was man nicht behaupten sollte
 
 „So genommen kann keine Eurer Bestimmungen je falsch gewesen sein“ und der Hinweis auf die eigene „Herkunft“: beide in Entwurf v1, beide gestrichen.
+
+## Ein weiterer Fall: die Kriegsprognose der achtziger Jahre
+
+Ein Leser hielt dem GSP 2003 vor, die Marxistische Gruppe habe in den achtziger Jahren einen dritten Weltkrieg erwartet. Die Antwort revidiert nichts: „Wir haben ihn auch nicht für „angesagt“ gehalten wie ein Jüngstes Gericht, sondern die unmissverständlichen „Entweder-Oder“-Ansagen der damaligen US-Regierung analysiert“ ([*Leserbrief zur Friedensbewegung*](https://de.gegenstandpunkt.com/artikel/leserbrief-zur-friedensbewegung), Heft 2-03). In der MSZ 11-1983 heißt es, der Gegensatz gehe mit einem »Welt- und Atomkrieg schwanger« (über Webabruf gelesen). Das ist keine Vorhersage mit Datum, aber mehr als eine bloße Analyse von Ansagen. Der Fall ist schwächer als der von Iran, weil sich nicht zeigen lässt, dass die Gründe falsch waren; er zeigt aber dasselbe Verhalten: Der Einwand wird bestritten, und was man heute anders sagen würde, bleibt offen.
 
 ## Was noch zu prüfen ist
 

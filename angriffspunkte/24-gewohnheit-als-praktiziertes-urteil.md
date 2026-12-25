@@ -46,7 +46,7 @@ Dieser Punkt vertieft [*Ist es ein Widerspruch, dass eine Störung ihre Gründe 
 
 ## Was seit November 2026 dazugekommen ist
 
-Der Artikel über den Potsdamer Parteitag der Linken (Heft 3-26) erklärt die Heimatliebe der Wutbürger so: Für die Heimat spreche nichts anderes, „als dass man in sie eingehaust und ihre Härten schon gewohnt ist“. Hier ist die Gewohnheit der ganze Grund. Ein Urteil über die Heimat kommt nicht vor, der Text sagt sogar, dass es keine Gründe für sie gibt. Dann gilt auch hier nicht, dass Gewohnheit ein praktiziertes Urteil sei.
+Der Artikel über den Potsdamer Parteitag der Linken ([*Die Linke nach dem Potsdamer Parteitag*](https://de.gegenstandpunkt.com/artikel/linke-potsdamer-parteitag), Heft 3-26) erklärt die Heimatliebe der Wutbürger so: Für die Heimat spreche nichts anderes, „als dass man in sie eingehaust und ihre Härten schon gewohnt ist“. Hier ist die Gewohnheit der ganze Grund. Ein Urteil über die Heimat kommt nicht vor, der Text sagt sogar, dass es keine Gründe für sie gibt. Dann gilt auch hier nicht, dass Gewohnheit ein praktiziertes Urteil sei.
 
 ## Was man nicht behaupten sollte
 

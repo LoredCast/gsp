@@ -54,7 +54,7 @@ Der Lohn bezahlt die Arbeitskraft im abstraktesten Sinn, die Freiheit des Untern
 
 > „Der „Ergebnisbeteiligungslohn“ entschlüsselt die letztgültige Wahrheit über Grund und Zweck jeglicher Lohnzahlung: Gekauft wird nicht die Arbeit und die Leistung, die sie abliefert, sondern das mit der Bezahlung erwirkte Betriebsergebnis – ganz gemäß der kapitalistischen Bestimmung der Lohnarbeit, dass sie im Maße ihrer Verausgabung Eigentum in Form steigender Gewinne zu schaffen hat.“ — [*Rationalisierung und Lohn 2002*](https://de.gegenstandpunkt.com/artikel/rationalisierung-lohn), Heft 2-02, Abschnitt „„Mitarbeiter-Beteiligung“: Neue Entgelt-Systeme zur besseren Gewinnsicherung“
 
-> „macht Deutschlands größter Autobauer sich um Aufklärung verdient und führt vor, dass der Lohn das Mittel des kapitalistischen Zugriffs auf Arbeit ist und folglich der Lohnarbeiter mit seinem Lohn wie mit seiner Arbeit, mit seiner lebenslangen Zeiteinteilung wie mit seinem privaten Lebensunterhalt ein Werkzeug des Profits und sonst gar nichts.“ — *VW erfindet das Entgelt-Modell 5000 x 5000*, Heft 3-01
+> „macht Deutschlands größter Autobauer sich um Aufklärung verdient und führt vor, dass der Lohn das Mittel des kapitalistischen Zugriffs auf Arbeit ist und folglich der Lohnarbeiter mit seinem Lohn wie mit seiner Arbeit, mit seiner lebenslangen Zeiteinteilung wie mit seinem privaten Lebensunterhalt ein Werkzeug des Profits und sonst gar nichts.“ — [*VW erfindet das Entgelt-Modell 5000 x 5000*](https://de.gegenstandpunkt.com/artikel/lohn-modell-5000-x-5000), Heft 3-01
 
 ## 5.3 Der Wert der Arbeitskraft
 
@@ -146,7 +146,7 @@ Die Vorstellung eines objektiven Entsprechungsverhältnisses von Leistung und Lo
 
 > „Denn für Wertschätzung gibt es nichts. Ein Entgelt, gar ein aufgebessertes, gibt es nur, wenn Druck gemacht wird. Denn der Lohn, auch in einem noch so wertvollen öffentlichen Dienst, enthält einen Interessengegensatz.“ — ebenda
 
-> „Leistungsgerecht ist stets genau der Lohn, den der Unternehmer für das bezahlt, was er von der Leistung hat.“ — *Lohnsenkung, Mehrarbeit … Endlich: Der Ruck ist da!*, Heft 3-04, Fußnote 5
+> „Leistungsgerecht ist stets genau der Lohn, den der Unternehmer für das bezahlt, was er von der Leistung hat.“ — [*Lohnsenkung, Mehrarbeit … Endlich: Der Ruck ist da!*](https://de.gegenstandpunkt.com/artikel/agenda-2010-deutschland), Heft 3-04, Fußnote 5
 
 > „Damit übersetzt ausgerechnet die Kampforganisation der Lohnabhängigen das kapitalistische Ausbeutungsverhältnis in ein Problem des angemessenen Tausches, und nicht nur das.“ — [*Stichwort: Gerechtigkeit*](https://de.gegenstandpunkt.com/artikel/stichwort-gerechtigkeit), Heft 4-15, Abschnitt „3. Gerechtigkeit als Maßstab politisierter Kritik“, „Kriterium berechtigter Kritik der Interessenvertretung von „unten““
 

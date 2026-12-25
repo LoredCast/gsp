@@ -108,7 +108,7 @@ Die Steigerung der Produktivkräfte und das Elend der Arbeitenden passen zusamme
 
 > „Nach kapitalistischer Logik ist es eben so, dass die Effektivierung der Produktion gesellschaftlichen Reichtums, eben weil der in der Akkumulation privaten geschäftlich engagierten Eigentums besteht, mehr Armut schafft.“ — [*„Bündnis für Arbeit“ bekämpft Arbeitslosigkeit Sparprogramm …*](https://de.gegenstandpunkt.com/artikel/nation-senkt-lohnniveau-ii), Heft 2-00, Abschnitt „3. Die Herausforderung namens „Globalisierung“: Auch ein erfolgreicher Standort kostet Lohn“, „a)“
 
-> „Dieses Kriterium verknüpft unauflöslich gesteigerte Produktivität mit gesteigerter Armut der benötigten Arbeitskräfte – von den nicht mehr benötigten ganz zu schweigen –: Im Verhältnis zum geschaffenen Wert und mit jeder Entlassung auch absolut wird die Geldsumme verkürzt, von der die Lohnabhängigen ihren Lebensunterhalt bestreiten müssen.“ — *Lohnsenkung, Mehrarbeit … Endlich: Der Ruck ist da!*, Heft 3-04, Fußnote 1
+> „Dieses Kriterium verknüpft unauflöslich gesteigerte Produktivität mit gesteigerter Armut der benötigten Arbeitskräfte – von den nicht mehr benötigten ganz zu schweigen –: Im Verhältnis zum geschaffenen Wert und mit jeder Entlassung auch absolut wird die Geldsumme verkürzt, von der die Lohnabhängigen ihren Lebensunterhalt bestreiten müssen.“ — [*Lohnsenkung, Mehrarbeit … Endlich: Der Ruck ist da!*](https://de.gegenstandpunkt.com/artikel/agenda-2010-deutschland), Heft 3-04, Fußnote 1
 
 Das Kapital produziert unter den Lohnabhängigen eine industrielle Reservearmee, weil es Lohnarbeit nur anwendet, wie es seiner Verwertung zuträglich ist. Der „Arbeitsmarkt“ ist kein Verhältnis zwischen der Wirtschaft und einer unabhängig gegebenen Bevölkerung, sondern das Ergebnis eines Verhältnisses, das das Kapital zwischen seinem Wachstum und dem arbeitsparenden Fortschritt herstellt.
 
@@ -232,7 +232,7 @@ Das Kapital produziert immer wieder mehr, als gewinnbringend verkauft werden kan
 
 > „Faszinierende Dialektik: Die Produktion von Reichtum an der einen Stelle findet statt mit dem erklärten Zweck, sie an anderer Stelle zu zerstören.“ — ebenda
 
-> „Immerhin ist das „Phänomen“ eines periodisch auftretenden Übermaßes an Reichtum die denkbar drastischste praktische Demonstration der Tatsache, dass es in dieser Ökonomie jedenfalls nicht um vernünftige Arbeitsteilung und die ökonomische Selbstversorgung der Gesellschaft geht, dass im Gegenteil der herrschende Zweck in Widerspruch steht zu der Benutzung des materiellen Reichtums als Mittel eines allgemeinen Wohlstands.“ — *Lohnsenkung, Mehrarbeit … Endlich: Der Ruck ist da!*, Heft 3-04, Fußnote 3
+> „Immerhin ist das „Phänomen“ eines periodisch auftretenden Übermaßes an Reichtum die denkbar drastischste praktische Demonstration der Tatsache, dass es in dieser Ökonomie jedenfalls nicht um vernünftige Arbeitsteilung und die ökonomische Selbstversorgung der Gesellschaft geht, dass im Gegenteil der herrschende Zweck in Widerspruch steht zu der Benutzung des materiellen Reichtums als Mittel eines allgemeinen Wohlstands.“ — [*Lohnsenkung, Mehrarbeit … Endlich: Der Ruck ist da!*](https://de.gegenstandpunkt.com/artikel/agenda-2010-deutschland), Heft 3-04, Fußnote 3
 
 In der Insolvenz erweist sich die gesamte Produktion nicht als untauglich für Gebrauchsgüter, sondern als untauglich zur Geldvermehrung; der Staat regelt das rechtlich verbindliche Wegschmeißen von Reichtum und Arbeitskraft.
 

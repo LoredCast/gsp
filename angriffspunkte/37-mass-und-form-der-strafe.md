@@ -24,7 +24,7 @@ Der GSP hat zwei Bestimmungen der Strafe, die nebeneinander stehen. Nach der ein
 ## Wo der GSP selbst unterscheidet
 
 - **Das Maß ist eine Festsetzung.** „In der Bestrafung gewichtet die Obrigkeit die Schwere, die *sie* dem Vergehen beimisst.“ (‚Stichwort: Gerechtigkeit‘, [*Stichwort: Gerechtigkeit*](https://de.gegenstandpunkt.com/artikel/stichwort-gerechtigkeit), Heft 4-15). Damit ist gesagt, dass das Maß nicht aus der Tat folgt, sondern aus dem Urteil des Staats über sie. Wovon dieses Urteil abhängt, ist damit nicht gesagt.
-- **Für den Sozialstaat zieht er die Grenze ausdrücklich.** Was die Erhaltung der Klasse im Einzelnen kostet und leistet, ist „weder ausgemacht noch aus ihr deduzierbar“ (Heft 2-16; Kernsatz [*Der Sozialstaat ergänzt die Ausbeutung*](../theorie/GSP-Kern.md#der-sozialstaat-ergänzt-die-ausbeutung), Reichweite). Für die Strafe steht ein so allgemeiner Satz nicht im Bestand.
+- **Für den Sozialstaat zieht er die Grenze ausdrücklich.** Was die Erhaltung der Klasse im Einzelnen kostet und leistet, ist „weder ausgemacht noch aus ihr deduzierbar“ ([Heft 2-16](https://de.gegenstandpunkt.com/artikel/fragen-zum-sozialstaat-zu-freiheit-zwang-politik); Kernsatz [*Der Sozialstaat ergänzt die Ausbeutung*](../theorie/GSP-Kern.md#der-sozialstaat-ergänzt-die-ausbeutung), Reichweite). Für die Strafe steht ein so allgemeiner Satz nicht im Bestand.
 - **Die zweite Bestimmung ist als Übergang gefasst.** [Heft 3-97](https://de.gegenstandpunkt.com/artikel/schroeders-verbrechensbekaempfung) nennt die Säuberung einen Übergang, also etwas, das aus der ersten Bestimmung hervorgeht und nicht neben ihr steht. Was den Übergang auslöst, sagt der Text nicht.
 
 ## Was dagegen spricht

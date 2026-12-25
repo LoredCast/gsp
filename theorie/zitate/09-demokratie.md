@@ -28,7 +28,7 @@ Die Freiheit des Marktes ist unantastbare Staatsräson; die Freiheit des Wähler
 
 Die Gesellschaft verdoppelt sich in Bourgeois und Citoyen: Neben die auf Gelderwerb festgelegte Mannschaft tritt sie selbst als Gemeinschaft freier und gleicher Staatsbürger. Die Demokratie befriedet die Klassengegensätze, die sie einrichtet, indem sie alle Standpunkte im Pluralismus konkurrierender Konzepte fürs Management der Nation koexistieren lässt.
 
-> „Neben die auf Gelderwerb festgelegte und über ihre systemgemäß antagonistischen Interessen vergesellschaftete Bourgeois-Mannschaft tritt gewissermaßen sie selber in Gestalt einer souverän selbstbestimmten Gemeinschaft freier und gleicher Staatsbürger.“ — [*Notwendige Klarstellungen zum Geld des Staates*](https://de.gegenstandpunkt.com/artikel/leserbriefe-zum-geld-staates), Heft 4-97, Abschnitt „II. Zweck und Mittel des Staatshaushalts – oder: Der Gebrauch von Geld und Kredit durch den …“, „2. Das politische Gemeinwesen“
+> „Neben die auf Gelderwerb festgelegte und über ihre systemgemäß antagonistischen Interessen vergesellschaftete Bourgeois-Mannschaft tritt gewissermaßen sie selber in Gestalt einer souverän selbstbestimmten Gemeinschaft freier und gleicher Staatsbürger.“ — [*Der Staatshaushalt*](https://de.gegenstandpunkt.com/artikel/staatshaushalt), Heft 4-97, Abschnitt „II. Zweck und Mittel des Staatshaushalts – oder: Der Gebrauch von Geld und Kredit durch den …“, „2. Das politische Gemeinwesen“
 
 > „Wenn sie das tun und sich die Belange der Herrschaft, die sie zu Knechten des Eigentums macht, wichtiger nehmen als ihre materielle Einzelexistenz, dann steht es gut um die Mobilisierung der Gesellschaft für die politische Ökonomie der Nation.“ — ebenda
 

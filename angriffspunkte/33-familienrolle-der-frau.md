@@ -1,6 +1,6 @@
 # Warum fällt die Familienrolle der Frau zu?
 
-**Urteil:** Noch nicht entschieden · **Gewicht:** mittel · **Stand:** 23. Dezember 2026 · **Bearbeitung:** offen
+**Urteil:** Noch nicht entschieden · **Gewicht:** mittel · **Stand:** 25. Dezember 2026 · **Bearbeitung:** offen
 
 **Wer hat recht?** Noch keiner, weil der GegenStandpunkt erklärt, warum die Rollenverteilung sich hält, aber nicht, warum sie so herum ausfällt. Wer weniger verdient, bleibt eher zu Hause, und wer eher zu Hause bleibt, verdient weniger. Das stimmt, würde aber auch mit vertauschten Rollen funktionieren. Ein heutiger Grund für die Richtung ist weder genannt noch ausgeschlossen.
 
@@ -34,7 +34,7 @@ Erfolgskriterium: eine Stelle, die den heutigen Grund der Richtung nennt, etwa i
 
 - Geschichte der Familie unter der Lohnarbeit: Familienlohn, Sozialstaat, Zuverdienst (Haraways Zuordnung der Familienformen zu Stufen des Kapitals, als Hypothese).
 - Familienrecht: Hegels § 166 zeigt, dass die Zuweisung im Recht festgeschrieben war, bevor es allgemeine Lohnarbeit gab. Zu prüfen ist, ob der fehlende Schritt im Rechtsinstitut Familie liegt.
-- [*Die Frau im Kapitalismus*](https://de.gegenstandpunkt.com/artikel/frau-kapitalismus), Heft 4-19 (Kinder und Rollen) (Attraktivität) (Gewalt) daraufhin lesen, ob die Rolle dort der Funktion im Erwerbsleben vorausgeht.
+- [*Die Frau im Kapitalismus*](https://de.gegenstandpunkt.com/artikel/frau-kapitalismus), Heft 4-19 (Kinder und Rollen) (Attraktivität) (Gewalt) ist am 25. Dezember 2026 daraufhin gelesen worden. Ergebnis: Unter dem Zwang, sich für Beruf oder Familie zu entscheiden, „reproduziert sich trotz aller Emanzipation die altmodische Rolle des Ernährers“. Die Rolle geht dem also voraus; der Text nennt sie ‚altmodisch‘ und erklärt ihre Wiederkehr, nicht ihre Richtung. Damit ist geklärt, dass die Lücke im Text selbst liegt und nicht in unserer Lektüre. Offen ist nur noch, ob ein anderer Text sie schließt.
 - `rg -n -i "Hauptverdiener|Zuverdien|Schwangerschaft" sources/4-lohnarbeit-lohnkampf-gewerkschaften.md`
 
 ## Was andere Autoren dazu sagen

@@ -1,6 +1,6 @@
 # Reicht es, dass die Kritik stimmt?
 
-**Urteil:** Der Einwand trägt · **Gewicht:** hoch · **Stand:** 23. Dezember 2026 · **Bearbeitung:** offen; der wichtigste Einwand
+**Urteil:** Der Einwand trägt · **Gewicht:** hoch · **Stand:** 25. Dezember 2026 · **Bearbeitung:** offen; der wichtigste Einwand
 
 **Wer hat recht?** Der Einwand, weil richtig zu urteilen und gemeinsam handeln zu können zwei verschiedene Dinge sind. Wer weiß, warum ihm die Lohnarbeit schadet, muss am nächsten Tag trotzdem hin, solange die anderen auch hingehen. Allein zu streiken schadet nur ihm. Der GegenStandpunkt kennt das: In seinen Analysen von Streiks und Gewerkschaften nennt er Staatsgewalt, Geldnot und fehlende Führung als Gründe des Scheiterns. Wenn er aber sagt, worauf seine Kritik praktisch hinauswill, bleibt nur das Überzeugen übrig. Recht behält er darin, dass ohne richtige Einsicht auch kein richtiges gemeinsames Handeln zustande kommt.
 
@@ -62,6 +62,14 @@ Zwei neue Texte zeigen dieselbe Lücke.
 
 Dass zwei Texte etwas auslassen, beweist noch keinen Fehler. Es zeigt aber, dass die Lücke nicht an einem einzelnen alten Artikel hängt.
 
+## Was die erneute Lektüre vom 25. Dezember 2026 ergibt
+
+- **Heft 4-13 stützt den GSP.** Der ganze Artikel sagt nicht, dass richtige Gedanken genügen, sondern „dass auf jeden Fall ohne richtige Gedanken eine zu ihrem Schaden „fremdbestimmte“ und ausgenutzte Menschheit gegen übergriffige Machthaber keine Chance hat“. Das ist eine notwendige Bedingung, keine hinreichende.
+- **Heft 1-13 stützt den Einwand.** Dort „wäre schlagartig Schluss mit dem ganzen kapitalistischen Unfug“, sobald die Leute ihren Fehler praktisch korrigieren. Wie aus Einzelnen diese Leute werden, steht nicht da ([*Hängt der Bestand der Verhältnisse am Bewusstsein oder an der Gewalt?*](08-bewusstsein-und-gewalt.md)).
+- **Heft 1-12 sagt, wozu die Aufklärung gut ist:** Studierte Kapitalismuskritiker könnten den Unzufriedenen den Prozess ihrer Emanzipation abkürzen, „indem sie ihnen durch Aufklärung und Kritik von Illusionen Umwege und vermeidbare Niederlagen ersparen“ ([*Woran ein Freigeist eine Sekte erkennt*](https://de.gegenstandpunkt.com/artikel/woran-freigeist-sekte-erkennt)). Vorausgesetzt ist hier, dass die Gegenwehr schon da ist. Das passt zu Heft 2-08 und ist die bescheidenste und haltbarste Fassung.
+- **3-25 gegen 4-96:** Die Texte widersprechen einander nicht. 1996 geht es darum, dass keine Lage einen bestimmten Gedanken erzwingt, 2025 darum, dass die Lage immer wieder denselben nahelegt. Offen bleibt, was daraus für die Aufklärung folgt.
+- **Dieselbe Frage von der anderen Seite:** Marxisten-Leninisten und Trotzkisten machen aus der Lücke ihr stärkstes Argument gegen den GSP. Was man ihnen antworten kann und wo man nichts mehr hat, steht im Debattenteil ([*Partei, Vorhut und Bewusstsein*](../debatten/marxismus-leninismus.md#4-partei-vorhut-und-bewusstsein), [*Ihr tut nichts*](../debatten/vorwuerfe.md#2-ihr-tut-nichts)).
+
 ## Was man nicht behaupten sollte
 
 - ‚Der GSP hält Aufklärung für hinreichend‘: Er sagt das nirgends, und [Heft 2-08](https://de.gegenstandpunkt.com/artikel/heinrichs-kapitalverstaendnis) nennt die Staatsgewalt als erste Ursache des ausgebliebenen Umsturzes.
@@ -71,9 +79,7 @@ Dass zwei Texte etwas auslassen, beweist noch keinen Fehler. Es zeigt aber, dass
 ## Was noch zu prüfen ist
 
 - `rg -n -o '.{0,200}(organisierte Gegenmacht|kollektive[mn]? (Fordern|Gegenwehr|Verweigerung)|erpressbar|Überzeugungsarbeit|agitierend und organisierend|mit Gleichgesinnten).{0,250}' sources/{2,4,14}-*.md`
-- [*Kritik – wie geht das?*](https://de.gegenstandpunkt.com/artikel/kritik-geht), Heft 4-13, im Ganzen lesen: Dort steht, man werbe, „um Mitstreiter zu gewinnen“.
-- In den Sammlungen fehlen: Streikbrecher als Problem der Solidarität, Generalstreik als GSP-eigener Begriff, die eigene Organisationspraxis (MG, Auflösung 1991).
-- [Heft 3-25](https://de.gegenstandpunkt.com/artikel/zum-notwendig-falschen-bewusstsein) gegen Heft 4-96 lesen: Zeitschicht in [forschungsfelder.md](forschungsfelder.md).
+- In den Sammlungen fehlen: Streikbrecher als Problem der Solidarität, Generalstreik als GSP-eigener Begriff, die eigene Organisationspraxis (MG, Auflösung 1991). In der Vorgängerzeitschrift gibt es dazu *Was tut eigentlich die MG!* (MSZ 10-1986) und die Erklärung zur Auflösung (MSZ 4-1991).
 
 ## Was andere Autoren dazu sagen
 

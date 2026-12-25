@@ -1,6 +1,6 @@
 # Was drückt der Preis aus, wenn er vom Wert abweichen kann?
 
-**Urteil:** Noch nicht entschieden · **Gewicht:** hoch · **Stand:** 23. Dezember 2026 · **Bearbeitung:** offen
+**Urteil:** Noch nicht entschieden · **Gewicht:** hoch · **Stand:** 25. Dezember 2026 · **Bearbeitung:** offen
 
 **Wer hat recht?** Noch keiner, weil zwei Aussagen nebeneinanderstehen, ohne dass sie verbunden werden. Der Verkauf entscheide erst, wie viel die geleistete Arbeit wert ist. Dann gibt es keinen Wert, von dem ein Preis abweichen könnte. Zugleich spricht der GegenStandpunkt davon, dass der Lohn unter den Wert der Arbeitskraft gedrückt wird. Das setzt einen solchen Wert voraus. Vielleicht ist die Antwort im Buch *Das Finanzkapital* oder in Leserbriefen zu finden, die hier nicht vorliegen.
 
@@ -48,6 +48,7 @@ Das Protokoll über Grundeigentum in China liefert einen Prüffall: Der Boden ha
 ## Was noch zu prüfen ist
 
 - `rg -n -i "Wert der Arbeitskraft" sources/2-politische-konomie-i-kapital-wert-geld-kredit.md sources/4-lohnarbeit-lohnkampf-gewerkschaften.md`
+- [*Der Wert*](https://de.gegenstandpunkt.com/artikel/wert), Heft 2-10, ist am 25. Dezember 2026 ab Abschnitt I.3 noch einmal gelesen worden; die Vermittlung von Wertgröße und Preis fehlt dort.
 - Antworten auf Leserbriefe zum Wert-Brief ([Heft 2-10](https://de.gegenstandpunkt.com/artikel/wert) und folgende Hefte) durchsehen.
 - Verwandt: [*Senkt jede schnellere Produktion den Wert der Ware?*](09-produktivitaet-und-wert.md) (Produktivität und Wert), [*Warum kehrt die allgemeine Krise regelmäßig wieder?*](19-von-der-konkurrenz-zur-krise.md) (Krise), [*Entwerten Staatsschulden das Geld in jedem Fall?*](15-geldentwertung-aus-kredit.md) (Geldentwertung).
 

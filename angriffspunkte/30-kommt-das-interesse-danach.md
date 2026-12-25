@@ -1,6 +1,6 @@
 # Ist Nationalismus ein Urteil, oder geht er dem Urteil voraus?
 
-**Urteil:** Der Einwand trägt · **Gewicht:** hoch · **Stand:** 23. Dezember 2026 · **Bearbeitung:** offen
+**Urteil:** Der Einwand trägt · **Gewicht:** hoch · **Stand:** 25. Dezember 2026 · **Bearbeitung:** offen
 
 **Wer hat recht?** Der Einwand, weil der GegenStandpunkt den Nationalismus auf zwei Weisen beschreibt, die sich nicht decken. Einmal ist er ein falsches Urteil: Die Leute halten den Staat für ihr Mittel. Dann kann man sie widerlegen. Ein andermal nimmt das Volk gar nicht Stellung, sondern hält stur und gegen alle Erfahrung an seiner Zugehörigkeit fest. Dann hilft Widerlegen wenig. Recht hat er gegen die Lehre, die Massen hätten ein unbewusstes Verlangen nach Herrschaft, weil sich eine solche Behauptung an nichts prüfen lässt.
 
@@ -42,7 +42,12 @@ Der Punkt ist verwandt mit [*Ist es ein Widerspruch, dass eine Störung ihre Gr�
 
 ## Was seit November 2026 dazugekommen ist
 
-Die Artikelsammlung *Heidegger als Leitphilosoph der AfD* (17. Dezember 2026) zeigt an Hans-Thomas Tillschneider, dem Vizepräsidenten des Landtags von Sachsen-Anhalt, dass die beschworene nationale Identität keinen bestimmten Inhalt hat. Sie sei »keine Qualität, sondern eine Tat: nichts als die Identifikation mit der politischen Macht, der man gehorcht«. Das spricht eher für den GegenStandpunkt, weil eine Tat einen Willen voraussetzt. Es lässt aber offen, woher der Wille kommt. Dazu passt der Satz aus dem Artikel über die Linkspartei (Heft 3-26), für die Heimat spreche nichts, „als dass man in sie eingehaust und ihre Härten schon gewohnt ist“.
+Die Artikelsammlung *Heidegger als Leitphilosoph der AfD* (17. Dezember 2026) zeigt an Hans-Thomas Tillschneider, dem Vizepräsidenten des Landtags von Sachsen-Anhalt, dass die beschworene nationale Identität keinen bestimmten Inhalt hat. Sie sei »keine Qualität, sondern eine Tat: nichts als die Identifikation mit der politischen Macht, der man gehorcht«. Das spricht eher für den GegenStandpunkt, weil eine Tat einen Willen voraussetzt. Es lässt aber offen, woher der Wille kommt. Dazu passt der Satz aus dem Artikel über die Linkspartei ([*Der Potsdamer Parteitag*](https://de.gegenstandpunkt.com/artikel/linke-potsdamer-parteitag), Heft 3-26), für die Heimat spreche nichts, „als dass man in sie eingehaust und ihre Härten schon gewohnt ist“.
+
+## Was die erneute Lektüre vom 25. Dezember 2026 ergibt
+
+- **Heft 1-06 löst die Frage nicht.** Die Abschnitte 1, 2 und der Exkurs zur Volksdemokratie sind jetzt ganz gelesen. Die Identifikation wird dort beschrieben und kritisiert, aber nicht als Urteil hergeleitet.
+- **Ein dritter Weg steht in Heft 1-24.** Das nationale Geld „begründet materiell, in lebenspraktischer Hinsicht, die Bindung der Bürger an ihren besonderen Staat, jenseits oder besser: diesseits aller patriotischen Narrative“ ([*Die AfD im Höhenflug*](https://de.gegenstandpunkt.com/artikel/afd-hoehenflug), Heft 1-24, Nachschrift zum populistischen Antiimperialismus). Danach wäre die Bindung weder ein Urteil noch ein Trieb, sondern zuerst eine wirkliche Abhängigkeit, die das Urteil dann rechtfertigt. Das passt zu Heft 3-25, wo auch der Gelderwerb kein Irrtum ist, und wäre die beste Antwort auf den Einwand. Ausgeführt hat der GSP sie für den Nationalismus nicht.
 
 ## Was man nicht behaupten sollte
 
@@ -52,7 +57,7 @@ Die Artikelsammlung *Heidegger als Leitphilosoph der AfD* (17. Dezember 2026) ze
 
 ## Was noch zu prüfen ist
 
-- [Heft 1-06](https://de.gegenstandpunkt.com/artikel/volk) im Ganzen lesen, besonders Abschnitt 2 („Der Ruf nach guten Herren“) und 4.(a): Wird die Identifikation dort als Urteil entwickelt?
+- [Heft 1-06](https://de.gegenstandpunkt.com/artikel/volk), Abschnitte 4 und 5 noch einmal im Zusammenhang lesen.
 - `rg -n -o '.{0,200}(identifiziert sich|Vorurteil|zweite[nr]? Natur).{0,200}' sources/6-staat-recht-demokratie.md sources/7-nation-volk-rechte-ideologien-rassismus.md`
 - Das Buch zur Psychologie liegt nicht vor; nach Rezensionen suchen, die seine Paragraphen zur Ehre und zum Selbstbewusstsein wiedergeben.
 
